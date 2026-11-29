@@ -3,7 +3,7 @@
   "player_id": "odMX7wpAQY",
   "slug": "jordan-farr",
   "name": "Jordan Farr",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -31,7 +31,7 @@
       "interval_low": -0.15,
       "interval_high": 0.18,
       "interval_se": 0.099,
-      "observed_interval_low": -1.07,
+      "observed_interval_low": -1.06,
       "observed_interval_high": 0.24,
       "keeperiq_low": 0.0,
       "keeperiq_high": 100.0,
@@ -58,7 +58,7 @@
           "observed_p96": -0.388,
           "adjusted_p96": 0.028,
           "baseline_p96": 0.047,
-          "total": -1.117,
+          "total": -1.116,
           "raw_total": -1.192,
           "percentile": 32.0,
           "observed_percentile": 1.3,
@@ -163,7 +163,7 @@
           "date": "2025-09-27",
           "matchday": 34,
           "minutes": 95.0,
-          "total_ga": -1.609,
+          "total_ga": -1.608,
           "total_ga_p96": -1.63,
           "rolling_total_ga_p96": -1.63,
           "goals_conceded": 5,
@@ -172,7 +172,7 @@
           "xgoals_faced": 3.37,
           "goals_prevented": -1.63,
           "components": {
-            "shot_stopping": -1.605,
+            "shot_stopping": -1.604,
             "handling": 0.023,
             "claiming": -0.005,
             "sweeping": -0.004,
@@ -230,7 +230,7 @@
           "date": "2025-09-27",
           "matchday": 34,
           "matches_in_window": 1,
-          "rate_p96": -1.63
+          "rate_p96": -1.62
         },
         {
           "date": "2025-10-04",
@@ -546,6 +546,13 @@
           "rank": 51,
           "keeperiq": 26.6,
           "adj_total_p96": 0.0165
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 51,
+          "keeperiq": 26.6,
+          "adj_total_p96": 0.0164
         }
       ],
       "team_stints": [
@@ -576,8 +583,8 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 66.9,
-      "adjusted_total_p96": 0.08,
+      "keeperiq": 66.8,
+      "adjusted_total_p96": 0.07,
       "observed_total_p96": 0.48,
       "baseline_total_p96": 0.06,
       "adjusted_total": 0.49,
@@ -591,7 +598,7 @@
       "keeperiq_high": null,
       "rank": 13,
       "rank_observed": 4,
-      "rank_goals_conceded": 9,
+      "rank_goals_conceded": 8,
       "rank_pool": null,
       "rank_goals_conceded_pool": null,
       "rank_disagreement": null,
@@ -606,15 +613,15 @@
       "goals_prevented_p96": 0.42,
       "previous_rank": 13,
       "rank_change": 0,
-      "keeperiq_change": 0.0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.443,
-          "adjusted_p96": 0.081,
-          "baseline_p96": 0.075,
-          "total": 0.447,
+          "adjusted_p96": 0.078,
+          "baseline_p96": 0.073,
+          "total": 0.448,
           "raw_total": 0.421,
-          "percentile": 47.8,
+          "percentile": 47.7,
           "observed_percentile": 96.4,
           "opportunities": 5,
           "opportunities_p96": 4.95,
@@ -626,7 +633,7 @@
           "baseline_p96": -0.013,
           "total": -0.03,
           "raw_total": -0.031,
-          "percentile": 48.3,
+          "percentile": 44.9,
           "observed_percentile": 7.8,
           "opportunities": 4,
           "opportunities_p96": 3.96,
@@ -634,24 +641,24 @@
         },
         "claiming": {
           "observed_p96": 0.002,
-          "adjusted_p96": -0.001,
+          "adjusted_p96": -0.0,
           "baseline_p96": -0.001,
           "total": 0.002,
           "raw_total": 0.002,
           "percentile": 31.9,
-          "observed_percentile": 53.2,
+          "observed_percentile": 53.1,
           "opportunities": 1,
           "opportunities_p96": 0.99,
           "reliability": 0.006
         },
         "sweeping": {
           "observed_p96": 0.011,
-          "adjusted_p96": 0.003,
+          "adjusted_p96": 0.004,
           "baseline_p96": 0.003,
           "total": 0.011,
           "raw_total": 0.01,
           "percentile": 48.5,
-          "observed_percentile": 71.3,
+          "observed_percentile": 73.9,
           "opportunities": 1,
           "opportunities_p96": 0.99,
           "reliability": 0.001
@@ -662,7 +669,7 @@
           "baseline_p96": -0.009,
           "total": 0.052,
           "raw_total": 0.112,
-          "percentile": 86.7,
+          "percentile": 86.8,
           "observed_percentile": 100.0,
           "opportunities": 43,
           "opportunities_p96": 42.56,
@@ -674,8 +681,8 @@
           "baseline_p96": 0.002,
           "total": 0.006,
           "raw_total": 0.001,
-          "percentile": 43.9,
-          "observed_percentile": 60.0,
+          "percentile": 40.6,
+          "observed_percentile": 60.1,
           "opportunities": 23,
           "opportunities_p96": 22.76,
           "reliability": 0.005
@@ -687,7 +694,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 86.7,
+            "percentile": 86.8,
             "band": "elite",
             "opportunities": 43,
             "text": "Elite adjusted passing percentile."
@@ -719,7 +726,7 @@
           "xgoals_faced": 1.42,
           "goals_prevented": 0.42,
           "components": {
-            "shot_stopping": 0.447,
+            "shot_stopping": 0.448,
             "handling": -0.03,
             "claiming": 0.002,
             "sweeping": 0.011,
@@ -785,6 +792,13 @@
           "rank": 13,
           "keeperiq": 66.9,
           "adj_total_p96": 0.0761
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 13,
+          "keeperiq": 66.9,
+          "adj_total_p96": 0.0771
         }
       ],
       "team_stints": [
@@ -817,9 +831,9 @@
     "talent_low": -0.13,
     "talent_high": 0.2,
     "talent_sd": 0.098,
-    "keeperiq": 31.2,
+    "keeperiq": 31.3,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
+    "keeperiq_high": 95.7,
     "rank": 47,
     "weights": {
       "league_prior": 0.941,

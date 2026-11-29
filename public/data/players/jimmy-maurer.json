@@ -3,7 +3,7 @@
   "player_id": "4JMAaogDMK",
   "slug": "jimmy-maurer",
   "name": "Jimmy Maurer",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -57,8 +57,8 @@
         "shot_stopping": {
           "observed_p96": -0.21,
           "adjusted_p96": 0.041,
-          "baseline_p96": 0.046,
-          "total": -0.298,
+          "baseline_p96": 0.047,
+          "total": -0.297,
           "raw_total": -0.334,
           "percentile": 44.4,
           "observed_percentile": 5.8,
@@ -158,7 +158,7 @@
           "components": {
             "shot_stopping": -0.586,
             "handling": -0.059,
-            "claiming": -0.0,
+            "claiming": -0.001,
             "sweeping": 0.022,
             "passing": -0.013,
             "fielding": 0.0
@@ -502,6 +502,13 @@
           "rank": 35,
           "keeperiq": 42.7,
           "adj_total_p96": 0.0354
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 35,
+          "keeperiq": 42.7,
+          "adj_total_p96": 0.0353
         }
       ],
       "team_stints": [
@@ -532,7 +539,7 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 62.3,
+      "keeperiq": 62.2,
       "adjusted_total_p96": 0.07,
       "observed_total_p96": 1.21,
       "baseline_total_p96": 0.06,
@@ -562,15 +569,15 @@
       "goals_prevented_p96": 1.2,
       "previous_rank": 17,
       "rank_change": 0,
-      "keeperiq_change": 0.1,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 1.229,
-          "adjusted_p96": 0.085,
-          "baseline_p96": 0.075,
-          "total": 0.665,
+          "adjusted_p96": 0.083,
+          "baseline_p96": 0.073,
+          "total": 0.666,
           "raw_total": 0.651,
-          "percentile": 55.3,
+          "percentile": 55.2,
           "observed_percentile": 100.0,
           "opportunities": 3,
           "opportunities_p96": 5.54,
@@ -590,12 +597,12 @@
         },
         "claiming": {
           "observed_p96": 0.004,
-          "adjusted_p96": -0.001,
+          "adjusted_p96": -0.0,
           "baseline_p96": -0.001,
           "total": 0.002,
           "raw_total": 0.002,
           "percentile": 31.9,
-          "observed_percentile": 78.9,
+          "observed_percentile": 79.0,
           "opportunities": 1,
           "opportunities_p96": 1.85,
           "reliability": 0.006
@@ -618,8 +625,8 @@
           "baseline_p96": -0.008,
           "total": -0.002,
           "raw_total": 0.031,
-          "percentile": 45.3,
-          "observed_percentile": 72.8,
+          "percentile": 45.2,
+          "observed_percentile": 72.7,
           "opportunities": 15,
           "opportunities_p96": 27.69,
           "reliability": 0.102
@@ -630,7 +637,7 @@
           "baseline_p96": 0.002,
           "total": 0.007,
           "raw_total": 0.004,
-          "percentile": 32.4,
+          "percentile": 32.6,
           "observed_percentile": 96.7,
           "opportunities": 7,
           "opportunities_p96": 12.92,
@@ -666,7 +673,7 @@
           "xgoals_faced": 0.65,
           "goals_prevented": 0.65,
           "components": {
-            "shot_stopping": 0.665,
+            "shot_stopping": 0.666,
             "handling": 0.026,
             "claiming": 0.002,
             "sweeping": -0.045,
@@ -984,6 +991,13 @@
           "rank": 17,
           "keeperiq": 62.2,
           "adj_total_p96": 0.0697
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 17,
+          "keeperiq": 62.3,
+          "adj_total_p96": 0.0707
         }
       ],
       "team_stints": [
@@ -1016,9 +1030,9 @@
     "talent_low": -0.11,
     "talent_high": 0.21,
     "talent_sd": 0.099,
-    "keeperiq": 47.3,
+    "keeperiq": 47.4,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
+    "keeperiq_high": 97.6,
     "rank": 29,
     "weights": {
       "league_prior": 0.964,

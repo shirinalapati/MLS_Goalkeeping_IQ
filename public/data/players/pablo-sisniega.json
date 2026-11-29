@@ -3,7 +3,7 @@
   "player_id": "Vj58B64EQ8",
   "slug": "pablo-sisniega",
   "name": "Pablo Sisniega",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -55,10 +55,10 @@
       "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
-          "observed_p96": 0.398,
+          "observed_p96": 0.399,
           "adjusted_p96": 0.084,
           "baseline_p96": 0.044,
-          "total": 3.27,
+          "total": 3.271,
           "raw_total": 3.057,
           "percentile": 82.0,
           "observed_percentile": 96.7,
@@ -172,9 +172,9 @@
           "date": "2025-07-13",
           "matchday": 23,
           "minutes": 103.0,
-          "total_ga": -0.038,
-          "total_ga_p96": -0.04,
-          "rolling_total_ga_p96": -0.04,
+          "total_ga": -0.037,
+          "total_ga_p96": -0.03,
+          "rolling_total_ga_p96": -0.03,
           "goals_conceded": 1,
           "shots_faced": 4,
           "saves": 3,
@@ -313,7 +313,7 @@
           "xgoals_faced": 0.36,
           "goals_prevented": 0.36,
           "components": {
-            "shot_stopping": 0.385,
+            "shot_stopping": 0.386,
             "handling": 0.082,
             "claiming": 0.018,
             "sweeping": -0.012,
@@ -349,7 +349,7 @@
           "date": "2025-07-13",
           "matchday": 23,
           "matches_in_window": 1,
-          "rate_p96": -0.04
+          "rate_p96": -0.03
         },
         {
           "date": "2025-07-17",
@@ -695,6 +695,13 @@
           "rank": 15,
           "keeperiq": 70.3,
           "adj_total_p96": 0.0641
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 15,
+          "keeperiq": 70.3,
+          "adj_total_p96": 0.064
         }
       ],
       "team_stints": [
@@ -725,19 +732,19 @@
       "appearances": 6,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 62.3,
+      "keeperiq": 62.2,
       "adjusted_total_p96": 0.07,
       "observed_total_p96": 0.17,
-      "baseline_total_p96": 0.07,
+      "baseline_total_p96": 0.06,
       "adjusted_total": 1.07,
       "reliability": 0.067,
       "interval_low": -0.09,
       "interval_high": 0.23,
       "interval_se": 0.097,
-      "observed_interval_low": -0.42,
-      "observed_interval_high": 0.76,
+      "observed_interval_low": -0.43,
+      "observed_interval_high": 0.75,
       "keeperiq_low": 0.0,
-      "keeperiq_high": 100.0,
+      "keeperiq_high": 96.4,
       "rank": 16,
       "rank_observed": 14,
       "rank_goals_conceded": 46,
@@ -755,16 +762,16 @@
       "goals_prevented_p96": 0.23,
       "previous_rank": 16,
       "rank_change": 0,
-      "keeperiq_change": 0.1,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.26,
-          "adjusted_p96": 0.098,
-          "baseline_p96": 0.083,
-          "total": 1.653,
+          "adjusted_p96": 0.095,
+          "baseline_p96": 0.08,
+          "total": 1.654,
           "raw_total": 1.488,
-          "percentile": 66.9,
-          "observed_percentile": 86.9,
+          "percentile": 63.4,
+          "observed_percentile": 89.3,
           "opportunities": 43,
           "opportunities_p96": 6.77,
           "reliability": 0.135
@@ -775,7 +782,7 @@
           "baseline_p96": -0.014,
           "total": -0.282,
           "raw_total": -0.287,
-          "percentile": 9.1,
+          "percentile": 9.0,
           "observed_percentile": 1.3,
           "opportunities": 31,
           "opportunities_p96": 4.88,
@@ -799,8 +806,8 @@
           "baseline_p96": 0.004,
           "total": -0.011,
           "raw_total": -0.018,
-          "percentile": 59.5,
-          "observed_percentile": 32.9,
+          "percentile": 59.6,
+          "observed_percentile": 32.8,
           "opportunities": 14,
           "opportunities_p96": 2.2,
           "reliability": 0.015
@@ -811,8 +818,8 @@
           "baseline_p96": -0.009,
           "total": -0.143,
           "raw_total": 0.236,
-          "percentile": 19.1,
-          "observed_percentile": 15.0,
+          "percentile": 18.9,
+          "observed_percentile": 14.9,
           "opportunities": 243,
           "opportunities_p96": 38.24,
           "reliability": 0.647
@@ -837,7 +844,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 9.1,
+            "percentile": 9.0,
             "band": "poor",
             "opportunities": 31,
             "text": "Handling contribution well below the MLS median."
@@ -853,7 +860,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 19.1,
+            "percentile": 18.9,
             "band": "weak",
             "opportunities": 243,
             "text": "Passing contribution below the MLS median."
@@ -940,7 +947,7 @@
           "date": "2026-10-29",
           "matchday": 33,
           "minutes": 100.0,
-          "total_ga": 0.798,
+          "total_ga": 0.799,
           "total_ga_p96": 0.77,
           "rolling_total_ga_p96": -0.28,
           "goals_conceded": 4,
@@ -993,7 +1000,7 @@
           "xgoals_faced": 2.07,
           "goals_prevented": 1.07,
           "components": {
-            "shot_stopping": 1.1,
+            "shot_stopping": 1.101,
             "handling": 0.093,
             "claiming": 0.0,
             "sweeping": -0.0,
@@ -1341,6 +1348,13 @@
           "rank": 16,
           "keeperiq": 62.2,
           "adj_total_p96": 0.0699
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 16,
+          "keeperiq": 62.3,
+          "adj_total_p96": 0.0709
         }
       ],
       "team_stints": [
@@ -1373,8 +1387,8 @@
     "talent_low": -0.04,
     "talent_high": 0.25,
     "talent_sd": 0.09,
-    "keeperiq": 85.7,
-    "keeperiq_low": 3.8,
+    "keeperiq": 85.6,
+    "keeperiq_low": 3.7,
     "keeperiq_high": 100.0,
     "rank": 7,
     "weights": {

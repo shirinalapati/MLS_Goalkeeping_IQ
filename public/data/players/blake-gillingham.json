@@ -3,7 +3,7 @@
   "player_id": "EGMP1vPx5a",
   "slug": "blake-gillingham",
   "name": "Blake Gillingham",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -55,10 +55,10 @@
       "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
-          "observed_p96": 0.635,
+          "observed_p96": 0.636,
           "adjusted_p96": 0.077,
           "baseline_p96": 0.047,
-          "total": 2.184,
+          "total": 2.185,
           "raw_total": 2.095,
           "percentile": 79.4,
           "observed_percentile": 100.0,
@@ -213,7 +213,7 @@
           "date": "2025-04-13",
           "matchday": 8,
           "minutes": 99.0,
-          "total_ga": -0.355,
+          "total_ga": -0.354,
           "total_ga_p96": -0.34,
           "rolling_total_ga_p96": 0.57,
           "goals_conceded": 1,
@@ -558,6 +558,13 @@
           "rank": 16,
           "keeperiq": 69.9,
           "adj_total_p96": 0.0635
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 16,
+          "keeperiq": 69.9,
+          "adj_total_p96": 0.0634
         }
       ],
       "team_stints": [
@@ -588,20 +595,20 @@
       "appearances": 2,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 51.7,
+      "keeperiq": 55.1,
       "adjusted_total_p96": 0.06,
       "observed_total_p96": -0.02,
       "baseline_total_p96": 0.06,
       "adjusted_total": -0.02,
       "reliability": 0.018,
       "interval_low": -0.1,
-      "interval_high": 0.23,
+      "interval_high": 0.22,
       "interval_se": 0.1,
       "observed_interval_low": -1.28,
       "observed_interval_high": 0.31,
       "keeperiq_low": 0.0,
-      "keeperiq_high": 100.0,
-      "rank": 23,
+      "keeperiq_high": 96.4,
+      "rank": 22,
       "rank_observed": 31,
       "rank_goals_conceded": 59,
       "rank_pool": null,
@@ -617,17 +624,17 @@
       "goals_prevented": -0.26,
       "goals_prevented_p96": -0.19,
       "previous_rank": 23,
-      "rank_change": 0,
-      "keeperiq_change": 0.0,
+      "rank_change": 1,
+      "keeperiq_change": 3.4,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.164,
-          "adjusted_p96": 0.07,
-          "baseline_p96": 0.076,
+          "adjusted_p96": 0.068,
+          "baseline_p96": 0.073,
           "total": -0.226,
           "raw_total": -0.262,
-          "percentile": 41.0,
-          "observed_percentile": 5.4,
+          "percentile": 44.3,
+          "observed_percentile": 8.4,
           "opportunities": 8,
           "opportunities_p96": 5.82,
           "reliability": 0.028
@@ -635,7 +642,7 @@
         "handling": {
           "observed_p96": 0.078,
           "adjusted_p96": -0.011,
-          "baseline_p96": -0.013,
+          "baseline_p96": -0.012,
           "total": 0.107,
           "raw_total": 0.106,
           "percentile": 59.4,
@@ -646,8 +653,8 @@
         },
         "claiming": {
           "observed_p96": 0.003,
-          "adjusted_p96": -0.001,
-          "baseline_p96": -0.001,
+          "adjusted_p96": -0.0,
+          "baseline_p96": -0.0,
           "total": 0.004,
           "raw_total": 0.003,
           "percentile": 31.9,
@@ -662,7 +669,7 @@
           "baseline_p96": 0.004,
           "total": 0.06,
           "raw_total": 0.058,
-          "percentile": 56.1,
+          "percentile": 59.6,
           "observed_percentile": 98.9,
           "opportunities": 3,
           "opportunities_p96": 2.18,
@@ -674,7 +681,7 @@
           "baseline_p96": -0.008,
           "total": 0.021,
           "raw_total": 0.103,
-          "percentile": 72.8,
+          "percentile": 72.7,
           "observed_percentile": 96.5,
           "opportunities": 48,
           "opportunities_p96": 34.91,
@@ -686,8 +693,8 @@
           "baseline_p96": 0.002,
           "total": 0.01,
           "raw_total": 0.003,
-          "percentile": 50.8,
-          "observed_percentile": 77.4,
+          "percentile": 54.6,
+          "observed_percentile": 77.6,
           "opportunities": 34,
           "opportunities_p96": 24.73,
           "reliability": 0.007
@@ -699,7 +706,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 72.8,
+            "percentile": 72.7,
             "band": "strong",
             "opportunities": 48,
             "text": "Strong passing contribution."
@@ -753,7 +760,7 @@
           "xgoals_faced": 3.14,
           "goals_prevented": 0.14,
           "components": {
-            "shot_stopping": 0.172,
+            "shot_stopping": 0.173,
             "handling": 0.081,
             "claiming": 0.004,
             "sweeping": 0.059,
@@ -895,6 +902,13 @@
           "rank": 23,
           "keeperiq": 51.7,
           "adj_total_p96": 0.0616
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 23,
+          "keeperiq": 51.7,
+          "adj_total_p96": 0.0626
         }
       ],
       "team_stints": [
@@ -927,7 +941,7 @@
     "talent_low": -0.08,
     "talent_high": 0.24,
     "talent_sd": 0.097,
-    "keeperiq": 66.1,
+    "keeperiq": 66.0,
     "keeperiq_low": 0.0,
     "keeperiq_high": 100.0,
     "rank": 15,

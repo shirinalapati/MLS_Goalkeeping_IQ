@@ -2,12 +2,12 @@
   "schema_version": "1",
   "pipeline_version": "1.0.0",
   "methodology_version": "1.0.0",
-  "last_attempted_update": "2026-11-28T21:45:05Z",
-  "last_successful_update": "2026-11-28T21:45:47Z",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "last_attempted_update": "2026-11-29T21:46:46Z",
+  "last_successful_update": "2026-11-29T21:47:23Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "data_is_current": true,
   "fallback_reason": null,
-  "source_fingerprint": "527c6e68b76e3996cf1e1475871e00381d90ae3b9b425f5ff0363407b133ad98",
+  "source_fingerprint": "5072c4be3a57ab8680bcb62c09b2d54e13bde8f623df5c0bad36e6c8c6c1e954",
   "source": {
     "provider": "American Soccer Analysis",
     "attribution_url": "https://www.americansocceranalysis.com/",
@@ -37,223 +37,223 @@
     },
     "2026": {
       "goalkeepers": 61,
-      "matches_covered": 523,
-      "goalkeeper_match_rows": 1061,
-      "max_match_date": "2026-11-28",
+      "matches_covered": 528,
+      "goalkeeper_match_rows": 1071,
+      "max_match_date": "2026-11-29",
       "sample_counts": {
         "qualified": 28,
         "provisional": 8,
         "limited": 25
       },
-      "total_minutes": 106474,
+      "total_minutes": 107500,
       "qualification": {
         "season": 2026,
         "mode": "scaled_to_season_progress",
-        "qualified_minutes": 1844.0,
-        "provisional_minutes": 737.6,
-        "max_goalkeeper_minutes": 3688.0,
-        "explanation": "2026 is in progress. Thresholds scale with the busiest goalkeeper in the league (3688 minutes): qualified at 50% of that (1844 minutes) and provisional at 20% (738 minutes), subject to absolute floors of 270 and 90 minutes."
+        "qualified_minutes": 1845.5,
+        "provisional_minutes": 738.2,
+        "max_goalkeeper_minutes": 3691.0,
+        "explanation": "2026 is in progress. Thresholds scale with the busiest goalkeeper in the league (3691 minutes): qualified at 50% of that (1846 minutes) and provisional at 20% (738 minutes), subject to absolute floors of 270 and 90 minutes."
       }
     }
   },
   "row_counts": {
     "goalkeeper_seasons": 387,
-    "goalkeeper_matches": 6215,
+    "goalkeeper_matches": 6225,
     "players": 3641,
     "teams": 31,
-    "games": 3067
+    "games": 3072
   },
   "resources": [
     {
       "resource": "games?season_name=2021",
       "rows": 472,
-      "fetched_at": "2026-11-28T21:45:10Z",
+      "fetched_at": "2026-11-29T21:46:49Z",
       "from_cache": false
     },
     {
       "resource": "games?season_name=2022",
       "rows": 489,
-      "fetched_at": "2026-11-28T21:45:20Z",
+      "fetched_at": "2026-11-29T21:46:54Z",
       "from_cache": false
     },
     {
       "resource": "games?season_name=2023",
       "rows": 521,
-      "fetched_at": "2026-11-28T21:45:26Z",
+      "fetched_at": "2026-11-29T21:47:01Z",
       "from_cache": false
     },
     {
       "resource": "games?season_name=2024",
       "rows": 522,
-      "fetched_at": "2026-11-28T21:45:31Z",
+      "fetched_at": "2026-11-29T21:47:07Z",
       "from_cache": false
     },
     {
       "resource": "games?season_name=2025",
       "rows": 540,
-      "fetched_at": "2026-11-28T21:45:38Z",
+      "fetched_at": "2026-11-29T21:47:12Z",
       "from_cache": false
     },
     {
       "resource": "games?season_name=2026",
-      "rows": 523,
-      "fetched_at": "2026-11-28T21:45:43Z",
+      "rows": 528,
+      "fetched_at": "2026-11-29T21:47:19Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2021",
       "rows": 65,
-      "fetched_at": "2026-11-28T21:45:11Z",
+      "fetched_at": "2026-11-29T21:46:49Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2021&split_by_games=true",
       "rows": 953,
-      "fetched_at": "2026-11-28T21:45:13Z",
+      "fetched_at": "2026-11-29T21:46:52Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2022",
       "rows": 63,
-      "fetched_at": "2026-11-28T21:45:21Z",
+      "fetched_at": "2026-11-29T21:46:55Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2022&split_by_games=true",
       "rows": 990,
-      "fetched_at": "2026-11-28T21:45:23Z",
+      "fetched_at": "2026-11-29T21:46:59Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2023",
       "rows": 65,
-      "fetched_at": "2026-11-28T21:45:26Z",
+      "fetched_at": "2026-11-29T21:47:01Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2023&split_by_games=true",
       "rows": 1053,
-      "fetched_at": "2026-11-28T21:45:28Z",
+      "fetched_at": "2026-11-29T21:47:04Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2024",
       "rows": 66,
-      "fetched_at": "2026-11-28T21:45:32Z",
+      "fetched_at": "2026-11-29T21:47:08Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2024&split_by_games=true",
       "rows": 1059,
-      "fetched_at": "2026-11-28T21:45:35Z",
+      "fetched_at": "2026-11-29T21:47:10Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2025",
       "rows": 67,
-      "fetched_at": "2026-11-28T21:45:38Z",
+      "fetched_at": "2026-11-29T21:47:13Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2025&split_by_games=true",
       "rows": 1099,
-      "fetched_at": "2026-11-28T21:45:40Z",
+      "fetched_at": "2026-11-29T21:47:17Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2026",
       "rows": 61,
-      "fetched_at": "2026-11-28T21:45:44Z",
+      "fetched_at": "2026-11-29T21:47:20Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/goals-added?season_name=2026&split_by_games=true",
-      "rows": 1061,
-      "fetched_at": "2026-11-28T21:45:46Z",
+      "rows": 1071,
+      "fetched_at": "2026-11-29T21:47:22Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2021",
       "rows": 66,
-      "fetched_at": "2026-11-28T21:45:11Z",
+      "fetched_at": "2026-11-29T21:46:50Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2021&split_by_games=true",
       "rows": 954,
-      "fetched_at": "2026-11-28T21:45:17Z",
+      "fetched_at": "2026-11-29T21:46:53Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2022",
       "rows": 63,
-      "fetched_at": "2026-11-28T21:45:21Z",
+      "fetched_at": "2026-11-29T21:46:56Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2022&split_by_games=true",
       "rows": 990,
-      "fetched_at": "2026-11-28T21:45:24Z",
+      "fetched_at": "2026-11-29T21:46:59Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2023",
       "rows": 66,
-      "fetched_at": "2026-11-28T21:45:27Z",
+      "fetched_at": "2026-11-29T21:47:02Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2023&split_by_games=true",
       "rows": 1054,
-      "fetched_at": "2026-11-28T21:45:29Z",
+      "fetched_at": "2026-11-29T21:47:05Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2024",
       "rows": 66,
-      "fetched_at": "2026-11-28T21:45:33Z",
+      "fetched_at": "2026-11-29T21:47:08Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2024&split_by_games=true",
       "rows": 1059,
-      "fetched_at": "2026-11-28T21:45:36Z",
+      "fetched_at": "2026-11-29T21:47:10Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2025",
       "rows": 67,
-      "fetched_at": "2026-11-28T21:45:39Z",
+      "fetched_at": "2026-11-29T21:47:14Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2025&split_by_games=true",
       "rows": 1099,
-      "fetched_at": "2026-11-28T21:45:41Z",
+      "fetched_at": "2026-11-29T21:47:17Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2026",
       "rows": 61,
-      "fetched_at": "2026-11-28T21:45:44Z",
+      "fetched_at": "2026-11-29T21:47:20Z",
       "from_cache": false
     },
     {
       "resource": "goalkeepers/xgoals?season_name=2026&split_by_games=true",
-      "rows": 1061,
-      "fetched_at": "2026-11-28T21:45:47Z",
+      "rows": 1071,
+      "fetched_at": "2026-11-29T21:47:23Z",
       "from_cache": false
     },
     {
       "resource": "players",
       "rows": 3641,
-      "fetched_at": "2026-11-28T21:45:06Z",
+      "fetched_at": "2026-11-29T21:46:47Z",
       "from_cache": false
     },
     {
       "resource": "teams",
       "rows": 31,
-      "fetched_at": "2026-11-28T21:45:05Z",
+      "fetched_at": "2026-11-29T21:46:46Z",
       "from_cache": false
     }
   ],
@@ -275,26 +275,26 @@
     "fielding": "fallback"
   },
   "snapshots_written": [
-    "20261128T214551Z.json",
-    "20261128T214551Z.json"
+    "20261129T214727Z.json",
+    "20261129T214727Z.json"
   ],
   "snapshot_counts": {
-    "2025": 44,
-    "2026": 44
+    "2025": 45,
+    "2026": 45
   },
   "database": {
     "path": "data/keeperiq.duckdb",
-    "refresh_id": "e3ceb8fe1d5e",
+    "refresh_id": "0967cac8a2c9",
     "table_counts": {
       "teams": 33,
       "players": 3641,
-      "matches": 3067,
+      "matches": 3072,
       "goalkeeper_season_stats": 128,
-      "goalkeeper_match_stats": 2160,
+      "goalkeeper_match_stats": 2170,
       "goalkeeper_components": 768,
       "keeperiq_ratings": 128,
       "talent_estimates": 80,
-      "ranking_snapshots": 5349,
+      "ranking_snapshots": 5477,
       "data_refreshes": 1,
       "scraped_rosters": 0,
       "scrape_runs": 0

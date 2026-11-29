@@ -3,7 +3,7 @@
   "player_id": "gOMnRnO8Mw",
   "slug": "thomas-hasal",
   "name": "Thomas Hasal",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -510,6 +510,13 @@
           "rank": 57,
           "keeperiq": 19.0,
           "adj_total_p96": 0.0024
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 57,
+          "keeperiq": 19.0,
+          "adj_total_p96": 0.0023
         }
       ],
       "team_stints": [
@@ -540,8 +547,8 @@
       "appearances": 3,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 30.0,
-      "adjusted_total_p96": 0.03,
+      "keeperiq": 27.6,
+      "adjusted_total_p96": 0.02,
       "observed_total_p96": -0.65,
       "baseline_total_p96": 0.06,
       "adjusted_total": -1.54,
@@ -553,9 +560,9 @@
       "observed_interval_high": 0.11,
       "keeperiq_low": 0.0,
       "keeperiq_high": 96.4,
-      "rank": 44,
+      "rank": 45,
       "rank_observed": 58,
-      "rank_goals_conceded": 16,
+      "rank_goals_conceded": 15,
       "rank_pool": null,
       "rank_goals_conceded_pool": null,
       "rank_disagreement": null,
@@ -569,16 +576,16 @@
       "goals_prevented": -1.13,
       "goals_prevented_p96": -0.48,
       "previous_rank": 44,
-      "rank_change": 0,
-      "keeperiq_change": -1.3,
+      "rank_change": -1,
+      "keeperiq_change": -2.4,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.454,
-          "adjusted_p96": 0.055,
-          "baseline_p96": 0.073,
+          "adjusted_p96": 0.052,
+          "baseline_p96": 0.071,
           "total": -1.073,
           "raw_total": -1.135,
-          "percentile": 36.2,
+          "percentile": 36.1,
           "observed_percentile": 0.9,
           "opportunities": 8,
           "opportunities_p96": 3.38,
@@ -598,12 +605,12 @@
         },
         "claiming": {
           "observed_p96": 0.001,
-          "adjusted_p96": -0.001,
-          "baseline_p96": -0.001,
+          "adjusted_p96": -0.0,
+          "baseline_p96": -0.0,
           "total": 0.003,
           "raw_total": 0.002,
           "percentile": 31.9,
-          "observed_percentile": 53.2,
+          "observed_percentile": 53.1,
           "opportunities": 2,
           "opportunities_p96": 0.85,
           "reliability": 0.012
@@ -615,7 +622,7 @@
           "total": 0.022,
           "raw_total": 0.019,
           "percentile": 48.5,
-          "observed_percentile": 71.3,
+          "observed_percentile": 71.2,
           "opportunities": 3,
           "opportunities_p96": 1.27,
           "reliability": 0.003
@@ -626,7 +633,7 @@
           "baseline_p96": -0.006,
           "total": -0.081,
           "raw_total": 0.06,
-          "percentile": 19.1,
+          "percentile": 22.0,
           "observed_percentile": 0.0,
           "opportunities": 33,
           "opportunities_p96": 13.96,
@@ -639,7 +646,7 @@
           "total": 0.012,
           "raw_total": 0.0,
           "percentile": 17.5,
-          "observed_percentile": 44.8,
+          "observed_percentile": 45.0,
           "opportunities": 14,
           "opportunities_p96": 5.92,
           "reliability": 0.003
@@ -652,7 +659,7 @@
           {
             "component": "total",
             "label": "Complete impact",
-            "percentile": 30.0,
+            "percentile": 27.6,
             "band": "weak",
             "opportunities": null,
             "text": "Complete impact sits below the MLS median."
@@ -660,7 +667,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 19.1,
+            "percentile": 22.0,
             "band": "weak",
             "opportunities": 33,
             "text": "Passing contribution below the MLS median."
@@ -1064,6 +1071,13 @@
           "rank": 44,
           "keeperiq": 31.3,
           "adj_total_p96": 0.0251
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 44,
+          "keeperiq": 30.0,
+          "adj_total_p96": 0.0261
         }
       ],
       "team_stints": [
@@ -1096,10 +1110,10 @@
     "talent_low": -0.17,
     "talent_high": 0.15,
     "talent_sd": 0.097,
-    "keeperiq": 9.5,
+    "keeperiq": 15.7,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
-    "rank": 71,
+    "keeperiq_high": 95.7,
+    "rank": 69,
     "weights": {
       "league_prior": 0.932,
       "prior_season": 0.019,

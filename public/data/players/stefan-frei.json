@@ -3,7 +3,7 @@
   "player_id": "XVqKneW501",
   "slug": "stefan-frei",
   "name": "Stefan Frei",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -26,7 +26,7 @@
       "adjusted_total_p96": 0.01,
       "observed_total_p96": -0.02,
       "baseline_total_p96": 0.04,
-      "adjusted_total": -0.76,
+      "adjusted_total": -0.75,
       "reliability": 0.378,
       "interval_low": -0.11,
       "interval_high": 0.13,
@@ -58,7 +58,7 @@
           "observed_p96": -0.022,
           "adjusted_p96": 0.024,
           "baseline_p96": 0.044,
-          "total": -0.684,
+          "total": -0.678,
           "raw_total": -1.474,
           "percentile": 23.6,
           "observed_percentile": 29.9,
@@ -106,7 +106,7 @@
           "observed_p96": -0.017,
           "adjusted_p96": -0.015,
           "baseline_p96": -0.004,
-          "total": -0.52,
+          "total": -0.519,
           "raw_total": 1.297,
           "percentile": 11.4,
           "observed_percentile": 14.4,
@@ -321,7 +321,7 @@
           "xgoals_faced": 0.0,
           "goals_prevented": 0.0,
           "components": {
-            "shot_stopping": 0.028,
+            "shot_stopping": 0.029,
             "handling": 0.001,
             "claiming": 0.005,
             "sweeping": -0.004,
@@ -365,7 +365,7 @@
           "xgoals_faced": 1.36,
           "goals_prevented": 0.36,
           "components": {
-            "shot_stopping": 0.383,
+            "shot_stopping": 0.384,
             "handling": 0.028,
             "claiming": 0.032,
             "sweeping": 0.001,
@@ -387,7 +387,7 @@
           "xgoals_faced": 0.95,
           "goals_prevented": -0.05,
           "components": {
-            "shot_stopping": -0.026,
+            "shot_stopping": -0.025,
             "handling": -0.027,
             "claiming": 0.002,
             "sweeping": 0.006,
@@ -431,7 +431,7 @@
           "xgoals_faced": 0.57,
           "goals_prevented": -0.43,
           "components": {
-            "shot_stopping": -0.399,
+            "shot_stopping": -0.398,
             "handling": 0.001,
             "claiming": 0.0,
             "sweeping": 0.001,
@@ -445,7 +445,7 @@
           "matchday": 15,
           "minutes": 100.0,
           "total_ga": 0.797,
-          "total_ga_p96": 0.76,
+          "total_ga_p96": 0.77,
           "rolling_total_ga_p96": 0.08,
           "goals_conceded": 0,
           "shots_faced": 5,
@@ -541,7 +541,7 @@
           "xgoals_faced": 0.21,
           "goals_prevented": 0.21,
           "components": {
-            "shot_stopping": 0.238,
+            "shot_stopping": 0.239,
             "handling": -0.182,
             "claiming": 0.029,
             "sweeping": -0.004,
@@ -686,7 +686,7 @@
           "date": "2025-10-05",
           "matchday": 35,
           "minutes": 101.0,
-          "total_ga": 0.717,
+          "total_ga": 0.718,
           "total_ga_p96": 0.68,
           "rolling_total_ga_p96": 0.04,
           "goals_conceded": 0,
@@ -717,7 +717,7 @@
           "xgoals_faced": 0.21,
           "goals_prevented": 0.21,
           "components": {
-            "shot_stopping": 0.234,
+            "shot_stopping": 0.235,
             "handling": 0.082,
             "claiming": 0.007,
             "sweeping": 0.013,
@@ -741,7 +741,7 @@
           "components": {
             "shot_stopping": -0.387,
             "handling": -0.021,
-            "claiming": 0.001,
+            "claiming": 0.0,
             "sweeping": 0.001,
             "passing": -0.029,
             "fielding": 0.008
@@ -1291,6 +1291,13 @@
           "rank": 55,
           "keeperiq": 22.7,
           "adj_total_p96": 0.0092
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 55,
+          "keeperiq": 22.7,
+          "adj_total_p96": 0.009
         }
       ],
       "team_stints": [
@@ -1322,9 +1329,9 @@
     "talent_low": -0.11,
     "talent_high": 0.16,
     "talent_sd": 0.081,
-    "keeperiq": 24.4,
+    "keeperiq": 24.6,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
+    "keeperiq_high": 95.7,
     "rank": 56,
     "weights": {
       "league_prior": 0.642,

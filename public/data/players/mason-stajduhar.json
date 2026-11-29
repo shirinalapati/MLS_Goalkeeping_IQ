@@ -3,7 +3,7 @@
   "player_id": "vzqo721jqa",
   "slug": "mason-stajduhar",
   "name": "Mason Stajduhar",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -22,7 +22,7 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 51.7,
+      "keeperiq": 55.1,
       "adjusted_total_p96": 0.06,
       "observed_total_p96": 0.03,
       "baseline_total_p96": 0.06,
@@ -35,7 +35,7 @@
       "observed_interval_high": null,
       "keeperiq_low": null,
       "keeperiq_high": null,
-      "rank": 24,
+      "rank": 23,
       "rank_observed": 26,
       "rank_goals_conceded": 45,
       "rank_pool": null,
@@ -51,17 +51,17 @@
       "goals_prevented": 0.05,
       "goals_prevented_p96": 0.05,
       "previous_rank": 24,
-      "rank_change": 0,
-      "keeperiq_change": 0.0,
+      "rank_change": 1,
+      "keeperiq_change": 3.4,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.075,
-          "adjusted_p96": 0.074,
-          "baseline_p96": 0.074,
+          "adjusted_p96": 0.071,
+          "baseline_p96": 0.071,
           "total": 0.08,
           "raw_total": 0.052,
-          "percentile": 41.0,
-          "observed_percentile": 44.4,
+          "percentile": 44.3,
+          "observed_percentile": 47.7,
           "opportunities": 3,
           "opportunities_p96": 2.82,
           "reliability": 0.011
@@ -72,7 +72,7 @@
           "baseline_p96": -0.012,
           "total": -0.088,
           "raw_total": -0.089,
-          "percentile": 42.0,
+          "percentile": 42.2,
           "observed_percentile": 0.0,
           "opportunities": 1,
           "opportunities_p96": 0.94,
@@ -84,7 +84,7 @@
           "baseline_p96": -0.001,
           "total": 0.012,
           "raw_total": 0.011,
-          "percentile": 35.4,
+          "percentile": 35.5,
           "observed_percentile": 98.8,
           "opportunities": 2,
           "opportunities_p96": 1.88,
@@ -97,7 +97,7 @@
           "total": 0.01,
           "raw_total": 0.009,
           "percentile": 48.5,
-          "observed_percentile": 71.3,
+          "observed_percentile": 71.2,
           "opportunities": 1,
           "opportunities_p96": 0.94,
           "reliability": 0.001
@@ -108,8 +108,8 @@
           "baseline_p96": -0.008,
           "total": 0.006,
           "raw_total": 0.069,
-          "percentile": 60.9,
-          "observed_percentile": 86.7,
+          "percentile": 60.8,
+          "observed_percentile": 86.8,
           "opportunities": 33,
           "opportunities_p96": 31.06,
           "reliability": 0.2
@@ -120,8 +120,8 @@
           "baseline_p96": 0.002,
           "total": 0.011,
           "raw_total": 0.005,
-          "percentile": 32.4,
-          "observed_percentile": 89.2,
+          "percentile": 32.6,
+          "observed_percentile": 89.3,
           "opportunities": 17,
           "opportunities_p96": 16.0,
           "reliability": 0.003
@@ -418,6 +418,13 @@
           "rank": 24,
           "keeperiq": 51.7,
           "adj_total_p96": 0.0597
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 24,
+          "keeperiq": 51.7,
+          "adj_total_p96": 0.0607
         }
       ],
       "team_stints": [
@@ -449,9 +456,9 @@
     "talent_low": -0.12,
     "talent_high": 0.21,
     "talent_sd": 0.1,
-    "keeperiq": 47.2,
+    "keeperiq": 47.3,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
+    "keeperiq_high": 95.7,
     "rank": 31,
     "weights": {
       "league_prior": 0.972,

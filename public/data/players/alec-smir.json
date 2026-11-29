@@ -3,7 +3,7 @@
   "player_id": "gOMn2jBXMw",
   "slug": "alec-smir",
   "name": "Alec Smir",
-  "generated_at": "2026-11-28T21:45:05Z",
+  "generated_at": "2026-11-29T21:46:46Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -58,7 +58,7 @@
           "observed_p96": 0.051,
           "adjusted_p96": 0.047,
           "baseline_p96": 0.047,
-          "total": 0.099,
+          "total": 0.1,
           "raw_total": 0.049,
           "percentile": 49.6,
           "observed_percentile": 49.2,
@@ -103,7 +103,7 @@
           "reliability": 0.003
         },
         "passing": {
-          "observed_p96": -0.014,
+          "observed_p96": -0.013,
           "adjusted_p96": -0.007,
           "baseline_p96": -0.004,
           "total": -0.026,
@@ -502,6 +502,13 @@
           "rank": 33,
           "keeperiq": 42.7,
           "adj_total_p96": 0.0373
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2025-12-06",
+          "rank": 33,
+          "keeperiq": 42.7,
+          "adj_total_p96": 0.0371
         }
       ],
       "team_stints": [
@@ -532,7 +539,7 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 44.4,
+      "keeperiq": 44.2,
       "adjusted_total_p96": 0.05,
       "observed_total_p96": -1.15,
       "baseline_total_p96": 0.06,
@@ -560,17 +567,17 @@
       "xgoals_faced": 1.34,
       "goals_prevented": -0.66,
       "goals_prevented_p96": -1.19,
-      "previous_rank": 32,
-      "rank_change": 1,
-      "keeperiq_change": 3.4,
+      "previous_rank": 31,
+      "rank_change": 0,
+      "keeperiq_change": -0.2,
       "components": {
         "shot_stopping": {
-          "observed_p96": -1.164,
-          "adjusted_p96": 0.064,
-          "baseline_p96": 0.076,
+          "observed_p96": -1.163,
+          "adjusted_p96": 0.062,
+          "baseline_p96": 0.073,
           "total": -0.642,
           "raw_total": -0.657,
-          "percentile": 39.6,
+          "percentile": 43.0,
           "observed_percentile": 0.0,
           "opportunities": 4,
           "opportunities_p96": 7.25,
@@ -590,8 +597,8 @@
         },
         "claiming": {
           "observed_p96": 0.0,
-          "adjusted_p96": -0.001,
-          "baseline_p96": -0.001,
+          "adjusted_p96": -0.0,
+          "baseline_p96": -0.0,
           "total": 0.0,
           "raw_total": 0.0,
           "percentile": 31.9,
@@ -607,7 +614,7 @@
           "total": 0.001,
           "raw_total": 0.0,
           "percentile": 48.5,
-          "observed_percentile": 34.3,
+          "observed_percentile": 37.8,
           "opportunities": 0,
           "opportunities_p96": 0.0,
           "reliability": 0.0
@@ -618,7 +625,7 @@
           "baseline_p96": -0.008,
           "total": -0.006,
           "raw_total": 0.027,
-          "percentile": 45.3,
+          "percentile": 45.2,
           "observed_percentile": 37.1,
           "opportunities": 13,
           "opportunities_p96": 23.55,
@@ -630,8 +637,8 @@
           "baseline_p96": 0.002,
           "total": 0.002,
           "raw_total": -0.001,
-          "percentile": 32.4,
-          "observed_percentile": 43.7,
+          "percentile": 32.6,
+          "observed_percentile": 43.9,
           "opportunities": 6,
           "opportunities_p96": 10.87,
           "reliability": 0.001
@@ -914,6 +921,13 @@
           "rank": 32,
           "keeperiq": 41.0,
           "adj_total_p96": 0.0478
+        },
+        {
+          "captured_at": "2026-11-28T21:45:51Z",
+          "max_match_date": "2026-11-28",
+          "rank": 31,
+          "keeperiq": 44.4,
+          "adj_total_p96": 0.0488
         }
       ],
       "team_stints": [
@@ -946,9 +960,9 @@
     "talent_low": -0.12,
     "talent_high": 0.21,
     "talent_sd": 0.099,
-    "keeperiq": 35.3,
+    "keeperiq": 35.4,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.8,
+    "keeperiq_high": 95.7,
     "rank": 39,
     "weights": {
       "league_prior": 0.964,
