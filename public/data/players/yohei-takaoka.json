@@ -3,7 +3,7 @@
   "player_id": "7VqG07YAQv",
   "slug": "yohei-takaoka",
   "name": "Yohei Takaoka",
-  "generated_at": "2026-12-02T12:28:05Z",
+  "generated_at": "2026-12-03T16:35:18Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -58,7 +58,7 @@
           "observed_p96": 0.016,
           "adjusted_p96": 0.033,
           "baseline_p96": 0.04,
-          "total": 0.672,
+          "total": 0.674,
           "raw_total": -0.421,
           "percentile": 38.2,
           "observed_percentile": 39.1,
@@ -269,7 +269,7 @@
           "matchday": 5,
           "minutes": 102.0,
           "total_ga": -0.112,
-          "total_ga_p96": -0.11,
+          "total_ga_p96": -0.1,
           "rolling_total_ga_p96": 0.06,
           "goals_conceded": 3,
           "shots_faced": 5,
@@ -893,7 +893,7 @@
           "xgoals_faced": 1.26,
           "goals_prevented": 0.26,
           "components": {
-            "shot_stopping": 0.283,
+            "shot_stopping": 0.284,
             "handling": -0.121,
             "claiming": 0.0,
             "sweeping": -0.03,
@@ -972,7 +972,7 @@
           "date": "2025-11-23",
           "matchday": 41,
           "minutes": 143.0,
-          "total_ga": 0.139,
+          "total_ga": 0.14,
           "total_ga_p96": 0.09,
           "rolling_total_ga_p96": 0.03,
           "goals_conceded": 2,
@@ -1267,7 +1267,7 @@
           "date": "2025-12-06",
           "matchday": 43,
           "matches_in_window": 5,
-          "rate_p96": -0.21
+          "rate_p96": -0.2
         }
       ],
       "ranking_history": [
@@ -1615,7 +1615,7 @@
       "appearances": 35,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 87.6,
+      "keeperiq": 87.5,
       "adjusted_total_p96": 0.15,
       "observed_total_p96": 0.3,
       "baseline_total_p96": 0.05,
@@ -1626,7 +1626,7 @@
       "interval_se": 0.081,
       "observed_interval_low": 0.07,
       "observed_interval_high": 0.53,
-      "keeperiq_low": 24.4,
+      "keeperiq_low": 27.7,
       "keeperiq_high": 100.0,
       "rank": 4,
       "rank_observed": 8,
@@ -1645,16 +1645,16 @@
       "goals_prevented_p96": 0.23,
       "previous_rank": 4,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.258,
           "adjusted_p96": 0.13,
           "baseline_p96": 0.059,
-          "total": 9.444,
+          "total": 9.445,
           "raw_total": 8.488,
           "percentile": 84.6,
-          "observed_percentile": 87.6,
+          "observed_percentile": 87.5,
           "opportunities": 117,
           "opportunities_p96": 3.2,
           "reliability": 0.298
@@ -1665,8 +1665,8 @@
           "baseline_p96": -0.011,
           "total": 0.13,
           "raw_total": 0.099,
-          "percentile": 98.2,
-          "observed_percentile": 92.4,
+          "percentile": 98.3,
+          "observed_percentile": 96.0,
           "opportunities": 85,
           "opportunities_p96": 2.32,
           "reliability": 0.226
@@ -1677,8 +1677,8 @@
           "baseline_p96": -0.0,
           "total": 0.012,
           "raw_total": -0.003,
-          "percentile": 42.1,
-          "observed_percentile": 39.5,
+          "percentile": 42.0,
+          "observed_percentile": 39.4,
           "opportunities": 32,
           "opportunities_p96": 0.88,
           "reliability": 0.158
@@ -1690,7 +1690,7 @@
           "total": 0.495,
           "raw_total": 0.457,
           "percentile": 94.8,
-          "observed_percentile": 82.6,
+          "observed_percentile": 82.7,
           "opportunities": 88,
           "opportunities_p96": 2.41,
           "reliability": 0.089
@@ -1701,8 +1701,8 @@
           "baseline_p96": -0.009,
           "total": 0.668,
           "raw_total": 2.85,
-          "percentile": 98.2,
-          "observed_percentile": 98.2,
+          "percentile": 98.3,
+          "observed_percentile": 98.3,
           "opportunities": 1311,
           "opportunities_p96": 35.86,
           "reliability": 0.908
@@ -1711,10 +1711,10 @@
           "observed_p96": 0.009,
           "adjusted_p96": 0.004,
           "baseline_p96": 0.003,
-          "total": 0.33,
+          "total": 0.329,
           "raw_total": 0.14,
           "percentile": 94.6,
-          "observed_percentile": 87.5,
+          "observed_percentile": 87.6,
           "opportunities": 1233,
           "opportunities_p96": 33.72,
           "reliability": 0.198
@@ -1726,7 +1726,7 @@
           {
             "component": "total",
             "label": "Complete impact",
-            "percentile": 87.6,
+            "percentile": 87.5,
             "band": "elite",
             "opportunities": null,
             "text": "Top-tier complete impact once every component is valued together."
@@ -1734,7 +1734,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 98.2,
+            "percentile": 98.3,
             "band": "elite",
             "opportunities": 85,
             "text": "Elite adjusted handling percentile."
@@ -1742,7 +1742,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 98.2,
+            "percentile": 98.3,
             "band": "elite",
             "opportunities": 1311,
             "text": "Elite adjusted passing percentile."
@@ -2251,7 +2251,7 @@
           "xgoals_faced": 1.59,
           "goals_prevented": 1.59,
           "components": {
-            "shot_stopping": 1.621,
+            "shot_stopping": 1.622,
             "handling": 0.038,
             "claiming": -0.021,
             "sweeping": 0.001,
@@ -3106,8 +3106,8 @@
     "talent_high": 0.22,
     "talent_sd": 0.062,
     "keeperiq": 91.4,
-    "keeperiq_low": 23.1,
-    "keeperiq_high": 97.6,
+    "keeperiq_low": 23.2,
+    "keeperiq_high": 97.5,
     "rank": 5,
     "weights": {
       "league_prior": 0.373,

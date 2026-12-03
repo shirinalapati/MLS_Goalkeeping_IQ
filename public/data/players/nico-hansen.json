@@ -3,7 +3,7 @@
   "player_id": "N6MmeEN0ME",
   "slug": "nico-hansen",
   "name": "Nico Hansen",
-  "generated_at": "2026-12-02T12:28:05Z",
+  "generated_at": "2026-12-03T16:35:18Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -58,7 +58,7 @@
           "observed_p96": 0.401,
           "adjusted_p96": 0.097,
           "baseline_p96": 0.047,
-          "total": 4.192,
+          "total": 4.193,
           "raw_total": 3.919,
           "percentile": 82.8,
           "observed_percentile": 98.5,
@@ -230,7 +230,7 @@
             "claiming": 0.002,
             "sweeping": 0.004,
             "passing": 0.03,
-            "fielding": 0.004
+            "fielding": 0.003
           }
         },
         {
@@ -313,7 +313,7 @@
           "xgoals_faced": 0.8,
           "goals_prevented": 0.8,
           "components": {
-            "shot_stopping": 0.821,
+            "shot_stopping": 0.822,
             "handling": 0.034,
             "claiming": 0.004,
             "sweeping": -0.007,
@@ -798,19 +798,19 @@
       "keeperiq": 28.8,
       "adjusted_total_p96": 0.02,
       "observed_total_p96": -0.03,
-      "baseline_total_p96": 0.06,
+      "baseline_total_p96": 0.05,
       "adjusted_total": -0.65,
       "reliability": 0.309,
       "interval_low": -0.1,
       "interval_high": 0.15,
       "interval_se": 0.074,
-      "observed_interval_low": -0.21,
+      "observed_interval_low": -0.2,
       "observed_interval_high": 0.16,
       "keeperiq_low": 0.0,
       "keeperiq_high": 85.8,
       "rank": 44,
       "rank_observed": 32,
-      "rank_goals_conceded": 14,
+      "rank_goals_conceded": 15,
       "rank_pool": 24,
       "rank_goals_conceded_pool": 8,
       "rank_disagreement": -16,
@@ -825,13 +825,13 @@
       "goals_prevented_p96": -0.04,
       "previous_rank": 44,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.018,
           "adjusted_p96": 0.045,
-          "baseline_p96": 0.069,
-          "total": -0.443,
+          "baseline_p96": 0.068,
+          "total": -0.442,
           "raw_total": -1.076,
           "percentile": 33.5,
           "observed_percentile": 34.9,
@@ -845,7 +845,7 @@
           "baseline_p96": -0.012,
           "total": 0.264,
           "raw_total": 0.243,
-          "percentile": 95.3,
+          "percentile": 95.4,
           "observed_percentile": 98.8,
           "opportunities": 68,
           "opportunities_p96": 2.81,
@@ -854,11 +854,11 @@
         "claiming": {
           "observed_p96": 0.0,
           "adjusted_p96": -0.0,
-          "baseline_p96": -0.001,
+          "baseline_p96": -0.0,
           "total": 0.006,
           "raw_total": -0.004,
-          "percentile": 36.6,
-          "observed_percentile": 36.6,
+          "percentile": 36.5,
+          "observed_percentile": 36.5,
           "opportunities": 28,
           "opportunities_p96": 1.16,
           "reliability": 0.141
@@ -870,7 +870,7 @@
           "total": -0.151,
           "raw_total": -0.176,
           "percentile": 88.9,
-          "observed_percentile": 13.0,
+          "observed_percentile": 16.6,
           "opportunities": 82,
           "opportunities_p96": 3.39,
           "reliability": 0.084
@@ -891,7 +891,7 @@
           "observed_p96": 0.011,
           "adjusted_p96": 0.004,
           "baseline_p96": 0.003,
-          "total": 0.256,
+          "total": 0.255,
           "raw_total": 0.13,
           "percentile": 90.3,
           "observed_percentile": 90.5,
@@ -900,13 +900,13 @@
           "reliability": 0.126
         }
       },
-      "archetype": "Proactive Sweeper",
+      "archetype": "Sweeper-Keeper Receiver",
       "notes": {
         "strengths": [
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 95.3,
+            "percentile": 95.4,
             "band": "elite",
             "opportunities": 68,
             "text": "Elite adjusted handling percentile."
@@ -1041,7 +1041,7 @@
           "date": "2026-05-17",
           "matchday": 14,
           "minutes": 101.0,
-          "total_ga": -0.207,
+          "total_ga": -0.206,
           "total_ga_p96": -0.2,
           "rolling_total_ga_p96": -0.18,
           "goals_conceded": 2,
@@ -1050,7 +1050,7 @@
           "xgoals_faced": 1.68,
           "goals_prevented": -0.32,
           "components": {
-            "shot_stopping": -0.294,
+            "shot_stopping": -0.293,
             "handling": 0.031,
             "claiming": 0.003,
             "sweeping": -0.003,
@@ -1163,7 +1163,7 @@
             "shot_stopping": 0.417,
             "handling": -0.056,
             "claiming": 0.006,
-            "sweeping": -0.014,
+            "sweeping": -0.013,
             "passing": 0.005,
             "fielding": 0.008
           }
@@ -1207,7 +1207,7 @@
             "shot_stopping": -0.687,
             "handling": -0.028,
             "claiming": 0.0,
-            "sweeping": 0.143,
+            "sweeping": 0.144,
             "passing": 0.017,
             "fielding": 0.009
           }
@@ -1248,7 +1248,7 @@
           "xgoals_faced": 0.16,
           "goals_prevented": 0.16,
           "components": {
-            "shot_stopping": 0.19,
+            "shot_stopping": 0.191,
             "handling": 0.041,
             "claiming": 0.002,
             "sweeping": 0.001,
@@ -1942,10 +1942,10 @@
     "talent_low": -0.07,
     "talent_high": 0.19,
     "talent_sd": 0.079,
-    "keeperiq": 56.2,
+    "keeperiq": 52.9,
     "keeperiq_low": 2.3,
     "keeperiq_high": 95.7,
-    "rank": 23,
+    "rank": 24,
     "weights": {
       "league_prior": 0.617,
       "prior_season": 0.107,

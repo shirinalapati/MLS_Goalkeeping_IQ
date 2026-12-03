@@ -3,7 +3,7 @@
   "player_id": "odMX7wpAQY",
   "slug": "jordan-farr",
   "name": "Jordan Farr",
-  "generated_at": "2026-12-02T12:28:05Z",
+  "generated_at": "2026-12-03T16:35:18Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -185,7 +185,7 @@
           "date": "2025-10-04",
           "matchday": 35,
           "minutes": 82.0,
-          "total_ga": 0.199,
+          "total_ga": 0.2,
           "total_ga_p96": 0.23,
           "rolling_total_ga_p96": -0.76,
           "goals_conceded": 0,
@@ -590,7 +590,7 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 66.8,
+      "keeperiq": 66.9,
       "adjusted_total_p96": 0.07,
       "observed_total_p96": 0.48,
       "baseline_total_p96": 0.06,
@@ -620,16 +620,16 @@
       "goals_prevented_p96": 0.42,
       "previous_rank": 13,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": 0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.443,
-          "adjusted_p96": 0.078,
-          "baseline_p96": 0.073,
+          "adjusted_p96": 0.077,
+          "baseline_p96": 0.071,
           "total": 0.448,
           "raw_total": 0.421,
-          "percentile": 47.7,
-          "observed_percentile": 96.4,
+          "percentile": 47.8,
+          "observed_percentile": 96.3,
           "opportunities": 5,
           "opportunities_p96": 4.95,
           "reliability": 0.018
@@ -637,11 +637,11 @@
         "handling": {
           "observed_p96": -0.029,
           "adjusted_p96": -0.013,
-          "baseline_p96": -0.013,
+          "baseline_p96": -0.012,
           "total": -0.03,
           "raw_total": -0.031,
-          "percentile": 44.9,
-          "observed_percentile": 7.8,
+          "percentile": 48.2,
+          "observed_percentile": 7.7,
           "opportunities": 4,
           "opportunities_p96": 3.96,
           "reliability": 0.014
@@ -649,7 +649,7 @@
         "claiming": {
           "observed_p96": 0.002,
           "adjusted_p96": -0.0,
-          "baseline_p96": -0.001,
+          "baseline_p96": -0.0,
           "total": 0.002,
           "raw_total": 0.002,
           "percentile": 31.9,
@@ -660,7 +660,7 @@
         },
         "sweeping": {
           "observed_p96": 0.011,
-          "adjusted_p96": 0.004,
+          "adjusted_p96": 0.003,
           "baseline_p96": 0.003,
           "total": 0.011,
           "raw_total": 0.01,
@@ -676,7 +676,7 @@
           "baseline_p96": -0.009,
           "total": 0.052,
           "raw_total": 0.112,
-          "percentile": 86.8,
+          "percentile": 86.9,
           "observed_percentile": 100.0,
           "opportunities": 43,
           "opportunities_p96": 42.56,
@@ -689,7 +689,7 @@
           "total": 0.006,
           "raw_total": 0.001,
           "percentile": 40.6,
-          "observed_percentile": 60.1,
+          "observed_percentile": 60.2,
           "opportunities": 23,
           "opportunities_p96": 22.76,
           "reliability": 0.005
@@ -701,7 +701,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 86.8,
+            "percentile": 86.9,
             "band": "elite",
             "opportunities": 43,
             "text": "Elite adjusted passing percentile."
@@ -845,7 +845,7 @@
     "talent_low": -0.13,
     "talent_high": 0.2,
     "talent_sd": 0.098,
-    "keeperiq": 31.3,
+    "keeperiq": 31.4,
     "keeperiq_low": 0.0,
     "keeperiq_high": 95.7,
     "rank": 47,

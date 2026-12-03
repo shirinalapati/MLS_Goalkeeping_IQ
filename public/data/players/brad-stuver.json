@@ -3,7 +3,7 @@
   "player_id": "p6qbeEd350",
   "slug": "brad-stuver",
   "name": "Brad Stuver",
-  "generated_at": "2026-12-02T12:28:05Z",
+  "generated_at": "2026-12-03T16:35:18Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -58,7 +58,7 @@
           "observed_p96": 0.086,
           "adjusted_p96": 0.063,
           "baseline_p96": 0.05,
-          "total": 3.27,
+          "total": 3.272,
           "raw_total": 2.277,
           "percentile": 67.8,
           "observed_percentile": 60.4,
@@ -224,7 +224,7 @@
           "matchday": 3,
           "minutes": 106.0,
           "total_ga": -0.16,
-          "total_ga_p96": -0.15,
+          "total_ga_p96": -0.14,
           "rolling_total_ga_p96": -0.19,
           "goals_conceded": 1,
           "shots_faced": 3,
@@ -474,7 +474,7 @@
           "xgoals_faced": 0.21,
           "goals_prevented": 0.21,
           "components": {
-            "shot_stopping": 0.238,
+            "shot_stopping": 0.239,
             "handling": 0.026,
             "claiming": 0.006,
             "sweeping": 0.001,
@@ -519,7 +519,7 @@
           "goals_prevented": -0.19,
           "components": {
             "shot_stopping": -0.163,
-            "handling": 0.006,
+            "handling": 0.007,
             "claiming": 0.0,
             "sweeping": -0.006,
             "passing": 0.048,
@@ -685,7 +685,7 @@
           "date": "2025-08-10",
           "matchday": 27,
           "minutes": 108.0,
-          "total_ga": -1.241,
+          "total_ga": -1.24,
           "total_ga_p96": -1.1,
           "rolling_total_ga_p96": 0.2,
           "goals_conceded": 2,
@@ -694,7 +694,7 @@
           "xgoals_faced": 1.0,
           "goals_prevented": -1.0,
           "components": {
-            "shot_stopping": -0.969,
+            "shot_stopping": -0.968,
             "handling": -0.246,
             "claiming": 0.001,
             "sweeping": 0.001,
@@ -950,7 +950,7 @@
           "matchday": 39,
           "minutes": 103.0,
           "total_ga": -1.819,
-          "total_ga_p96": -1.7,
+          "total_ga_p96": -1.69,
           "rolling_total_ga_p96": 0.13,
           "goals_conceded": 4,
           "shots_faced": 5,
@@ -1539,8 +1539,8 @@
       "interval_low": 0.0,
       "interval_high": 0.28,
       "interval_se": 0.085,
-      "observed_interval_low": -0.01,
-      "observed_interval_high": 0.51,
+      "observed_interval_low": -0.02,
+      "observed_interval_high": 0.52,
       "keeperiq_low": 20.6,
       "keeperiq_high": 100.0,
       "rank": 5,
@@ -1565,8 +1565,8 @@
         "shot_stopping": {
           "observed_p96": 0.257,
           "adjusted_p96": 0.143,
-          "baseline_p96": 0.086,
-          "total": 7.88,
+          "baseline_p96": 0.085,
+          "total": 7.881,
           "raw_total": 7.076,
           "percentile": 87.8,
           "observed_percentile": 84.3,
@@ -1589,7 +1589,7 @@
         "claiming": {
           "observed_p96": -0.001,
           "adjusted_p96": -0.001,
-          "baseline_p96": -0.001,
+          "baseline_p96": -0.0,
           "total": -0.039,
           "raw_total": -0.052,
           "percentile": 29.0,
@@ -1602,10 +1602,10 @@
           "observed_p96": -0.002,
           "adjusted_p96": 0.003,
           "baseline_p96": 0.003,
-          "total": -0.075,
+          "total": -0.074,
           "raw_total": -0.107,
           "percentile": 26.9,
-          "observed_percentile": 28.2,
+          "observed_percentile": 25.0,
           "opportunities": 43,
           "opportunities_p96": 1.4,
           "reliability": 0.046
@@ -1616,8 +1616,8 @@
           "baseline_p96": -0.009,
           "total": 0.345,
           "raw_total": 2.178,
-          "percentile": 95.0,
-          "observed_percentile": 95.0,
+          "percentile": 95.1,
+          "observed_percentile": 95.1,
           "opportunities": 1157,
           "opportunities_p96": 37.66,
           "reliability": 0.897
@@ -1628,14 +1628,14 @@
           "baseline_p96": 0.003,
           "total": 0.199,
           "raw_total": 0.04,
-          "percentile": 77.4,
-          "observed_percentile": 61.6,
+          "percentile": 77.5,
+          "observed_percentile": 61.7,
           "opportunities": 785,
           "opportunities_p96": 25.55,
           "reliability": 0.136
         }
       },
-      "archetype": "Busy Handler",
+      "archetype": "High-Volume Shot Stopper",
       "notes": {
         "strengths": [
           {
@@ -1649,7 +1649,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 95.0,
+            "percentile": 95.1,
             "band": "elite",
             "opportunities": 1157,
             "text": "Elite adjusted passing percentile."
@@ -1665,7 +1665,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 77.4,
+            "percentile": 77.5,
             "band": "strong",
             "opportunities": 785,
             "text": "Strong fielding contribution."
@@ -1828,7 +1828,7 @@
             "claiming": 0.0,
             "sweeping": 0.001,
             "passing": 0.039,
-            "fielding": 0.012
+            "fielding": 0.011
           }
         },
         {
@@ -1990,7 +1990,7 @@
           "date": "2026-05-17",
           "matchday": 14,
           "minutes": 97.0,
-          "total_ga": 0.228,
+          "total_ga": 0.229,
           "total_ga_p96": 0.23,
           "rolling_total_ga_p96": 0.41,
           "goals_conceded": 2,
@@ -2175,7 +2175,7 @@
           "xgoals_faced": 0.79,
           "goals_prevented": -0.21,
           "components": {
-            "shot_stopping": -0.186,
+            "shot_stopping": -0.185,
             "handling": -0.059,
             "claiming": -0.017,
             "sweeping": -0.03,
@@ -2232,7 +2232,7 @@
           "date": "2026-09-20",
           "matchday": 27,
           "minutes": 106.0,
-          "total_ga": 1.847,
+          "total_ga": 1.848,
           "total_ga_p96": 1.67,
           "rolling_total_ga_p96": 0.37,
           "goals_conceded": 0,
@@ -2862,8 +2862,8 @@
     "talent_high": 0.23,
     "talent_sd": 0.072,
     "keeperiq": 87.7,
-    "keeperiq_low": 15.8,
-    "keeperiq_high": 97.6,
+    "keeperiq_low": 15.9,
+    "keeperiq_high": 100.0,
     "rank": 6,
     "weights": {
       "league_prior": 0.514,

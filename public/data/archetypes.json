@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-02T12:28:05Z",
+  "generated_at": "2026-12-03T16:35:18Z",
   "methodology_version": "1.0.0",
   "default_season": 2025,
   "seasons": {
@@ -874,178 +874,98 @@
       "profiles": [
         {
           "cluster_id": 0,
-          "label": "Low-Involvement Keeper",
-          "description": "Below-average involvement across most dimensions, typically behind a controlling side.",
-          "size": 4,
-          "distinctive_variables": [],
+          "label": "Sweeper-Keeper Receiver",
+          "description": "Receives and secures loose balls and back-passes very frequently.",
+          "size": 15,
+          "distinctive_variables": [
+            "fielding_actions_p96",
+            "passing_actions_p96",
+            "sweeping_actions_p96"
+          ],
           "centroid": {
-            "claiming_actions_p96": -1.196,
-            "sweeping_actions_p96": -1.271,
-            "passing_actions_p96": -1.483,
-            "fielding_actions_p96": -1.168,
-            "handling_actions_p96": -0.094,
-            "shot_stopping_actions_p96": -0.214
+            "claiming_actions_p96": -0.278,
+            "sweeping_actions_p96": 0.575,
+            "passing_actions_p96": 0.733,
+            "fielding_actions_p96": 0.748,
+            "handling_actions_p96": -0.66,
+            "shot_stopping_actions_p96": -0.705
           },
           "centroid_raw": {
-            "claiming_actions_p96": 0.78,
-            "sweeping_actions_p96": 1.08,
-            "passing_actions_p96": 25.82,
-            "fielding_actions_p96": 14.96,
-            "handling_actions_p96": 2.95,
-            "shot_stopping_actions_p96": 4.35
+            "claiming_actions_p96": 1.04,
+            "sweeping_actions_p96": 2.2,
+            "passing_actions_p96": 34.64,
+            "fielding_actions_p96": 26.34,
+            "handling_actions_p96": 2.63,
+            "shot_stopping_actions_p96": 3.98
           },
-          "median_keeperiq": 54.6
+          "median_keeperiq": 37.9
         },
         {
           "cluster_id": 1,
-          "label": "Sweeper-Keeper Receiver",
-          "description": "Receives and secures loose balls and back-passes very frequently.",
-          "size": 11,
+          "label": "High-Volume Shot Stopper",
+          "description": "Faces a heavy shot workload, usually behind a defence that concedes chances.",
+          "size": 13,
           "distinctive_variables": [
-            "fielding_actions_p96",
-            "passing_actions_p96"
-          ],
-          "centroid": {
-            "claiming_actions_p96": -0.609,
-            "sweeping_actions_p96": -0.088,
-            "passing_actions_p96": 0.553,
-            "fielding_actions_p96": 0.753,
-            "handling_actions_p96": -0.77,
-            "shot_stopping_actions_p96": -0.884
-          },
-          "centroid_raw": {
-            "claiming_actions_p96": 0.95,
-            "sweeping_actions_p96": 1.8,
-            "passing_actions_p96": 33.93,
-            "fielding_actions_p96": 26.37,
-            "handling_actions_p96": 2.57,
-            "shot_stopping_actions_p96": 3.85
-          },
-          "median_keeperiq": 46.0
-        },
-        {
-          "cluster_id": 2,
-          "label": "Busy Handler",
-          "description": "Deals with a high rate of post-shot situations, parries, and rebounds.",
-          "size": 6,
-          "distinctive_variables": [
+            "shot_stopping_actions_p96",
             "handling_actions_p96",
-            "shot_stopping_actions_p96"
-          ],
-          "centroid": {
-            "claiming_actions_p96": 0.376,
-            "sweeping_actions_p96": -0.885,
-            "passing_actions_p96": 0.351,
-            "fielding_actions_p96": 0.039,
-            "handling_actions_p96": 1.558,
-            "shot_stopping_actions_p96": 1.352
-          },
-          "centroid_raw": {
-            "claiming_actions_p96": 1.23,
-            "sweeping_actions_p96": 1.31,
-            "passing_actions_p96": 33.12,
-            "fielding_actions_p96": 22.13,
-            "handling_actions_p96": 3.88,
-            "shot_stopping_actions_p96": 5.54
-          },
-          "median_keeperiq": 76.8
-        },
-        {
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "description": "Attacks crosses and set pieces at an unusually high rate.",
-          "size": 10,
-          "distinctive_variables": [
-            "claiming_actions_p96",
-            "shot_stopping_actions_p96"
-          ],
-          "centroid": {
-            "claiming_actions_p96": 0.782,
-            "sweeping_actions_p96": 0.359,
-            "passing_actions_p96": -0.521,
-            "fielding_actions_p96": -0.603,
-            "handling_actions_p96": 0.366,
-            "shot_stopping_actions_p96": 0.629
-          },
-          "centroid_raw": {
-            "claiming_actions_p96": 1.34,
-            "sweeping_actions_p96": 2.07,
-            "passing_actions_p96": 29.65,
-            "fielding_actions_p96": 18.31,
-            "handling_actions_p96": 3.21,
-            "shot_stopping_actions_p96": 4.99
-          },
-          "median_keeperiq": 35.8
-        },
-        {
-          "cluster_id": 4,
-          "label": "Proactive Sweeper",
-          "description": "Steps well outside the penalty area more often than most MLS goalkeepers.",
-          "size": 3,
-          "distinctive_variables": [
-            "sweeping_actions_p96",
-            "passing_actions_p96",
-            "fielding_actions_p96"
-          ],
-          "centroid": {
-            "claiming_actions_p96": 0.103,
-            "sweeping_actions_p96": 1.851,
-            "passing_actions_p96": 1.643,
-            "fielding_actions_p96": 1.463,
-            "handling_actions_p96": -0.31,
-            "shot_stopping_actions_p96": -0.298
-          },
-          "centroid_raw": {
-            "claiming_actions_p96": 1.15,
-            "sweeping_actions_p96": 2.98,
-            "passing_actions_p96": 38.27,
-            "fielding_actions_p96": 30.59,
-            "handling_actions_p96": 2.83,
-            "shot_stopping_actions_p96": 4.29
-          },
-          "median_keeperiq": 23.7
-        },
-        {
-          "cluster_id": 5,
-          "label": "Proactive Sweeper (Secondary)",
-          "description": "Steps well outside the penalty area more often than most MLS goalkeepers.",
-          "size": 2,
-          "distinctive_variables": [
-            "sweeping_actions_p96",
             "claiming_actions_p96"
           ],
           "centroid": {
-            "claiming_actions_p96": 0.55,
-            "sweeping_actions_p96": 1.111,
-            "passing_actions_p96": -0.987,
-            "fielding_actions_p96": -1.099,
-            "handling_actions_p96": -1.615,
-            "shot_stopping_actions_p96": -1.468
+            "claiming_actions_p96": 0.788,
+            "sweeping_actions_p96": -0.164,
+            "passing_actions_p96": -0.06,
+            "fielding_actions_p96": -0.297,
+            "handling_actions_p96": 1.009,
+            "shot_stopping_actions_p96": 1.011
           },
           "centroid_raw": {
-            "claiming_actions_p96": 1.27,
-            "sweeping_actions_p96": 2.53,
-            "passing_actions_p96": 27.8,
-            "fielding_actions_p96": 15.37,
-            "handling_actions_p96": 2.09,
-            "shot_stopping_actions_p96": 3.41
+            "claiming_actions_p96": 1.34,
+            "sweeping_actions_p96": 1.75,
+            "passing_actions_p96": 31.49,
+            "fielding_actions_p96": 20.13,
+            "handling_actions_p96": 3.56,
+            "shot_stopping_actions_p96": 5.27
           },
-          "median_keeperiq": 33.1
+          "median_keeperiq": 65.2
+        },
+        {
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "description": "Below-average involvement across most dimensions, typically behind a controlling side.",
+          "size": 8,
+          "distinctive_variables": [],
+          "centroid": {
+            "claiming_actions_p96": -0.759,
+            "sweeping_actions_p96": -0.812,
+            "passing_actions_p96": -1.278,
+            "fielding_actions_p96": -0.92,
+            "handling_actions_p96": -0.403,
+            "shot_stopping_actions_p96": -0.321
+          },
+          "centroid_raw": {
+            "claiming_actions_p96": 0.9,
+            "sweeping_actions_p96": 1.36,
+            "passing_actions_p96": 26.65,
+            "fielding_actions_p96": 16.43,
+            "handling_actions_p96": 2.77,
+            "shot_stopping_actions_p96": 4.27
+          },
+          "median_keeperiq": 36.3
         }
       ],
       "diagnostics": {
-        "chosen_k": 6,
+        "chosen_k": 3,
         "silhouette_scores": {
-          "3": 0.2557,
-          "4": 0.2393,
-          "5": 0.2543,
-          "6": 0.2574
+          "3": 0.2707,
+          "4": 0.2336,
+          "5": 0.233,
+          "6": 0.2657
         },
         "inertia": {
-          "3": 111.5937,
-          "4": 93.0173,
-          "5": 78.8731,
-          "6": 67.2111
+          "3": 111.4373,
+          "4": 91.7699,
+          "5": 79.974,
+          "6": 66.7164
         },
         "variables": [
           "claiming_actions_p96",
@@ -1062,89 +982,13 @@
       },
       "members": [
         {
-          "player_id": "odMXRoXoqY",
-          "slug": "matt-freese",
-          "name": "Matt Freese",
-          "team": "New York City FC",
-          "cluster_id": 0,
-          "label": "Low-Involvement Keeper",
-          "keeperiq": 72.1,
-          "adjusted_total_p96": 0.09,
-          "minutes": 3267.0,
-          "involvement": {
-            "shot_stopping": 4.41,
-            "handling": 3.2,
-            "claiming": 0.68,
-            "sweeping": 0.76,
-            "passing": 26.39,
-            "fielding": 18.01
-          }
-        },
-        {
-          "player_id": "a35rymlLML",
-          "slug": "drake-callender",
-          "name": "Drake Callender",
-          "team": "Minnesota United FC",
-          "cluster_id": 0,
-          "label": "Low-Involvement Keeper",
-          "keeperiq": 56.8,
-          "adjusted_total_p96": 0.06,
-          "minutes": 3389.0,
-          "involvement": {
-            "shot_stopping": 4.45,
-            "handling": 2.89,
-            "claiming": 0.59,
-            "sweeping": 1.64,
-            "passing": 26.37,
-            "fielding": 13.43
-          }
-        },
-        {
-          "player_id": "EGMP4WVMaY",
-          "slug": "hugo-lloris",
-          "name": "Hugo Lloris",
-          "team": "Los Angeles FC",
-          "cluster_id": 0,
-          "label": "Low-Involvement Keeper",
-          "keeperiq": 52.4,
-          "adjusted_total_p96": 0.05,
-          "minutes": 3125.0,
-          "involvement": {
-            "shot_stopping": 3.72,
-            "handling": 2.64,
-            "claiming": 0.8,
-            "sweeping": 0.8,
-            "passing": 23.9,
-            "fielding": 13.21
-          }
-        },
-        {
-          "player_id": "gjMNeXBpQK",
-          "slug": "roman-celentano",
-          "name": "Roman Celentano",
-          "team": "FC Cincinnati",
-          "cluster_id": 0,
-          "label": "Low-Involvement Keeper",
-          "keeperiq": 10.6,
-          "adjusted_total_p96": -0.01,
-          "minutes": 3389.0,
-          "involvement": {
-            "shot_stopping": 4.84,
-            "handling": 3.06,
-            "claiming": 1.05,
-            "sweeping": 1.1,
-            "passing": 26.63,
-            "fielding": 15.18
-          }
-        },
-        {
           "player_id": "jYQJagNWqG",
           "slug": "brian-schwake",
           "name": "Brian Schwake",
           "team": "Nashville SC",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 94.6,
+          "keeperiq": 94.5,
           "adjusted_total_p96": 0.17,
           "minutes": 3545.0,
           "involvement": {
@@ -1161,9 +1005,9 @@
           "slug": "yohei-takaoka",
           "name": "Yohei Takaoka",
           "team": "Vancouver Whitecaps FC",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 87.6,
+          "keeperiq": 87.5,
           "adjusted_total_p96": 0.15,
           "minutes": 3510.0,
           "involvement": {
@@ -1180,7 +1024,7 @@
           "slug": "daniel",
           "name": "Daniel",
           "team": "FC Dallas",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
           "keeperiq": 81.5,
           "adjusted_total_p96": 0.11,
@@ -1190,7 +1034,7 @@
             "handling": 2.78,
             "claiming": 0.83,
             "sweeping": 1.84,
-            "passing": 31.98,
+            "passing": 32.01,
             "fielding": 20.54
           }
         },
@@ -1199,9 +1043,9 @@
           "slug": "patrick-schulte",
           "name": "Patrick Schulte",
           "team": "Columbus Crew",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 60.3,
+          "keeperiq": 60.4,
           "adjusted_total_p96": 0.07,
           "minutes": 3688.0,
           "involvement": {
@@ -1218,9 +1062,9 @@
           "slug": "sebastian-breza",
           "name": "Sebastian Breza",
           "team": "CF Montréal",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 54.5,
+          "keeperiq": 51.5,
           "adjusted_total_p96": 0.06,
           "minutes": 1108.0,
           "involvement": {
@@ -1233,41 +1077,60 @@
           }
         },
         {
-          "player_id": "KAqBgD4Qbg",
-          "slug": "jonathan-bond",
-          "name": "Jonathan Bond",
-          "team": "Houston Dynamo FC",
-          "cluster_id": 1,
-          "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 46.0,
-          "adjusted_total_p96": 0.05,
-          "minutes": 3508.0,
-          "involvement": {
-            "shot_stopping": 3.58,
-            "handling": 2.49,
-            "claiming": 1.12,
-            "sweeping": 1.89,
-            "passing": 33.03,
-            "fielding": 26.98
-          }
-        },
-        {
           "player_id": "gOMnlA96qw",
           "slug": "chris-brady",
           "name": "Chris Brady",
           "team": "Chicago Fire FC",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 37.8,
-          "adjusted_total_p96": 0.04,
+          "keeperiq": 46.1,
+          "adjusted_total_p96": 0.05,
           "minutes": 3445.0,
           "involvement": {
             "shot_stopping": 4.18,
             "handling": 2.65,
             "claiming": 1.2,
             "sweeping": 1.17,
-            "passing": 32.8,
-            "fielding": 22.82
+            "passing": 32.83,
+            "fielding": 22.85
+          }
+        },
+        {
+          "player_id": "0x5g2mYrM7",
+          "slug": "michael-collodi",
+          "name": "Michael Collodi",
+          "team": "FC Dallas",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 40.4,
+          "adjusted_total_p96": 0.04,
+          "minutes": 1332.0,
+          "involvement": {
+            "shot_stopping": 3.53,
+            "handling": 2.23,
+            "claiming": 1.51,
+            "sweeping": 2.95,
+            "passing": 29.98,
+            "fielding": 14.7
+          }
+        },
+        {
+          "player_id": "KAqBgD4Qbg",
+          "slug": "jonathan-bond",
+          "name": "Jonathan Bond",
+          "team": "Houston Dynamo FC",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 37.9,
+          "adjusted_total_p96": 0.04,
+          "minutes": 3617.0,
+          "involvement": {
+            "shot_stopping": 3.64,
+            "handling": 2.49,
+            "claiming": 1.11,
+            "sweeping": 1.88,
+            "passing": 33.26,
+            "fielding": 27.1
           }
         },
         {
@@ -1275,7 +1138,7 @@
           "slug": "rafael-cabral",
           "name": "Rafael Cabral",
           "team": "Real Salt Lake",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
           "keeperiq": 34.3,
           "adjusted_total_p96": 0.03,
@@ -1290,11 +1153,87 @@
           }
         },
         {
+          "player_id": "N6MmeEN0ME",
+          "slug": "nico-hansen",
+          "name": "Nico Hansen",
+          "team": "Colorado Rapids",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 28.8,
+          "adjusted_total_p96": 0.02,
+          "minutes": 2325.0,
+          "involvement": {
+            "shot_stopping": 4.05,
+            "handling": 2.81,
+            "claiming": 1.16,
+            "sweeping": 3.39,
+            "passing": 38.73,
+            "fielding": 29.73
+          }
+        },
+        {
+          "player_id": "BLMv64wlMx",
+          "slug": "duran-michael-ferree",
+          "name": "Duran Michael Ferree",
+          "team": "San Diego FC",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 27.0,
+          "adjusted_total_p96": 0.01,
+          "minutes": 1453.0,
+          "involvement": {
+            "shot_stopping": 4.62,
+            "handling": 2.91,
+            "claiming": 1.06,
+            "sweeping": 2.58,
+            "passing": 41.03,
+            "fielding": 34.49
+          }
+        },
+        {
+          "player_id": "ljqEjOpzQx",
+          "slug": "zack-steffen",
+          "name": "Zack Steffen",
+          "team": "Colorado Rapids",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 21.0,
+          "adjusted_total_p96": 0.01,
+          "minutes": 937.0,
+          "involvement": {
+            "shot_stopping": 4.2,
+            "handling": 2.77,
+            "claiming": 1.23,
+            "sweeping": 2.97,
+            "passing": 35.04,
+            "fielding": 27.56
+          }
+        },
+        {
+          "player_id": "2vQ1LyOKqr",
+          "slug": "angus-gunn",
+          "name": "Angus Gunn",
+          "team": "San Jose Earthquakes",
+          "cluster_id": 0,
+          "label": "Sweeper-Keeper Receiver",
+          "keeperiq": 19.8,
+          "adjusted_total_p96": -0.0,
+          "minutes": 1612.0,
+          "involvement": {
+            "shot_stopping": 4.88,
+            "handling": 2.98,
+            "claiming": 1.01,
+            "sweeping": 2.5,
+            "passing": 31.98,
+            "fielding": 22.81
+          }
+        },
+        {
           "player_id": "zeQZJYDZQK",
           "slug": "lucas-hoyos",
           "name": "Lucas Hoyos",
           "team": "Atlanta United FC",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
           "keeperiq": 14.0,
           "adjusted_total_p96": -0.01,
@@ -1313,9 +1252,9 @@
           "slug": "dayne-st-clair",
           "name": "Dayne St. Clair",
           "team": "Inter Miami CF",
-          "cluster_id": 1,
+          "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 7.4,
+          "keeperiq": 7.5,
           "adjusted_total_p96": -0.01,
           "minutes": 3067.0,
           "involvement": {
@@ -1328,41 +1267,41 @@
           }
         },
         {
-          "player_id": "BLMva87Qxe",
-          "slug": "roman-burki",
-          "name": "Roman Bürki",
-          "team": "St. Louis City SC",
-          "cluster_id": 1,
-          "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 4.4,
-          "adjusted_total_p96": -0.02,
-          "minutes": 3041.0,
-          "involvement": {
-            "shot_stopping": 3.95,
-            "handling": 2.53,
-            "claiming": 0.79,
-            "sweeping": 1.17,
-            "passing": 30.62,
-            "fielding": 24.4
-          }
-        },
-        {
           "player_id": "Vj58BnDLQ8",
           "slug": "matt-turner",
           "name": "Matt Turner",
           "team": "New England Revolution",
-          "cluster_id": 2,
-          "label": "Busy Handler",
-          "keeperiq": 98.2,
-          "adjusted_total_p96": 0.24,
-          "minutes": 3647.0,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 98.1,
+          "adjusted_total_p96": 0.23,
+          "minutes": 3746.0,
           "involvement": {
-            "shot_stopping": 5.13,
-            "handling": 3.92,
-            "claiming": 1.16,
-            "sweeping": 1.18,
-            "passing": 32.82,
-            "fielding": 22.48
+            "shot_stopping": 5.05,
+            "handling": 3.84,
+            "claiming": 1.13,
+            "sweeping": 1.2,
+            "passing": 32.73,
+            "fielding": 22.17
+          }
+        },
+        {
+          "player_id": "7vQ7rKGYqD",
+          "slug": "andrew-thomas",
+          "name": "Andrew Thomas",
+          "team": "Seattle Sounders FC",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 91.0,
+          "adjusted_total_p96": 0.16,
+          "minutes": 3532.0,
+          "involvement": {
+            "shot_stopping": 4.65,
+            "handling": 3.37,
+            "claiming": 1.63,
+            "sweeping": 1.71,
+            "passing": 28.87,
+            "fielding": 19.08
           }
         },
         {
@@ -1370,8 +1309,8 @@
           "slug": "brad-stuver",
           "name": "Brad Stuver",
           "team": "Austin FC",
-          "cluster_id": 2,
-          "label": "Busy Handler",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
           "keeperiq": 84.3,
           "adjusted_total_p96": 0.14,
           "minutes": 2949.0,
@@ -1389,10 +1328,10 @@
           "slug": "kristijan-kahlina",
           "name": "Kristijan Kahlina",
           "team": "Charlotte FC",
-          "cluster_id": 2,
-          "label": "Busy Handler",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
           "keeperiq": 78.4,
-          "adjusted_total_p96": 0.1,
+          "adjusted_total_p96": 0.11,
           "minutes": 3671.0,
           "involvement": {
             "shot_stopping": 5.52,
@@ -1400,7 +1339,7 @@
             "claiming": 1.52,
             "sweeping": 1.15,
             "passing": 35.62,
-            "fielding": 24.74
+            "fielding": 24.79
           }
         },
         {
@@ -1408,9 +1347,9 @@
           "slug": "jt-marcinkowski",
           "name": "JT Marcinkowski",
           "team": "LA Galaxy",
-          "cluster_id": 2,
-          "label": "Busy Handler",
-          "keeperiq": 75.1,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 75.2,
           "adjusted_total_p96": 0.09,
           "minutes": 2820.0,
           "involvement": {
@@ -1423,79 +1362,22 @@
           }
         },
         {
-          "player_id": "KPqjonZyQ6",
-          "slug": "maxime-crepeau",
-          "name": "Maxime Crépeau",
-          "team": "Orlando City SC",
-          "cluster_id": 2,
-          "label": "Busy Handler",
-          "keeperiq": 42.5,
-          "adjusted_total_p96": 0.04,
-          "minutes": 3405.0,
-          "involvement": {
-            "shot_stopping": 6.12,
-            "handling": 3.95,
-            "claiming": 1.24,
-            "sweeping": 1.33,
-            "passing": 27.88,
-            "fielding": 14.24
-          }
-        },
-        {
-          "player_id": "gjMNRZE3MK",
-          "slug": "stefan-cleveland",
-          "name": "Stefan Cleveland",
-          "team": "Sporting Kansas City",
-          "cluster_id": 2,
-          "label": "Busy Handler",
-          "keeperiq": 31.2,
-          "adjusted_total_p96": 0.02,
-          "minutes": 2522.0,
-          "involvement": {
-            "shot_stopping": 5.52,
-            "handling": 3.46,
-            "claiming": 0.8,
-            "sweeping": 1.18,
-            "passing": 31.52,
-            "fielding": 21.58
-          }
-        },
-        {
-          "player_id": "7vQ7rKGYqD",
-          "slug": "andrew-thomas",
-          "name": "Andrew Thomas",
-          "team": "Seattle Sounders FC",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 91.1,
-          "adjusted_total_p96": 0.16,
-          "minutes": 3532.0,
-          "involvement": {
-            "shot_stopping": 4.65,
-            "handling": 3.37,
-            "claiming": 1.63,
-            "sweeping": 1.71,
-            "passing": 28.87,
-            "fielding": 19.08
-          }
-        },
-        {
           "player_id": "gOMnRzymMw",
           "slug": "james-pantemis",
           "name": "James Pantemis",
           "team": "Portland Timbers FC",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 68.6,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 68.7,
           "adjusted_total_p96": 0.08,
           "minutes": 3691.0,
           "involvement": {
             "shot_stopping": 5.31,
             "handling": 3.59,
-            "claiming": 1.2,
+            "claiming": 1.22,
             "sweeping": 1.98,
             "passing": 28.79,
-            "fielding": 18.86
+            "fielding": 18.88
           }
         },
         {
@@ -1503,9 +1385,9 @@
           "slug": "ethan-horvath",
           "name": "Ethan Horvath",
           "team": "New York Red Bulls",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 65.1,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 65.2,
           "adjusted_total_p96": 0.07,
           "minutes": 3442.0,
           "involvement": {
@@ -1522,9 +1404,9 @@
           "slug": "jonathan-sirois",
           "name": "Jonathan Sirois",
           "team": "FC Dallas",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 62.8,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 62.9,
           "adjusted_total_p96": 0.07,
           "minutes": 1210.0,
           "involvement": {
@@ -1537,22 +1419,41 @@
           }
         },
         {
-          "player_id": "9z5kGga5A3",
-          "slug": "sean-johnson",
-          "name": "Sean Johnson",
-          "team": "D.C. United",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 49.3,
-          "adjusted_total_p96": 0.05,
-          "minutes": 3143.0,
+          "player_id": "KPqjonZyQ6",
+          "slug": "maxime-crepeau",
+          "name": "Maxime Crépeau",
+          "team": "Orlando City SC",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 42.7,
+          "adjusted_total_p96": 0.04,
+          "minutes": 3405.0,
           "involvement": {
-            "shot_stopping": 4.92,
-            "handling": 3.24,
-            "claiming": 1.16,
-            "sweeping": 1.47,
-            "passing": 26.24,
-            "fielding": 12.16
+            "shot_stopping": 6.12,
+            "handling": 3.95,
+            "claiming": 1.24,
+            "sweeping": 1.33,
+            "passing": 27.88,
+            "fielding": 14.24
+          }
+        },
+        {
+          "player_id": "gjMNRZE3MK",
+          "slug": "stefan-cleveland",
+          "name": "Stefan Cleveland",
+          "team": "Sporting Kansas City",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 31.2,
+          "adjusted_total_p96": 0.02,
+          "minutes": 2522.0,
+          "involvement": {
+            "shot_stopping": 5.52,
+            "handling": 3.46,
+            "claiming": 0.8,
+            "sweeping": 1.18,
+            "passing": 31.52,
+            "fielding": 21.58
           }
         },
         {
@@ -1560,9 +1461,9 @@
           "slug": "cj-dos-santos",
           "name": "CJ dos Santos",
           "team": "San Diego FC",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 22.2,
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
+          "keeperiq": 25.5,
           "adjusted_total_p96": 0.01,
           "minutes": 1412.0,
           "involvement": {
@@ -1575,31 +1476,12 @@
           }
         },
         {
-          "player_id": "2vQ1LyOKqr",
-          "slug": "angus-gunn",
-          "name": "Angus Gunn",
-          "team": "San Jose Earthquakes",
-          "cluster_id": 3,
-          "label": "Box Commander",
-          "keeperiq": 19.8,
-          "adjusted_total_p96": 0.0,
-          "minutes": 1612.0,
-          "involvement": {
-            "shot_stopping": 4.88,
-            "handling": 2.98,
-            "claiming": 1.01,
-            "sweeping": 2.5,
-            "passing": 31.98,
-            "fielding": 22.81
-          }
-        },
-        {
           "player_id": "wvq9XwJ35W",
           "slug": "luka-gavran",
           "name": "Luka Gavran",
           "team": "Toronto FC",
-          "cluster_id": 3,
-          "label": "Box Commander",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
           "keeperiq": 17.3,
           "adjusted_total_p96": -0.0,
           "minutes": 3308.0,
@@ -1617,8 +1499,8 @@
           "slug": "john-pulskamp",
           "name": "John Pulskamp",
           "team": "Sporting Kansas City",
-          "cluster_id": 3,
-          "label": "Box Commander",
+          "cluster_id": 1,
+          "label": "High-Volume Shot Stopper",
           "keeperiq": 2.4,
           "adjusted_total_p96": -0.03,
           "minutes": 913.0,
@@ -1632,12 +1514,145 @@
           }
         },
         {
+          "player_id": "odMXRoXoqY",
+          "slug": "matt-freese",
+          "name": "Matt Freese",
+          "team": "New York City FC",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 72.1,
+          "adjusted_total_p96": 0.09,
+          "minutes": 3267.0,
+          "involvement": {
+            "shot_stopping": 4.41,
+            "handling": 3.2,
+            "claiming": 0.68,
+            "sweeping": 0.76,
+            "passing": 26.39,
+            "fielding": 18.01
+          }
+        },
+        {
+          "player_id": "a35rymlLML",
+          "slug": "drake-callender",
+          "name": "Drake Callender",
+          "team": "Minnesota United FC",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 56.9,
+          "adjusted_total_p96": 0.06,
+          "minutes": 3389.0,
+          "involvement": {
+            "shot_stopping": 4.45,
+            "handling": 2.89,
+            "claiming": 0.59,
+            "sweeping": 1.64,
+            "passing": 26.37,
+            "fielding": 13.43
+          }
+        },
+        {
+          "player_id": "EGMP4WVMaY",
+          "slug": "hugo-lloris",
+          "name": "Hugo Lloris",
+          "team": "Los Angeles FC",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 53.6,
+          "adjusted_total_p96": 0.06,
+          "minutes": 3223.0,
+          "involvement": {
+            "shot_stopping": 3.75,
+            "handling": 2.68,
+            "claiming": 0.8,
+            "sweeping": 0.77,
+            "passing": 24.22,
+            "fielding": 13.37
+          }
+        },
+        {
+          "player_id": "9z5kGga5A3",
+          "slug": "sean-johnson",
+          "name": "Sean Johnson",
+          "team": "D.C. United",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 49.4,
+          "adjusted_total_p96": 0.05,
+          "minutes": 3143.0,
+          "involvement": {
+            "shot_stopping": 4.92,
+            "handling": 3.24,
+            "claiming": 1.16,
+            "sweeping": 1.47,
+            "passing": 26.24,
+            "fielding": 12.16
+          }
+        },
+        {
+          "player_id": "7VqGmob3Mv",
+          "slug": "andre-blake",
+          "name": "Andre Blake",
+          "team": "Philadelphia Union",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 23.2,
+          "adjusted_total_p96": 0.01,
+          "minutes": 3345.0,
+          "involvement": {
+            "shot_stopping": 3.27,
+            "handling": 1.92,
+            "claiming": 1.0,
+            "sweeping": 2.04,
+            "passing": 25.49,
+            "fielding": 15.99
+          }
+        },
+        {
+          "player_id": "gjMNeXBpQK",
+          "slug": "roman-celentano",
+          "name": "Roman Celentano",
+          "team": "FC Cincinnati",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 10.7,
+          "adjusted_total_p96": -0.01,
+          "minutes": 3389.0,
+          "involvement": {
+            "shot_stopping": 4.84,
+            "handling": 3.06,
+            "claiming": 1.08,
+            "sweeping": 1.1,
+            "passing": 26.63,
+            "fielding": 15.18
+          }
+        },
+        {
+          "player_id": "BLMva87Qxe",
+          "slug": "roman-burki",
+          "name": "Roman Bürki",
+          "team": "St. Louis City SC",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
+          "keeperiq": 4.4,
+          "adjusted_total_p96": -0.01,
+          "minutes": 3139.0,
+          "involvement": {
+            "shot_stopping": 3.85,
+            "handling": 2.48,
+            "claiming": 0.76,
+            "sweeping": 1.19,
+            "passing": 30.4,
+            "fielding": 24.31
+          }
+        },
+        {
           "player_id": "4JMAk3z9qK",
           "slug": "thomas-gillier",
           "name": "Thomas Gillier",
           "team": "CF Montréal",
-          "cluster_id": 3,
-          "label": "Box Commander",
+          "cluster_id": 2,
+          "label": "Low-Involvement Keeper",
           "keeperiq": 1.0,
           "adjusted_total_p96": -0.07,
           "minutes": 1951.0,
@@ -1648,101 +1663,6 @@
             "sweeping": 1.87,
             "passing": 27.51,
             "fielding": 18.99
-          }
-        },
-        {
-          "player_id": "N6MmeEN0ME",
-          "slug": "nico-hansen",
-          "name": "Nico Hansen",
-          "team": "Colorado Rapids",
-          "cluster_id": 4,
-          "label": "Proactive Sweeper",
-          "keeperiq": 28.8,
-          "adjusted_total_p96": 0.02,
-          "minutes": 2325.0,
-          "involvement": {
-            "shot_stopping": 4.05,
-            "handling": 2.81,
-            "claiming": 1.16,
-            "sweeping": 3.39,
-            "passing": 38.73,
-            "fielding": 29.73
-          }
-        },
-        {
-          "player_id": "BLMv64wlMx",
-          "slug": "duran-michael-ferree",
-          "name": "Duran Michael Ferree",
-          "team": "San Diego FC",
-          "cluster_id": 4,
-          "label": "Proactive Sweeper",
-          "keeperiq": 23.7,
-          "adjusted_total_p96": 0.01,
-          "minutes": 1453.0,
-          "involvement": {
-            "shot_stopping": 4.62,
-            "handling": 2.91,
-            "claiming": 1.06,
-            "sweeping": 2.58,
-            "passing": 41.03,
-            "fielding": 34.49
-          }
-        },
-        {
-          "player_id": "ljqEjOpzQx",
-          "slug": "zack-steffen",
-          "name": "Zack Steffen",
-          "team": "Colorado Rapids",
-          "cluster_id": 4,
-          "label": "Proactive Sweeper",
-          "keeperiq": 21.1,
-          "adjusted_total_p96": 0.01,
-          "minutes": 937.0,
-          "involvement": {
-            "shot_stopping": 4.2,
-            "handling": 2.77,
-            "claiming": 1.23,
-            "sweeping": 2.97,
-            "passing": 35.04,
-            "fielding": 27.56
-          }
-        },
-        {
-          "player_id": "0x5g2mYrM7",
-          "slug": "michael-collodi",
-          "name": "Michael Collodi",
-          "team": "FC Dallas",
-          "cluster_id": 5,
-          "label": "Proactive Sweeper (Secondary)",
-          "keeperiq": 40.2,
-          "adjusted_total_p96": 0.04,
-          "minutes": 1332.0,
-          "involvement": {
-            "shot_stopping": 3.53,
-            "handling": 2.23,
-            "claiming": 1.51,
-            "sweeping": 2.95,
-            "passing": 29.98,
-            "fielding": 14.7
-          }
-        },
-        {
-          "player_id": "7VqGmob3Mv",
-          "slug": "andre-blake",
-          "name": "Andre Blake",
-          "team": "Philadelphia Union",
-          "cluster_id": 5,
-          "label": "Proactive Sweeper (Secondary)",
-          "keeperiq": 26.0,
-          "adjusted_total_p96": 0.02,
-          "minutes": 3246.0,
-          "involvement": {
-            "shot_stopping": 3.28,
-            "handling": 1.95,
-            "claiming": 1.04,
-            "sweeping": 2.1,
-            "passing": 25.61,
-            "fielding": 16.03
           }
         }
       ]
