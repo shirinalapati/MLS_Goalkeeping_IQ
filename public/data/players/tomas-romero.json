@@ -3,7 +3,7 @@
   "player_id": "Oa5wV6LWM1",
   "slug": "tomas-romero",
   "name": "Tomás Romero",
-  "generated_at": "2026-12-05T21:54:51Z",
+  "generated_at": "2026-12-06T21:53:42Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -166,7 +166,7 @@
           "goals_prevented": 0.66,
           "components": {
             "shot_stopping": 0.687,
-            "handling": -0.137,
+            "handling": -0.138,
             "claiming": 0.004,
             "sweeping": -0.001,
             "passing": -0.017,
@@ -231,7 +231,7 @@
           "xgoals_faced": 0.0,
           "goals_prevented": 0.0,
           "components": {
-            "shot_stopping": 0.009,
+            "shot_stopping": 0.01,
             "handling": 0.0,
             "claiming": 0.001,
             "sweeping": -0.037,
@@ -630,7 +630,7 @@
       "observed_interval_low": -1.01,
       "observed_interval_high": -0.89,
       "keeperiq_low": 1.9,
-      "keeperiq_high": 70.5,
+      "keeperiq_high": 70.4,
       "rank": 46,
       "rank_observed": 60,
       "rank_goals_conceded": 53,
@@ -652,11 +652,11 @@
       "components": {
         "shot_stopping": {
           "observed_p96": -0.827,
-          "adjusted_p96": 0.045,
-          "baseline_p96": 0.071,
+          "adjusted_p96": 0.044,
+          "baseline_p96": 0.07,
           "total": -1.524,
           "raw_total": -1.573,
-          "percentile": 34.7,
+          "percentile": 32.4,
           "observed_percentile": 0.0,
           "opportunities": 8,
           "opportunities_p96": 4.34,
@@ -664,11 +664,11 @@
         },
         "handling": {
           "observed_p96": -0.082,
-          "adjusted_p96": -0.014,
+          "adjusted_p96": -0.013,
           "baseline_p96": -0.012,
           "total": -0.151,
           "raw_total": -0.153,
-          "percentile": 37.4,
+          "percentile": 37.3,
           "observed_percentile": 0.0,
           "opportunities": 4,
           "opportunities_p96": 2.17,
@@ -688,12 +688,12 @@
         },
         "sweeping": {
           "observed_p96": 0.0,
-          "adjusted_p96": 0.003,
-          "baseline_p96": 0.003,
+          "adjusted_p96": 0.004,
+          "baseline_p96": 0.004,
           "total": 0.001,
           "raw_total": -0.001,
-          "percentile": 51.3,
-          "observed_percentile": 32.7,
+          "percentile": 51.5,
+          "observed_percentile": 32.8,
           "opportunities": 3,
           "opportunities_p96": 1.63,
           "reliability": 0.003
@@ -716,8 +716,8 @@
           "baseline_p96": 0.002,
           "total": 0.006,
           "raw_total": -0.003,
-          "percentile": 29.4,
-          "observed_percentile": 44.0,
+          "percentile": 29.5,
+          "observed_percentile": 44.2,
           "opportunities": 28,
           "opportunities_p96": 15.19,
           "reliability": 0.006
@@ -746,7 +746,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 29.4,
+            "percentile": 29.5,
             "band": "weak",
             "opportunities": 28,
             "text": "Fielding contribution below the MLS median."
@@ -798,7 +798,7 @@
           "xgoals_faced": 1.26,
           "goals_prevented": -0.74,
           "components": {
-            "shot_stopping": -0.715,
+            "shot_stopping": -0.714,
             "handling": -0.046,
             "claiming": 0.0,
             "sweeping": -0.009,

@@ -3,7 +3,7 @@
   "player_id": "Vj58WrY3M8",
   "slug": "cabral-carter",
   "name": "Cabral Carter",
-  "generated_at": "2026-12-05T21:54:51Z",
+  "generated_at": "2026-12-06T21:53:42Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -22,7 +22,7 @@
       "appearances": 3,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 50.9,
+      "keeperiq": 50.8,
       "adjusted_total_p96": 0.05,
       "observed_total_p96": -0.29,
       "baseline_total_p96": 0.06,
@@ -34,10 +34,10 @@
       "observed_interval_low": -0.82,
       "observed_interval_high": 0.23,
       "keeperiq_low": 0.0,
-      "keeperiq_high": 96.3,
+      "keeperiq_high": 96.2,
       "rank": 26,
       "rank_observed": 48,
-      "rank_goals_conceded": 20,
+      "rank_goals_conceded": 21,
       "rank_pool": null,
       "rank_goals_conceded_pool": null,
       "rank_disagreement": null,
@@ -52,16 +52,16 @@
       "goals_prevented_p96": 0.04,
       "previous_rank": 26,
       "rank_change": 0,
-      "keeperiq_change": 0.0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.07,
-          "adjusted_p96": 0.071,
-          "baseline_p96": 0.071,
+          "adjusted_p96": 0.07,
+          "baseline_p96": 0.07,
           "total": 0.207,
           "raw_total": 0.129,
           "percentile": 44.4,
-          "observed_percentile": 47.8,
+          "observed_percentile": 47.7,
           "opportunities": 13,
           "opportunities_p96": 4.39,
           "reliability": 0.045
@@ -72,7 +72,7 @@
           "baseline_p96": -0.012,
           "total": -0.268,
           "raw_total": -0.271,
-          "percentile": 17.1,
+          "percentile": 26.5,
           "observed_percentile": 0.0,
           "opportunities": 9,
           "opportunities_p96": 3.04,
@@ -96,7 +96,7 @@
           "baseline_p96": 0.004,
           "total": -0.787,
           "raw_total": -0.79,
-          "percentile": 3.6,
+          "percentile": 7.0,
           "observed_percentile": 0.0,
           "opportunities": 6,
           "opportunities_p96": 2.03,
@@ -120,8 +120,8 @@
           "baseline_p96": 0.002,
           "total": 0.01,
           "raw_total": -0.006,
-          "percentile": 28.1,
-          "observed_percentile": 44.0,
+          "percentile": 28.2,
+          "observed_percentile": 44.2,
           "opportunities": 38,
           "opportunities_p96": 12.85,
           "reliability": 0.008
@@ -134,7 +134,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 28.1,
+            "percentile": 28.2,
             "band": "weak",
             "opportunities": 38,
             "text": "Fielding contribution below the MLS median."
@@ -155,7 +155,7 @@
           "date": "2026-04-11",
           "matchday": 7,
           "minutes": 77.0,
-          "total_ga": -0.093,
+          "total_ga": -0.092,
           "total_ga_p96": -0.12,
           "rolling_total_ga_p96": -0.12,
           "goals_conceded": 2,
@@ -177,7 +177,7 @@
           "date": "2026-08-20",
           "matchday": 21,
           "minutes": 105.0,
-          "total_ga": 0.395,
+          "total_ga": 0.394,
           "total_ga_p96": 0.36,
           "rolling_total_ga_p96": 0.16,
           "goals_conceded": 0,
@@ -188,7 +188,7 @@
           "components": {
             "shot_stopping": 1.212,
             "handling": -0.047,
-            "claiming": 0.001,
+            "claiming": 0.0,
             "sweeping": -0.793,
             "passing": 0.016,
             "fielding": 0.005
@@ -222,7 +222,7 @@
           "date": "2026-04-11",
           "matchday": 7,
           "matches_in_window": 1,
-          "rate_p96": -0.12
+          "rate_p96": -0.11
         },
         {
           "date": "2026-08-20",
@@ -592,7 +592,7 @@
     "talent_sd": 0.098,
     "keeperiq": 31.2,
     "keeperiq_low": 0.0,
-    "keeperiq_high": 95.7,
+    "keeperiq_high": 95.6,
     "rank": 48,
     "weights": {
       "league_prior": 0.951,

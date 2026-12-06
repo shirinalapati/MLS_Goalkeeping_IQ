@@ -3,7 +3,7 @@
   "player_id": "7vQ7rKGYqD",
   "slug": "andrew-thomas",
   "name": "Andrew Thomas",
-  "generated_at": "2026-12-05T21:54:51Z",
+  "generated_at": "2026-12-06T21:53:42Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -55,10 +55,10 @@
       "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
-          "observed_p96": 0.017,
+          "observed_p96": 0.018,
           "adjusted_p96": 0.045,
           "baseline_p96": 0.05,
-          "total": 0.152,
+          "total": 0.153,
           "raw_total": -0.076,
           "percentile": 48.8,
           "observed_percentile": 41.4,
@@ -765,7 +765,7 @@
       "appearances": 35,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 91.0,
+      "keeperiq": 90.9,
       "adjusted_total_p96": 0.16,
       "observed_total_p96": 0.32,
       "baseline_total_p96": 0.06,
@@ -774,7 +774,7 @@
       "interval_low": 0.02,
       "interval_high": 0.29,
       "interval_se": 0.082,
-      "observed_interval_low": 0.09,
+      "observed_interval_low": 0.1,
       "observed_interval_high": 0.56,
       "keeperiq_low": 30.0,
       "keeperiq_high": 100.0,
@@ -795,16 +795,16 @@
       "goals_prevented_p96": 0.31,
       "previous_rank": 3,
       "rank_change": 0,
-      "keeperiq_change": 0.0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.335,
           "adjusted_p96": 0.171,
-          "baseline_p96": 0.073,
-          "total": 12.315,
+          "baseline_p96": 0.072,
+          "total": 12.318,
           "raw_total": 11.352,
-          "percentile": 91.0,
-          "observed_percentile": 91.0,
+          "percentile": 90.9,
+          "observed_percentile": 90.9,
           "opportunities": 171,
           "opportunities_p96": 4.65,
           "reliability": 0.383
@@ -813,10 +813,10 @@
           "observed_p96": -0.019,
           "adjusted_p96": -0.015,
           "baseline_p96": -0.013,
-          "total": -0.711,
+          "total": -0.712,
           "raw_total": -0.742,
-          "percentile": 21.7,
-          "observed_percentile": 27.2,
+          "percentile": 22.0,
+          "observed_percentile": 27.1,
           "opportunities": 124,
           "opportunities_p96": 3.37,
           "reliability": 0.299
@@ -827,8 +827,8 @@
           "baseline_p96": -0.001,
           "total": 0.004,
           "raw_total": -0.012,
-          "percentile": 33.6,
-          "observed_percentile": 33.6,
+          "percentile": 33.7,
+          "observed_percentile": 33.7,
           "opportunities": 60,
           "opportunities_p96": 1.63,
           "reliability": 0.261
@@ -836,11 +836,11 @@
         "sweeping": {
           "observed_p96": 0.005,
           "adjusted_p96": 0.004,
-          "baseline_p96": 0.003,
+          "baseline_p96": 0.004,
           "total": 0.181,
           "raw_total": 0.142,
-          "percentile": 53.1,
-          "observed_percentile": 49.6,
+          "percentile": 53.3,
+          "observed_percentile": 49.7,
           "opportunities": 63,
           "opportunities_p96": 1.71,
           "reliability": 0.065
@@ -851,8 +851,8 @@
           "baseline_p96": -0.007,
           "total": -0.109,
           "raw_total": 2.087,
-          "percentile": 70.9,
-          "observed_percentile": 70.9,
+          "percentile": 70.8,
+          "observed_percentile": 70.8,
           "opportunities": 1062,
           "opportunities_p96": 28.87,
           "reliability": 0.889
@@ -863,20 +863,20 @@
           "baseline_p96": 0.002,
           "total": 0.263,
           "raw_total": 0.072,
-          "percentile": 71.8,
-          "observed_percentile": 72.7,
+          "percentile": 71.9,
+          "observed_percentile": 72.8,
           "opportunities": 702,
           "opportunities_p96": 19.08,
           "reliability": 0.123
         }
       },
-      "archetype": "High-Volume Shot Stopper",
+      "archetype": "Busy Handler",
       "notes": {
         "strengths": [
           {
             "component": "total",
             "label": "Complete impact",
-            "percentile": 91.0,
+            "percentile": 90.9,
             "band": "elite",
             "opportunities": null,
             "text": "Top-tier complete impact once every component is valued together."
@@ -884,7 +884,7 @@
           {
             "component": "shot_stopping",
             "label": "Shot Stopping",
-            "percentile": 91.0,
+            "percentile": 90.9,
             "band": "elite",
             "opportunities": 171,
             "text": "Elite adjusted shot stopping percentile."
@@ -892,7 +892,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 71.8,
+            "percentile": 71.9,
             "band": "strong",
             "opportunities": 702,
             "text": "Strong fielding contribution."
@@ -900,7 +900,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 70.9,
+            "percentile": 70.8,
             "band": "strong",
             "opportunities": 1062,
             "text": "Strong passing contribution."
@@ -910,7 +910,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 21.7,
+            "percentile": 22.0,
             "band": "weak",
             "opportunities": 124,
             "text": "Handling contribution below the MLS median."
@@ -932,7 +932,7 @@
           "xgoals_faced": 0.22,
           "goals_prevented": 0.22,
           "components": {
-            "shot_stopping": 0.255,
+            "shot_stopping": 0.256,
             "handling": 0.024,
             "claiming": 0.001,
             "sweeping": -0.013,
@@ -954,7 +954,7 @@
           "xgoals_faced": 1.18,
           "goals_prevented": -0.82,
           "components": {
-            "shot_stopping": -0.789,
+            "shot_stopping": -0.788,
             "handling": 0.018,
             "claiming": 0.002,
             "sweeping": -0.001,
@@ -999,7 +999,7 @@
           "goals_prevented": 2.15,
           "components": {
             "shot_stopping": 2.179,
-            "handling": 0.053,
+            "handling": 0.052,
             "claiming": 0.018,
             "sweeping": 0.059,
             "passing": 0.025,
@@ -1262,7 +1262,7 @@
           "xgoals_faced": 1.69,
           "goals_prevented": 0.69,
           "components": {
-            "shot_stopping": 0.719,
+            "shot_stopping": 0.72,
             "handling": 0.021,
             "claiming": 0.021,
             "sweeping": 0.003,
@@ -1275,7 +1275,7 @@
           "date": "2026-08-02",
           "matchday": 19,
           "minutes": 105.0,
-          "total_ga": -0.567,
+          "total_ga": -0.566,
           "total_ga_p96": -0.52,
           "rolling_total_ga_p96": 0.17,
           "goals_conceded": 2,
@@ -1350,7 +1350,7 @@
           "xgoals_faced": 2.56,
           "goals_prevented": 1.56,
           "components": {
-            "shot_stopping": 1.588,
+            "shot_stopping": 1.589,
             "handling": -0.098,
             "claiming": 0.043,
             "sweeping": 0.022,
@@ -1438,7 +1438,7 @@
           "xgoals_faced": 2.8,
           "goals_prevented": -0.2,
           "components": {
-            "shot_stopping": -0.178,
+            "shot_stopping": -0.177,
             "handling": -0.207,
             "claiming": 0.002,
             "sweeping": -0.008,
@@ -1451,7 +1451,7 @@
           "date": "2026-09-24",
           "matchday": 7,
           "minutes": 98.0,
-          "total_ga": 0.836,
+          "total_ga": 0.837,
           "total_ga_p96": 0.82,
           "rolling_total_ga_p96": 0.31,
           "goals_conceded": 0,
@@ -1627,7 +1627,7 @@
           "date": "2026-11-01",
           "matchday": 34,
           "minutes": 101.0,
-          "total_ga": -0.698,
+          "total_ga": -0.697,
           "total_ga_p96": -0.66,
           "rolling_total_ga_p96": 0.27,
           "goals_conceded": 5,
@@ -1636,7 +1636,7 @@
           "xgoals_faced": 4.3,
           "goals_prevented": -0.7,
           "components": {
-            "shot_stopping": -0.668,
+            "shot_stopping": -0.667,
             "handling": -0.094,
             "claiming": 0.0,
             "sweeping": 0.074,
@@ -1808,7 +1808,7 @@
           "date": "2026-08-22",
           "matchday": 22,
           "matches_in_window": 5,
-          "rate_p96": 0.41
+          "rate_p96": 0.42
         },
         {
           "date": "2026-08-29",
