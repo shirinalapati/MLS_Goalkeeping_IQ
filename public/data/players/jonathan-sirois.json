@@ -3,7 +3,7 @@
   "player_id": "4wM4JxWpqj",
   "slug": "jonathan-sirois",
   "name": "Jonathan Sirois",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -68,9 +68,9 @@
         },
         "handling": {
           "observed_p96": -0.016,
-          "adjusted_p96": -0.007,
+          "adjusted_p96": -0.006,
           "baseline_p96": -0.004,
-          "total": -0.388,
+          "total": -0.387,
           "raw_total": -0.408,
           "percentile": 24.1,
           "observed_percentile": 14.8,
@@ -106,7 +106,7 @@
           "observed_p96": 0.003,
           "adjusted_p96": 0.002,
           "baseline_p96": -0.005,
-          "total": 0.066,
+          "total": 0.065,
           "raw_total": 1.503,
           "percentile": 71.1,
           "observed_percentile": 70.3,
@@ -264,7 +264,7 @@
           "goals_prevented": 1.45,
           "components": {
             "shot_stopping": 1.472,
-            "handling": 0.078,
+            "handling": 0.079,
             "claiming": 0.002,
             "sweeping": 0.009,
             "passing": 0.008,
@@ -408,7 +408,7 @@
           "date": "2025-05-10",
           "matchday": 12,
           "minutes": 95.0,
-          "total_ga": 0.27,
+          "total_ga": 0.271,
           "total_ga_p96": 0.27,
           "rolling_total_ga_p96": 0.23,
           "goals_conceded": 0,
@@ -431,7 +431,7 @@
           "matchday": 13,
           "minutes": 97.0,
           "total_ga": -0.369,
-          "total_ga_p96": -0.37,
+          "total_ga_p96": -0.36,
           "rolling_total_ga_p96": 0.18,
           "goals_conceded": 1,
           "shots_faced": 4,
@@ -597,7 +597,7 @@
             "handling": 0.023,
             "claiming": -0.071,
             "sweeping": 0.001,
-            "passing": -0.006,
+            "passing": -0.007,
             "fielding": 0.037
           }
         },
@@ -1152,6 +1152,13 @@
           "rank": 59,
           "keeperiq": 15.7,
           "adj_total_p96": -0.0003
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 59,
+          "keeperiq": 15.7,
+          "adj_total_p96": -0.0003
         }
       ],
       "team_stints": [
@@ -1182,7 +1189,7 @@
       "appearances": 12,
       "sample_status": "provisional",
       "sample_status_label": "Provisional",
-      "keeperiq": 62.8,
+      "keeperiq": 62.7,
       "adjusted_total_p96": 0.07,
       "observed_total_p96": 0.08,
       "baseline_total_p96": 0.06,
@@ -1228,11 +1235,11 @@
         },
         "handling": {
           "observed_p96": -0.035,
-          "adjusted_p96": -0.015,
+          "adjusted_p96": -0.016,
           "baseline_p96": -0.013,
-          "total": -0.437,
+          "total": -0.436,
           "raw_total": -0.447,
-          "percentile": 5.3,
+          "percentile": 5.2,
           "observed_percentile": 7.1,
           "opportunities": 50,
           "opportunities_p96": 3.97,
@@ -1256,7 +1263,7 @@
           "baseline_p96": 0.004,
           "total": -0.162,
           "raw_total": -0.175,
-          "percentile": 55.6,
+          "percentile": 55.5,
           "observed_percentile": 11.1,
           "opportunities": 29,
           "opportunities_p96": 2.3,
@@ -1268,11 +1275,11 @@
           "baseline_p96": -0.008,
           "total": 0.061,
           "raw_total": 0.814,
-          "percentile": 86.3,
-          "observed_percentile": 86.3,
+          "percentile": 86.2,
+          "observed_percentile": 86.2,
           "opportunities": 392,
           "opportunities_p96": 31.1,
-          "reliability": 0.747
+          "reliability": 0.748
         },
         "fielding": {
           "observed_p96": 0.006,
@@ -1281,7 +1288,7 @@
           "total": 0.072,
           "raw_total": 0.007,
           "percentile": 18.0,
-          "observed_percentile": 55.9,
+          "observed_percentile": 56.0,
           "opportunities": 156,
           "opportunities_p96": 12.38,
           "reliability": 0.03
@@ -1293,7 +1300,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 86.3,
+            "percentile": 86.2,
             "band": "elite",
             "opportunities": 392,
             "text": "Elite adjusted passing percentile."
@@ -1303,7 +1310,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 5.3,
+            "percentile": 5.2,
             "band": "poor",
             "opportunities": 50,
             "text": "Handling contribution well below the MLS median."
@@ -1988,6 +1995,13 @@
           "rank": 15,
           "keeperiq": 62.9,
           "adj_total_p96": 0.0719
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 15,
+          "keeperiq": 62.8,
+          "adj_total_p96": 0.0714
         }
       ],
       "team_stints": [

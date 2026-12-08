@@ -3,7 +3,7 @@
   "player_id": "0x5g2mYrM7",
   "slug": "michael-collodi",
   "name": "Michael Collodi",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -231,7 +231,7 @@
           "date": "2025-08-10",
           "matchday": 27,
           "minutes": 98.0,
-          "total_ga": 0.306,
+          "total_ga": 0.307,
           "total_ga_p96": 0.3,
           "rolling_total_ga_p96": 0.22,
           "goals_conceded": 0,
@@ -377,7 +377,7 @@
             "claiming": -0.001,
             "sweeping": 0.037,
             "passing": -0.004,
-            "fielding": -0.002
+            "fielding": -0.003
           }
         },
         {
@@ -815,6 +815,13 @@
           "rank": 1,
           "keeperiq": 99.5,
           "adj_total_p96": 0.1417
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 1,
+          "keeperiq": 99.5,
+          "adj_total_p96": 0.1418
         }
       ],
       "team_stints": [
@@ -860,7 +867,7 @@
       "keeperiq_high": 96.2,
       "rank": 35,
       "rank_observed": 33,
-      "rank_goals_conceded": 18,
+      "rank_goals_conceded": 17,
       "rank_pool": 20,
       "rank_goals_conceded_pool": 10,
       "rank_disagreement": -10,
@@ -875,7 +882,7 @@
       "goals_prevented_p96": 0.01,
       "previous_rank": 35,
       "rank_change": 0,
-      "keeperiq_change": -0.1,
+      "keeperiq_change": -0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.035,
@@ -892,7 +899,7 @@
         "handling": {
           "observed_p96": -0.054,
           "adjusted_p96": -0.017,
-          "baseline_p96": -0.011,
+          "baseline_p96": -0.012,
           "total": -0.746,
           "raw_total": -0.758,
           "percentile": 4.0,
@@ -907,8 +914,8 @@
           "baseline_p96": -0.001,
           "total": 0.09,
           "raw_total": 0.084,
-          "percentile": 68.5,
-          "observed_percentile": 94.1,
+          "percentile": 68.4,
+          "observed_percentile": 94.2,
           "opportunities": 21,
           "opportunities_p96": 1.51,
           "reliability": 0.11
@@ -919,7 +926,7 @@
           "baseline_p96": 0.005,
           "total": -0.336,
           "raw_total": -0.35,
-          "percentile": 60.4,
+          "percentile": 60.3,
           "observed_percentile": 1.6,
           "opportunities": 41,
           "opportunities_p96": 2.95,
@@ -931,8 +938,8 @@
           "baseline_p96": -0.008,
           "total": -0.14,
           "raw_total": 0.688,
-          "percentile": 37.7,
-          "observed_percentile": 37.7,
+          "percentile": 37.6,
+          "observed_percentile": 37.6,
           "opportunities": 416,
           "opportunities_p96": 29.98,
           "reliability": 0.759
@@ -1084,7 +1091,7 @@
           "goals_prevented": -0.97,
           "components": {
             "shot_stopping": -0.946,
-            "handling": -0.002,
+            "handling": -0.001,
             "claiming": 0.007,
             "sweeping": -0.289,
             "passing": -0.255,
@@ -1196,7 +1203,7 @@
             "shot_stopping": 0.795,
             "handling": -0.474,
             "claiming": 0.002,
-            "sweeping": 0.016,
+            "sweeping": 0.015,
             "passing": -0.006,
             "fielding": 0.007
           }
@@ -1670,6 +1677,13 @@
           "rank": 35,
           "keeperiq": 40.4,
           "adj_total_p96": 0.0409
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 35,
+          "keeperiq": 40.3,
+          "adj_total_p96": 0.0405
         }
       ],
       "team_stints": [

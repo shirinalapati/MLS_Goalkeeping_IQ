@@ -3,7 +3,7 @@
   "player_id": "Vj58BnDLQ8",
   "slug": "matt-turner",
   "name": "Matt Turner",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -70,7 +70,7 @@
           "observed_p96": 0.01,
           "adjusted_p96": -0.003,
           "baseline_p96": -0.004,
-          "total": 0.108,
+          "total": 0.109,
           "raw_total": 0.1,
           "percentile": 59.4,
           "observed_percentile": 87.2,
@@ -234,7 +234,7 @@
           "goals_prevented": 0.45,
           "components": {
             "shot_stopping": 0.477,
-            "handling": 0.094,
+            "handling": 0.095,
             "claiming": -0.066,
             "sweeping": 0.006,
             "passing": 0.008,
@@ -780,6 +780,13 @@
           "rank": 6,
           "keeperiq": 87.1,
           "adj_total_p96": 0.1
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 6,
+          "keeperiq": 87.1,
+          "adj_total_p96": 0.1001
         }
       ],
       "team_stints": [
@@ -818,10 +825,10 @@
       "reliability": 0.376,
       "interval_low": 0.1,
       "interval_high": 0.38,
-      "interval_se": 0.085,
+      "interval_se": 0.084,
       "observed_interval_low": 0.26,
       "observed_interval_high": 0.77,
-      "keeperiq_low": 80.2,
+      "keeperiq_low": 80.0,
       "keeperiq_high": 100.0,
       "rank": 1,
       "rank_observed": 3,
@@ -840,7 +847,7 @@
       "goals_prevented_p96": 0.47,
       "previous_rank": 1,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.497,
@@ -858,10 +865,10 @@
           "observed_p96": 0.001,
           "adjusted_p96": -0.009,
           "baseline_p96": -0.014,
-          "total": 0.02,
+          "total": 0.021,
           "raw_total": -0.013,
-          "percentile": 82.3,
-          "observed_percentile": 84.0,
+          "percentile": 82.2,
+          "observed_percentile": 83.9,
           "opportunities": 155,
           "opportunities_p96": 3.87,
           "reliability": 0.348
@@ -870,9 +877,9 @@
           "observed_p96": 0.001,
           "adjusted_p96": -0.0,
           "baseline_p96": -0.0,
-          "total": 0.048,
+          "total": 0.047,
           "raw_total": 0.031,
-          "percentile": 52.2,
+          "percentile": 52.1,
           "observed_percentile": 51.2,
           "opportunities": 46,
           "opportunities_p96": 1.15,
@@ -882,7 +889,7 @@
           "observed_p96": 0.014,
           "adjusted_p96": 0.003,
           "baseline_p96": 0.003,
-          "total": 0.553,
+          "total": 0.552,
           "raw_total": 0.511,
           "percentile": 46.8,
           "observed_percentile": 82.6,
@@ -894,10 +901,10 @@
           "observed_p96": 0.001,
           "adjusted_p96": 0.0,
           "baseline_p96": -0.008,
-          "total": 0.038,
+          "total": 0.037,
           "raw_total": 2.43,
-          "percentile": 81.1,
-          "observed_percentile": 81.1,
+          "percentile": 81.0,
+          "observed_percentile": 81.0,
           "opportunities": 1301,
           "opportunities_p96": 32.45,
           "reliability": 0.908
@@ -908,7 +915,7 @@
           "baseline_p96": 0.002,
           "total": -0.086,
           "raw_total": -0.294,
-          "percentile": 23.1,
+          "percentile": 23.2,
           "observed_percentile": 22.0,
           "opportunities": 874,
           "opportunities_p96": 21.8,
@@ -937,7 +944,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 82.3,
+            "percentile": 82.2,
             "band": "strong",
             "opportunities": 155,
             "text": "Strong handling contribution."
@@ -945,7 +952,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 81.1,
+            "percentile": 81.0,
             "band": "strong",
             "opportunities": 1301,
             "text": "Strong passing contribution."
@@ -955,7 +962,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 23.1,
+            "percentile": 23.2,
             "band": "weak",
             "opportunities": 874,
             "text": "Fielding contribution below the MLS median."
@@ -978,7 +985,7 @@
           "goals_prevented": 1.04,
           "components": {
             "shot_stopping": 1.072,
-            "handling": -0.194,
+            "handling": -0.193,
             "claiming": 0.0,
             "sweeping": -0.014,
             "passing": -0.047,
@@ -990,7 +997,7 @@
           "date": "2026-02-28",
           "matchday": 2,
           "minutes": 97.0,
-          "total_ga": 0.318,
+          "total_ga": 0.317,
           "total_ga_p96": 0.31,
           "rolling_total_ga_p96": 0.55,
           "goals_conceded": 1,
@@ -1012,7 +1019,7 @@
           "date": "2026-03-15",
           "matchday": 4,
           "minutes": 105.0,
-          "total_ga": 0.826,
+          "total_ga": 0.827,
           "total_ga_p96": 0.76,
           "rolling_total_ga_p96": 0.62,
           "goals_conceded": 1,
@@ -1408,7 +1415,7 @@
           "date": "2026-08-23",
           "matchday": 22,
           "minutes": 95.0,
-          "total_ga": 0.819,
+          "total_ga": 0.82,
           "total_ga_p96": 0.83,
           "rolling_total_ga_p96": 0.48,
           "goals_conceded": 1,
@@ -1540,7 +1547,7 @@
           "date": "2026-09-27",
           "matchday": 28,
           "minutes": 97.0,
-          "total_ga": 0.305,
+          "total_ga": 0.304,
           "total_ga_p96": 0.3,
           "rolling_total_ga_p96": 0.44,
           "goals_conceded": 3,
@@ -1650,7 +1657,7 @@
           "date": "2026-10-28",
           "matchday": 33,
           "minutes": 100.0,
-          "total_ga": 1.251,
+          "total_ga": 1.25,
           "total_ga_p96": 1.2,
           "rolling_total_ga_p96": 0.52,
           "goals_conceded": 2,
@@ -2352,6 +2359,13 @@
           "rank": 1,
           "keeperiq": 98.1,
           "adj_total_p96": 0.2305
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 1,
+          "keeperiq": 98.1,
+          "adj_total_p96": 0.2421
         }
       ],
       "team_stints": [

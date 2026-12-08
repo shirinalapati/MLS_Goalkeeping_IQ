@@ -3,7 +3,7 @@
   "player_id": "2vQ1LyOKqr",
   "slug": "angus-gunn",
   "name": "Angus Gunn",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -32,7 +32,7 @@
       "interval_high": 0.15,
       "interval_se": 0.092,
       "observed_interval_low": -0.57,
-      "observed_interval_high": 0.17,
+      "observed_interval_high": 0.18,
       "keeperiq_low": 0.0,
       "keeperiq_high": 89.2,
       "rank": 53,
@@ -58,10 +58,10 @@
           "observed_p96": -0.226,
           "adjusted_p96": 0.007,
           "baseline_p96": 0.073,
-          "total": -3.803,
+          "total": -3.802,
           "raw_total": -4.243,
           "percentile": 19.8,
-          "observed_percentile": 4.6,
+          "observed_percentile": 4.5,
           "opportunities": 82,
           "opportunities_p96": 4.88,
           "reliability": 0.23
@@ -70,10 +70,10 @@
           "observed_p96": 0.001,
           "adjusted_p96": -0.01,
           "baseline_p96": -0.012,
-          "total": 0.01,
+          "total": 0.011,
           "raw_total": -0.004,
           "percentile": 67.5,
-          "observed_percentile": 86.7,
+          "observed_percentile": 86.6,
           "opportunities": 50,
           "opportunities_p96": 2.98,
           "reliability": 0.147
@@ -84,7 +84,7 @@
           "baseline_p96": -0.0,
           "total": 0.019,
           "raw_total": 0.012,
-          "percentile": 38.5,
+          "percentile": 38.4,
           "observed_percentile": 45.3,
           "opportunities": 17,
           "opportunities_p96": 1.01,
@@ -108,8 +108,8 @@
           "baseline_p96": -0.008,
           "total": -0.063,
           "raw_total": 0.939,
-          "percentile": 64.7,
-          "observed_percentile": 68.2,
+          "percentile": 64.5,
+          "observed_percentile": 68.0,
           "opportunities": 537,
           "opportunities_p96": 31.98,
           "reliability": 0.802
@@ -120,8 +120,8 @@
           "baseline_p96": 0.002,
           "total": 0.124,
           "raw_total": 0.037,
-          "percentile": 74.5,
-          "observed_percentile": 78.6,
+          "percentile": 74.4,
+          "observed_percentile": 78.5,
           "opportunities": 383,
           "opportunities_p96": 22.81,
           "reliability": 0.071
@@ -141,7 +141,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 74.5,
+            "percentile": 74.4,
             "band": "strong",
             "opportunities": 383,
             "text": "Strong fielding contribution."
@@ -180,7 +180,7 @@
           "date": "2026-07-23",
           "matchday": 17,
           "minutes": 103.0,
-          "total_ga": -1.491,
+          "total_ga": -1.49,
           "total_ga_p96": -1.39,
           "rolling_total_ga_p96": -1.39,
           "goals_conceded": 4,
@@ -304,7 +304,7 @@
             "claiming": 0.0,
             "sweeping": -0.002,
             "passing": -0.022,
-            "fielding": 0.003
+            "fielding": 0.002
           }
         },
         {
@@ -539,7 +539,7 @@
           "date": "2026-07-26",
           "matchday": 18,
           "matches_in_window": 2,
-          "rate_p96": -0.62
+          "rate_p96": -0.61
         },
         {
           "date": "2026-08-02",
@@ -948,6 +948,13 @@
           "rank": 53,
           "keeperiq": 19.8,
           "adj_total_p96": -0.0001
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 53,
+          "keeperiq": 19.8,
+          "adj_total_p96": -0.0005
         }
       ],
       "team_stints": [
@@ -979,7 +986,7 @@
     "talent_low": -0.15,
     "talent_high": 0.15,
     "talent_sd": 0.09,
-    "keeperiq": 19.9,
+    "keeperiq": 20.0,
     "keeperiq_low": 0.0,
     "keeperiq_high": 95.6,
     "rank": 67,

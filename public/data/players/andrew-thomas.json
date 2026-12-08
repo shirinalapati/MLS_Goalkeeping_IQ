@@ -3,7 +3,7 @@
   "player_id": "7vQ7rKGYqD",
   "slug": "andrew-thomas",
   "name": "Andrew Thomas",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -735,6 +735,13 @@
           "rank": 43,
           "keeperiq": 37.9,
           "adj_total_p96": 0.0251
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 43,
+          "keeperiq": 37.9,
+          "adj_total_p96": 0.0252
         }
       ],
       "team_stints": [
@@ -765,7 +772,7 @@
       "appearances": 35,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 90.9,
+      "keeperiq": 91.0,
       "adjusted_total_p96": 0.16,
       "observed_total_p96": 0.32,
       "baseline_total_p96": 0.06,
@@ -776,11 +783,11 @@
       "interval_se": 0.082,
       "observed_interval_low": 0.1,
       "observed_interval_high": 0.56,
-      "keeperiq_low": 30.0,
+      "keeperiq_low": 32.5,
       "keeperiq_high": 100.0,
       "rank": 3,
-      "rank_observed": 7,
-      "rank_goals_conceded": 17,
+      "rank_observed": 6,
+      "rank_goals_conceded": 16,
       "rank_pool": 3,
       "rank_goals_conceded_pool": 9,
       "rank_disagreement": 6,
@@ -795,7 +802,7 @@
       "goals_prevented_p96": 0.31,
       "previous_rank": 3,
       "rank_change": 0,
-      "keeperiq_change": -0.1,
+      "keeperiq_change": 0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.335,
@@ -803,8 +810,8 @@
           "baseline_p96": 0.072,
           "total": 12.318,
           "raw_total": 11.352,
-          "percentile": 90.9,
-          "observed_percentile": 90.9,
+          "percentile": 91.0,
+          "observed_percentile": 91.0,
           "opportunities": 171,
           "opportunities_p96": 4.65,
           "reliability": 0.383
@@ -813,10 +820,10 @@
           "observed_p96": -0.019,
           "adjusted_p96": -0.015,
           "baseline_p96": -0.013,
-          "total": -0.712,
+          "total": -0.711,
           "raw_total": -0.742,
-          "percentile": 22.0,
-          "observed_percentile": 27.1,
+          "percentile": 24.7,
+          "observed_percentile": 29.9,
           "opportunities": 124,
           "opportunities_p96": 3.37,
           "reliability": 0.299
@@ -827,8 +834,8 @@
           "baseline_p96": -0.001,
           "total": 0.004,
           "raw_total": -0.012,
-          "percentile": 33.7,
-          "observed_percentile": 33.7,
+          "percentile": 33.6,
+          "observed_percentile": 33.6,
           "opportunities": 60,
           "opportunities_p96": 1.63,
           "reliability": 0.261
@@ -839,7 +846,7 @@
           "baseline_p96": 0.004,
           "total": 0.181,
           "raw_total": 0.142,
-          "percentile": 53.3,
+          "percentile": 53.2,
           "observed_percentile": 49.7,
           "opportunities": 63,
           "opportunities_p96": 1.71,
@@ -851,8 +858,8 @@
           "baseline_p96": -0.007,
           "total": -0.109,
           "raw_total": 2.087,
-          "percentile": 70.8,
-          "observed_percentile": 70.8,
+          "percentile": 70.6,
+          "observed_percentile": 70.6,
           "opportunities": 1062,
           "opportunities_p96": 28.87,
           "reliability": 0.889
@@ -876,7 +883,7 @@
           {
             "component": "total",
             "label": "Complete impact",
-            "percentile": 90.9,
+            "percentile": 91.0,
             "band": "elite",
             "opportunities": null,
             "text": "Top-tier complete impact once every component is valued together."
@@ -884,7 +891,7 @@
           {
             "component": "shot_stopping",
             "label": "Shot Stopping",
-            "percentile": 90.9,
+            "percentile": 91.0,
             "band": "elite",
             "opportunities": 171,
             "text": "Elite adjusted shot stopping percentile."
@@ -900,7 +907,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 70.8,
+            "percentile": 70.6,
             "band": "strong",
             "opportunities": 1062,
             "text": "Strong passing contribution."
@@ -910,7 +917,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 22.0,
+            "percentile": 24.7,
             "band": "weak",
             "opportunities": 124,
             "text": "Handling contribution below the MLS median."
@@ -999,7 +1006,7 @@
           "goals_prevented": 2.15,
           "components": {
             "shot_stopping": 2.179,
-            "handling": 0.052,
+            "handling": 0.053,
             "claiming": 0.018,
             "sweeping": 0.059,
             "passing": 0.025,
@@ -1231,7 +1238,7 @@
           "date": "2026-07-23",
           "matchday": 17,
           "minutes": 103.0,
-          "total_ga": 0.2,
+          "total_ga": 0.201,
           "total_ga_p96": 0.19,
           "rolling_total_ga_p96": 0.18,
           "goals_conceded": 3,
@@ -1802,7 +1809,7 @@
           "date": "2026-08-20",
           "matchday": 21,
           "matches_in_window": 5,
-          "rate_p96": 0.14
+          "rate_p96": 0.15
         },
         {
           "date": "2026-08-22",
@@ -2223,6 +2230,13 @@
           "rank": 3,
           "keeperiq": 91.0,
           "adj_total_p96": 0.159
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 3,
+          "keeperiq": 90.9,
+          "adj_total_p96": 0.1587
         }
       ],
       "team_stints": [
@@ -2256,7 +2270,7 @@
     "talent_high": 0.26,
     "talent_sd": 0.077,
     "keeperiq": 94.5,
-    "keeperiq_low": 20.3,
+    "keeperiq_low": 20.4,
     "keeperiq_high": 100.0,
     "rank": 3,
     "weights": {

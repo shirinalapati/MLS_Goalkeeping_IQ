@@ -3,7 +3,7 @@
   "player_id": "kRQa2L2LMK",
   "slug": "evan-louro",
   "name": "Evan Louro",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -157,8 +157,8 @@
           "matchday": 32,
           "minutes": 101.0,
           "total_ga": 0.742,
-          "total_ga_p96": 0.71,
-          "rolling_total_ga_p96": 0.71,
+          "total_ga_p96": 0.7,
+          "rolling_total_ga_p96": 0.7,
           "goals_conceded": 1,
           "shots_faced": 4,
           "saves": 3,
@@ -588,6 +588,13 @@
           "rank": 14,
           "keeperiq": 70.9,
           "adj_total_p96": 0.0654
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 14,
+          "keeperiq": 70.9,
+          "adj_total_p96": 0.0655
         }
       ],
       "team_stints": [
@@ -646,9 +653,9 @@
       "xgoals_faced": 7.43,
       "goals_prevented": -2.57,
       "goals_prevented_p96": -0.59,
-      "previous_rank": 40,
-      "rank_change": -1,
-      "keeperiq_change": -3.6,
+      "previous_rank": 41,
+      "rank_change": 0,
+      "keeperiq_change": -0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.568,
@@ -665,7 +672,7 @@
         "handling": {
           "observed_p96": 0.043,
           "adjusted_p96": -0.01,
-          "baseline_p96": -0.012,
+          "baseline_p96": -0.013,
           "total": 0.187,
           "raw_total": 0.183,
           "percentile": 73.6,
@@ -680,7 +687,7 @@
           "baseline_p96": -0.0,
           "total": 0.006,
           "raw_total": 0.004,
-          "percentile": 35.4,
+          "percentile": 35.3,
           "observed_percentile": 53.1,
           "opportunities": 2,
           "opportunities_p96": 0.46,
@@ -704,8 +711,8 @@
           "baseline_p96": -0.008,
           "total": 0.052,
           "raw_total": 0.31,
-          "percentile": 86.9,
-          "observed_percentile": 96.5,
+          "percentile": 86.8,
+          "observed_percentile": 96.4,
           "opportunities": 140,
           "opportunities_p96": 32.39,
           "reliability": 0.514
@@ -729,7 +736,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 86.9,
+            "percentile": 86.8,
             "band": "elite",
             "opportunities": 140,
             "text": "Elite adjusted passing percentile."
@@ -1184,6 +1191,13 @@
           "rank": 40,
           "keeperiq": 36.1,
           "adj_total_p96": 0.0282
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 41,
+          "keeperiq": 32.5,
+          "adj_total_p96": 0.0276
         }
       ],
       "team_stints": [

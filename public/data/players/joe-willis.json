@@ -3,7 +3,7 @@
   "player_id": "gOMn6lylMw",
   "slug": "joe-willis",
   "name": "Joe Willis",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -70,7 +70,7 @@
           "observed_p96": 0.0,
           "adjusted_p96": -0.003,
           "baseline_p96": -0.004,
-          "total": 0.002,
+          "total": 0.003,
           "raw_total": -0.031,
           "percentile": 57.1,
           "observed_percentile": 52.8,
@@ -82,7 +82,7 @@
           "observed_p96": -0.014,
           "adjusted_p96": -0.002,
           "baseline_p96": 0.001,
-          "total": -0.555,
+          "total": -0.556,
           "raw_total": -0.572,
           "percentile": 4.0,
           "observed_percentile": 4.8,
@@ -406,7 +406,7 @@
           "date": "2025-05-11",
           "matchday": 12,
           "minutes": 97.0,
-          "total_ga": 0.511,
+          "total_ga": 0.51,
           "total_ga_p96": 0.51,
           "rolling_total_ga_p96": 0.01,
           "goals_conceded": 1,
@@ -494,7 +494,7 @@
           "date": "2025-05-29",
           "matchday": 16,
           "minutes": 98.0,
-          "total_ga": -0.266,
+          "total_ga": -0.267,
           "total_ga_p96": -0.26,
           "rolling_total_ga_p96": -0.0,
           "goals_conceded": 1,
@@ -1520,6 +1520,13 @@
           "rank": 50,
           "keeperiq": 28.3,
           "adj_total_p96": 0.0168
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 50,
+          "keeperiq": 28.3,
+          "adj_total_p96": 0.0168
         }
       ],
       "team_stints": [
@@ -1550,7 +1557,7 @@
       "appearances": 1,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 66.8,
+      "keeperiq": 66.7,
       "adjusted_total_p96": 0.08,
       "observed_total_p96": 1.26,
       "baseline_total_p96": 0.05,
@@ -1612,8 +1619,8 @@
           "baseline_p96": -0.0,
           "total": -0.0,
           "raw_total": -0.001,
-          "percentile": 31.9,
-          "observed_percentile": 31.9,
+          "percentile": 31.8,
+          "observed_percentile": 31.8,
           "opportunities": 1,
           "opportunities_p96": 0.96,
           "reliability": 0.006
@@ -1633,11 +1640,11 @@
         "passing": {
           "observed_p96": 0.018,
           "adjusted_p96": -0.003,
-          "baseline_p96": -0.009,
+          "baseline_p96": -0.008,
           "total": 0.018,
           "raw_total": 0.081,
-          "percentile": 72.5,
-          "observed_percentile": 96.5,
+          "percentile": 72.3,
+          "observed_percentile": 96.4,
           "opportunities": 41,
           "opportunities_p96": 39.36,
           "reliability": 0.236
@@ -1661,7 +1668,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 72.5,
+            "percentile": 72.3,
             "band": "strong",
             "opportunities": 41,
             "text": "Strong passing contribution."
@@ -1885,6 +1892,13 @@
           "rank": 12,
           "keeperiq": 66.9,
           "adj_total_p96": 0.0801
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 12,
+          "keeperiq": 66.8,
+          "adj_total_p96": 0.0794
         }
       ],
       "team_stints": [
@@ -1917,7 +1931,7 @@
     "talent_low": -0.08,
     "talent_high": 0.17,
     "talent_sd": 0.077,
-    "keeperiq": 47.3,
+    "keeperiq": 47.4,
     "keeperiq_low": 2.3,
     "keeperiq_high": 95.6,
     "rank": 33,

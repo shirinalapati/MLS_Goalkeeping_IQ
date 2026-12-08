@@ -3,7 +3,7 @@
   "player_id": "gOMnRzymMw",
   "slug": "james-pantemis",
   "name": "James Pantemis",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -69,7 +69,7 @@
         "handling": {
           "observed_p96": -0.028,
           "adjusted_p96": -0.009,
-          "baseline_p96": -0.005,
+          "baseline_p96": -0.004,
           "total": -0.679,
           "raw_total": -0.7,
           "percentile": 6.4,
@@ -228,7 +228,7 @@
           "goals_prevented": 1.28,
           "components": {
             "shot_stopping": 1.305,
-            "handling": -0.145,
+            "handling": -0.144,
             "claiming": 0.0,
             "sweeping": 0.001,
             "passing": 0.019,
@@ -251,7 +251,7 @@
           "components": {
             "shot_stopping": 0.704,
             "handling": -0.011,
-            "claiming": 0.0,
+            "claiming": -0.0,
             "sweeping": 0.08,
             "passing": 0.021,
             "fielding": 0.008
@@ -338,7 +338,7 @@
           "goals_prevented": 0.35,
           "components": {
             "shot_stopping": 0.376,
-            "handling": 0.075,
+            "handling": 0.076,
             "claiming": 0.013,
             "sweeping": 0.099,
             "passing": -0.007,
@@ -592,7 +592,7 @@
           "date": "2025-10-19",
           "matchday": 36,
           "minutes": 99.0,
-          "total_ga": -1.093,
+          "total_ga": -1.094,
           "total_ga_p96": -1.06,
           "rolling_total_ga_p96": 0.18,
           "goals_conceded": 4,
@@ -636,7 +636,7 @@
           "date": "2025-10-27",
           "matchday": 38,
           "minutes": 104.0,
-          "total_ga": 1.043,
+          "total_ga": 1.044,
           "total_ga_p96": 0.96,
           "rolling_total_ga_p96": 0.23,
           "goals_conceded": 2,
@@ -1160,6 +1160,13 @@
           "rank": 9,
           "keeperiq": 81.2,
           "adj_total_p96": 0.0815
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 9,
+          "keeperiq": 81.2,
+          "adj_total_p96": 0.0816
         }
       ],
       "team_stints": [
@@ -1190,7 +1197,7 @@
       "appearances": 36,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 68.6,
+      "keeperiq": 68.5,
       "adjusted_total_p96": 0.08,
       "observed_total_p96": 0.14,
       "baseline_total_p96": 0.06,
@@ -1198,7 +1205,7 @@
       "reliability": 0.355,
       "interval_low": -0.05,
       "interval_high": 0.22,
-      "interval_se": 0.083,
+      "interval_se": 0.082,
       "observed_interval_low": -0.09,
       "observed_interval_high": 0.38,
       "keeperiq_low": 1.9,
@@ -1228,8 +1235,8 @@
           "baseline_p96": 0.079,
           "total": 4.989,
           "raw_total": 3.979,
-          "percentile": 68.6,
-          "observed_percentile": 64.2,
+          "percentile": 68.5,
+          "observed_percentile": 64.1,
           "opportunities": 204,
           "opportunities_p96": 5.31,
           "reliability": 0.426
@@ -1237,8 +1244,8 @@
         "handling": {
           "observed_p96": -0.006,
           "adjusted_p96": -0.011,
-          "baseline_p96": -0.013,
-          "total": -0.231,
+          "baseline_p96": -0.014,
+          "total": -0.23,
           "raw_total": -0.264,
           "percentile": 61.3,
           "observed_percentile": 64.9,
@@ -1252,7 +1259,7 @@
           "baseline_p96": -0.0,
           "total": 0.164,
           "raw_total": 0.148,
-          "percentile": 83.6,
+          "percentile": 83.7,
           "observed_percentile": 77.2,
           "opportunities": 47,
           "opportunities_p96": 1.22,
@@ -1264,8 +1271,8 @@
           "baseline_p96": 0.004,
           "total": 0.55,
           "raw_total": 0.51,
-          "percentile": 84.0,
-          "observed_percentile": 87.2,
+          "percentile": 83.9,
+          "observed_percentile": 87.3,
           "opportunities": 76,
           "opportunities_p96": 1.98,
           "reliability": 0.078
@@ -1276,8 +1283,8 @@
           "baseline_p96": -0.007,
           "total": -0.47,
           "raw_total": 1.825,
-          "percentile": 35.2,
-          "observed_percentile": 35.2,
+          "percentile": 35.1,
+          "observed_percentile": 35.1,
           "opportunities": 1107,
           "opportunities_p96": 28.79,
           "reliability": 0.893
@@ -1288,8 +1295,8 @@
           "baseline_p96": 0.002,
           "total": 0.204,
           "raw_total": 0.005,
-          "percentile": 53.0,
-          "observed_percentile": 47.1,
+          "percentile": 52.9,
+          "observed_percentile": 47.2,
           "opportunities": 726,
           "opportunities_p96": 18.88,
           "reliability": 0.127
@@ -1301,7 +1308,7 @@
           {
             "component": "sweeping",
             "label": "Sweeping",
-            "percentile": 84.0,
+            "percentile": 83.9,
             "band": "strong",
             "opportunities": 76,
             "text": "Strong sweeping contribution."
@@ -1309,7 +1316,7 @@
           {
             "component": "claiming",
             "label": "Claiming",
-            "percentile": 83.6,
+            "percentile": 83.7,
             "band": "strong",
             "opportunities": 47,
             "text": "Strong claiming contribution."
@@ -1543,7 +1550,7 @@
           "date": "2026-05-10",
           "matchday": 12,
           "minutes": 99.0,
-          "total_ga": 0.474,
+          "total_ga": 0.473,
           "total_ga_p96": 0.46,
           "rolling_total_ga_p96": 0.29,
           "goals_conceded": 0,
@@ -1619,7 +1626,7 @@
           "goals_prevented": -0.44,
           "components": {
             "shot_stopping": -0.415,
-            "handling": 0.079,
+            "handling": 0.08,
             "claiming": 0.013,
             "sweeping": 0.229,
             "passing": -0.026,
@@ -2651,6 +2658,13 @@
           "rank": 11,
           "keeperiq": 68.7,
           "adj_total_p96": 0.0824
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 11,
+          "keeperiq": 68.6,
+          "adj_total_p96": 0.0821
         }
       ],
       "team_stints": [
@@ -2683,7 +2697,7 @@
     "talent_low": -0.03,
     "talent_high": 0.21,
     "talent_sd": 0.073,
-    "keeperiq": 71.7,
+    "keeperiq": 71.8,
     "keeperiq_low": 10.3,
     "keeperiq_high": 97.5,
     "rank": 12,

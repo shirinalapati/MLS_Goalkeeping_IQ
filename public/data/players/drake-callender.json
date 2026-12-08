@@ -3,7 +3,7 @@
   "player_id": "a35rymlLML",
   "slug": "drake-callender",
   "name": "Drake Callender",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -94,7 +94,7 @@
           "observed_p96": 0.007,
           "adjusted_p96": -0.001,
           "baseline_p96": -0.001,
-          "total": 0.016,
+          "total": 0.015,
           "raw_total": 0.013,
           "percentile": 41.5,
           "observed_percentile": 79.9,
@@ -551,6 +551,13 @@
           "rank": 31,
           "keeperiq": 45.9,
           "adj_total_p96": 0.0391
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 31,
+          "keeperiq": 45.9,
+          "adj_total_p96": 0.0392
         }
       ],
       "team_stints": [
@@ -581,7 +588,7 @@
       "appearances": 34,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 60.5,
+      "keeperiq": 60.4,
       "adjusted_total_p96": 0.06,
       "observed_total_p96": 0.05,
       "baseline_total_p96": 0.06,
@@ -590,13 +597,13 @@
       "interval_low": -0.05,
       "interval_high": 0.18,
       "interval_se": 0.072,
-      "observed_interval_low": -0.11,
+      "observed_interval_low": -0.12,
       "observed_interval_high": 0.22,
       "keeperiq_low": 1.9,
       "keeperiq_high": 96.2,
       "rank": 18,
       "rank_observed": 24,
-      "rank_goals_conceded": 32,
+      "rank_goals_conceded": 31,
       "rank_pool": 13,
       "rank_goals_conceded_pool": 19,
       "rank_disagreement": 6,
@@ -609,9 +616,9 @@
       "xgoals_faced": 58.94,
       "goals_prevented": 3.94,
       "goals_prevented_p96": 0.11,
-      "previous_rank": 19,
-      "rank_change": 1,
-      "keeperiq_change": 3.6,
+      "previous_rank": 18,
+      "rank_change": 0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.138,
@@ -619,15 +626,15 @@
           "baseline_p96": 0.07,
           "total": 4.866,
           "raw_total": 3.939,
-          "percentile": 65.1,
-          "observed_percentile": 67.7,
+          "percentile": 65.0,
+          "observed_percentile": 67.6,
           "opportunities": 157,
           "opportunities_p96": 4.45,
           "reliability": 0.363
         },
         "handling": {
           "observed_p96": -0.04,
-          "adjusted_p96": -0.019,
+          "adjusted_p96": -0.02,
           "baseline_p96": -0.012,
           "total": -1.409,
           "raw_total": -1.439,
@@ -641,10 +648,10 @@
           "observed_p96": 0.003,
           "adjusted_p96": 0.0,
           "baseline_p96": -0.0,
-          "total": 0.101,
+          "total": 0.1,
           "raw_total": 0.086,
-          "percentile": 66.2,
-          "observed_percentile": 62.3,
+          "percentile": 66.1,
+          "observed_percentile": 62.2,
           "opportunities": 21,
           "opportunities_p96": 0.59,
           "reliability": 0.11
@@ -653,7 +660,7 @@
           "observed_p96": -0.018,
           "adjusted_p96": 0.002,
           "baseline_p96": 0.003,
-          "total": -0.627,
+          "total": -0.628,
           "raw_total": -0.664,
           "percentile": 8.6,
           "observed_percentile": 6.9,
@@ -667,8 +674,8 @@
           "baseline_p96": -0.007,
           "total": -0.508,
           "raw_total": 1.599,
-          "percentile": 28.0,
-          "observed_percentile": 28.0,
+          "percentile": 27.9,
+          "observed_percentile": 27.9,
           "opportunities": 931,
           "opportunities_p96": 26.37,
           "reliability": 0.875
@@ -717,7 +724,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 28.0,
+            "percentile": 27.9,
             "band": "weak",
             "opportunities": 931,
             "text": "Passing contribution below the MLS median."
@@ -1018,7 +1025,7 @@
           "minutes": 107.0,
           "total_ga": 0.809,
           "total_ga_p96": 0.73,
-          "rolling_total_ga_p96": 0.04,
+          "rolling_total_ga_p96": 0.03,
           "goals_conceded": 2,
           "shots_faced": 5,
           "saves": 3,
@@ -1202,7 +1209,7 @@
           "goals_prevented": -0.48,
           "components": {
             "shot_stopping": -0.462,
-            "handling": 0.0,
+            "handling": 0.001,
             "claiming": 0.0,
             "sweeping": 0.046,
             "passing": 0.012,
@@ -1359,7 +1366,7 @@
             "handling": 0.004,
             "claiming": 0.0,
             "sweeping": 0.001,
-            "passing": -0.031,
+            "passing": -0.032,
             "fielding": -0.647
           }
         },
@@ -2002,6 +2009,13 @@
           "rank": 19,
           "keeperiq": 56.9,
           "adj_total_p96": 0.0641
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 18,
+          "keeperiq": 60.5,
+          "adj_total_p96": 0.0638
         }
       ],
       "team_stints": [

@@ -3,7 +3,7 @@
   "player_id": "KPqjonZyQ6",
   "slug": "maxime-crepeau",
   "name": "Maxime Crépeau",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -70,7 +70,7 @@
           "observed_p96": 0.001,
           "adjusted_p96": -0.003,
           "baseline_p96": -0.004,
-          "total": 0.013,
+          "total": 0.014,
           "raw_total": 0.0,
           "percentile": 48.4,
           "observed_percentile": 55.3,
@@ -118,7 +118,7 @@
           "observed_p96": 0.005,
           "adjusted_p96": 0.002,
           "baseline_p96": 0.002,
-          "total": 0.081,
+          "total": 0.08,
           "raw_total": -0.001,
           "percentile": 64.4,
           "observed_percentile": 53.8,
@@ -267,7 +267,7 @@
           "goals_prevented": 0.03,
           "components": {
             "shot_stopping": 0.054,
-            "handling": 0.03,
+            "handling": 0.031,
             "claiming": 0.0,
             "sweeping": 0.001,
             "passing": -0.008,
@@ -446,7 +446,7 @@
             "handling": 0.032,
             "claiming": 0.0,
             "sweeping": 0.016,
-            "passing": 0.001,
+            "passing": 0.0,
             "fielding": 0.002
           }
         },
@@ -887,6 +887,13 @@
           "rank": 38,
           "keeperiq": 41.1,
           "adj_total_p96": 0.0335
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 38,
+          "keeperiq": 41.1,
+          "adj_total_p96": 0.0335
         }
       ],
       "team_stints": [
@@ -926,7 +933,7 @@
       "interval_low": -0.1,
       "interval_high": 0.19,
       "interval_se": 0.087,
-      "observed_interval_low": -0.26,
+      "observed_interval_low": -0.27,
       "observed_interval_high": 0.3,
       "keeperiq_low": 0.0,
       "keeperiq_high": 96.2,
@@ -947,7 +954,7 @@
       "goals_prevented_p96": 0.04,
       "previous_rank": 34,
       "rank_change": 0,
-      "keeperiq_change": -0.1,
+      "keeperiq_change": 0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.066,
@@ -965,10 +972,10 @@
           "observed_p96": -0.018,
           "adjusted_p96": -0.015,
           "baseline_p96": -0.014,
-          "total": -0.643,
+          "total": -0.642,
           "raw_total": -0.672,
-          "percentile": 17.7,
-          "observed_percentile": 30.6,
+          "percentile": 17.6,
+          "observed_percentile": 33.3,
           "opportunities": 140,
           "opportunities_p96": 3.95,
           "reliability": 0.325
@@ -979,8 +986,8 @@
           "baseline_p96": -0.0,
           "total": 0.165,
           "raw_total": 0.15,
-          "percentile": 87.1,
-          "observed_percentile": 84.9,
+          "percentile": 87.2,
+          "observed_percentile": 85.0,
           "opportunities": 44,
           "opportunities_p96": 1.24,
           "reliability": 0.206
@@ -992,7 +999,7 @@
           "total": 0.289,
           "raw_total": 0.252,
           "percentile": 39.8,
-          "observed_percentile": 69.6,
+          "observed_percentile": 69.5,
           "opportunities": 47,
           "opportunities_p96": 1.33,
           "reliability": 0.05
@@ -1003,8 +1010,8 @@
           "baseline_p96": -0.007,
           "total": -0.802,
           "raw_total": 1.315,
-          "percentile": 13.1,
-          "observed_percentile": 13.1,
+          "percentile": 13.0,
+          "observed_percentile": 13.0,
           "opportunities": 989,
           "opportunities_p96": 27.88,
           "reliability": 0.882
@@ -1016,7 +1023,7 @@
           "total": -0.371,
           "raw_total": -0.555,
           "percentile": 6.4,
-          "observed_percentile": 10.4,
+          "observed_percentile": 10.3,
           "opportunities": 505,
           "opportunities_p96": 14.24,
           "reliability": 0.092
@@ -1028,7 +1035,7 @@
           {
             "component": "claiming",
             "label": "Claiming",
-            "percentile": 87.1,
+            "percentile": 87.2,
             "band": "elite",
             "opportunities": 44,
             "text": "Elite adjusted claiming percentile."
@@ -1046,7 +1053,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 13.1,
+            "percentile": 13.0,
             "band": "poor",
             "opportunities": 989,
             "text": "Passing contribution well below the MLS median."
@@ -1054,7 +1061,7 @@
           {
             "component": "handling",
             "label": "Handling",
-            "percentile": 17.7,
+            "percentile": 17.6,
             "band": "weak",
             "opportunities": 140,
             "text": "Handling contribution below the MLS median."
@@ -1279,7 +1286,7 @@
             "claiming": 0.004,
             "sweeping": -0.01,
             "passing": -0.049,
-            "fielding": 0.007
+            "fielding": 0.006
           }
         },
         {
@@ -1683,7 +1690,7 @@
           "date": "2026-10-17",
           "matchday": 31,
           "minutes": 100.0,
-          "total_ga": 0.4,
+          "total_ga": 0.401,
           "total_ga_p96": 0.38,
           "rolling_total_ga_p96": -0.02,
           "goals_conceded": 1,
@@ -1693,7 +1700,7 @@
           "goals_prevented": 0.39,
           "components": {
             "shot_stopping": 0.415,
-            "handling": 0.029,
+            "handling": 0.03,
             "claiming": 0.009,
             "sweeping": -0.021,
             "passing": -0.031,
@@ -2339,6 +2346,13 @@
           "rank": 34,
           "keeperiq": 42.7,
           "adj_total_p96": 0.0431
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 34,
+          "keeperiq": 42.6,
+          "adj_total_p96": 0.0427
         }
       ],
       "team_stints": [

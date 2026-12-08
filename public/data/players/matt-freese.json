@@ -3,7 +3,7 @@
   "player_id": "odMXRoXoqY",
   "slug": "matt-freese",
   "name": "Matt Freese",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -70,7 +70,7 @@
           "observed_p96": 0.014,
           "adjusted_p96": 0.001,
           "baseline_p96": -0.004,
-          "total": 0.528,
+          "total": 0.529,
           "raw_total": 0.497,
           "percentile": 97.3,
           "observed_percentile": 92.0,
@@ -97,7 +97,7 @@
           "total": 0.084,
           "raw_total": 0.045,
           "percentile": 70.5,
-          "observed_percentile": 67.7,
+          "observed_percentile": 70.0,
           "opportunities": 57,
           "opportunities_p96": 1.52,
           "reliability": 0.06
@@ -344,7 +344,7 @@
           "goals_prevented": 0.51,
           "components": {
             "shot_stopping": 0.538,
-            "handling": 0.022,
+            "handling": 0.023,
             "claiming": 0.007,
             "sweeping": 0.031,
             "passing": 0.003,
@@ -520,7 +520,7 @@
           "goals_prevented": 0.51,
           "components": {
             "shot_stopping": 0.54,
-            "handling": -0.032,
+            "handling": -0.031,
             "claiming": 0.0,
             "sweeping": -0.013,
             "passing": -0.021,
@@ -567,7 +567,7 @@
             "handling": -0.028,
             "claiming": 0.007,
             "sweeping": -0.001,
-            "passing": -0.009,
+            "passing": -0.01,
             "fielding": 0.019
           }
         },
@@ -1508,6 +1508,13 @@
           "rank": 26,
           "keeperiq": 54.7,
           "adj_total_p96": 0.0449
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 26,
+          "keeperiq": 54.7,
+          "adj_total_p96": 0.0449
         }
       ],
       "team_stints": [
@@ -1538,7 +1545,7 @@
       "appearances": 33,
       "sample_status": "qualified",
       "sample_status_label": "Qualified",
-      "keeperiq": 72.1,
+      "keeperiq": 71.9,
       "adjusted_total_p96": 0.08,
       "observed_total_p96": 0.19,
       "baseline_total_p96": 0.05,
@@ -1548,7 +1555,7 @@
       "interval_high": 0.22,
       "interval_se": 0.08,
       "observed_interval_low": -0.03,
-      "observed_interval_high": 0.39,
+      "observed_interval_high": 0.4,
       "keeperiq_low": 1.9,
       "keeperiq_high": 96.2,
       "rank": 10,
@@ -1568,7 +1575,7 @@
       "goals_prevented_p96": 0.2,
       "previous_rank": 10,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": -0.2,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.225,
@@ -1576,8 +1583,8 @@
           "baseline_p96": 0.07,
           "total": 7.656,
           "raw_total": 6.762,
-          "percentile": 81.2,
-          "observed_percentile": 78.6,
+          "percentile": 84.7,
+          "observed_percentile": 78.4,
           "opportunities": 150,
           "opportunities_p96": 4.41,
           "reliability": 0.353
@@ -1586,10 +1593,10 @@
           "observed_p96": -0.017,
           "adjusted_p96": -0.014,
           "baseline_p96": -0.013,
-          "total": -0.587,
+          "total": -0.586,
           "raw_total": -0.616,
-          "percentile": 31.2,
-          "observed_percentile": 39.4,
+          "percentile": 37.0,
+          "observed_percentile": 39.5,
           "opportunities": 109,
           "opportunities_p96": 3.2,
           "reliability": 0.273
@@ -1600,7 +1607,7 @@
           "baseline_p96": -0.0,
           "total": 0.038,
           "raw_total": 0.024,
-          "percentile": 48.7,
+          "percentile": 48.6,
           "observed_percentile": 47.7,
           "opportunities": 23,
           "opportunities_p96": 0.68,
@@ -1610,10 +1617,10 @@
           "observed_p96": 0.002,
           "adjusted_p96": 0.002,
           "baseline_p96": 0.002,
-          "total": 0.065,
+          "total": 0.064,
           "raw_total": 0.029,
           "percentile": 5.3,
-          "observed_percentile": 43.1,
+          "observed_percentile": 43.0,
           "opportunities": 26,
           "opportunities_p96": 0.76,
           "reliability": 0.028
@@ -1637,7 +1644,7 @@
           "total": 0.273,
           "raw_total": 0.096,
           "percentile": 66.1,
-          "observed_percentile": 81.0,
+          "observed_percentile": 80.9,
           "opportunities": 613,
           "opportunities_p96": 18.01,
           "reliability": 0.109
@@ -1649,7 +1656,7 @@
           {
             "component": "total",
             "label": "Complete impact",
-            "percentile": 72.1,
+            "percentile": 71.9,
             "band": "strong",
             "opportunities": null,
             "text": "Above-average complete impact across the full goalkeeping workload."
@@ -1657,7 +1664,7 @@
           {
             "component": "shot_stopping",
             "label": "Shot Stopping",
-            "percentile": 81.2,
+            "percentile": 84.7,
             "band": "strong",
             "opportunities": 150,
             "text": "Strong shot stopping contribution."
@@ -2084,7 +2091,7 @@
           "date": "2026-08-16",
           "matchday": 20,
           "minutes": 104.0,
-          "total_ga": -0.374,
+          "total_ga": -0.373,
           "total_ga_p96": -0.34,
           "rolling_total_ga_p96": 0.03,
           "goals_conceded": 3,
@@ -2932,6 +2939,13 @@
           "rank": 10,
           "keeperiq": 72.1,
           "adj_total_p96": 0.0853
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 10,
+          "keeperiq": 72.1,
+          "adj_total_p96": 0.085
         }
       ],
       "team_stints": [
@@ -2965,7 +2979,7 @@
     "talent_high": 0.21,
     "talent_sd": 0.068,
     "keeperiq": 76.3,
-    "keeperiq_low": 13.3,
+    "keeperiq_low": 14.0,
     "keeperiq_high": 95.6,
     "rank": 10,
     "weights": {

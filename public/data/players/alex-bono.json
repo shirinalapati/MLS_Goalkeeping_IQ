@@ -3,7 +3,7 @@
   "player_id": "ljqEjOZEQx",
   "slug": "alex-bono",
   "name": "Alex Bono",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -22,7 +22,7 @@
       "appearances": 2,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 36.1,
+      "keeperiq": 36.0,
       "adjusted_total_p96": 0.04,
       "observed_total_p96": -0.32,
       "baseline_total_p96": 0.06,
@@ -30,11 +30,11 @@
       "reliability": 0.035,
       "interval_low": 0.01,
       "interval_high": 0.06,
-      "interval_se": 0.014,
+      "interval_se": 0.013,
       "observed_interval_low": -0.34,
       "observed_interval_high": -0.31,
       "keeperiq_low": 27.7,
-      "keeperiq_high": 55.1,
+      "keeperiq_high": 55.0,
       "rank": 38,
       "rank_observed": 49,
       "rank_goals_conceded": 49,
@@ -50,9 +50,9 @@
       "xgoals_faced": 3.18,
       "goals_prevented": -0.82,
       "goals_prevented_p96": -0.4,
-      "previous_rank": 37,
-      "rank_change": -1,
-      "keeperiq_change": -3.6,
+      "previous_rank": 38,
+      "rank_change": 0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.372,
@@ -72,7 +72,7 @@
           "baseline_p96": -0.012,
           "total": 0.064,
           "raw_total": 0.062,
-          "percentile": 55.7,
+          "percentile": 53.2,
           "observed_percentile": 100.0,
           "opportunities": 5,
           "opportunities_p96": 2.44,
@@ -108,7 +108,7 @@
           "baseline_p96": -0.007,
           "total": -0.054,
           "raw_total": 0.068,
-          "percentile": 29.7,
+          "percentile": 29.6,
           "observed_percentile": 9.1,
           "opportunities": 43,
           "opportunities_p96": 20.95,
@@ -120,8 +120,8 @@
           "baseline_p96": 0.002,
           "total": 0.007,
           "raw_total": -0.004,
-          "percentile": 25.0,
-          "observed_percentile": 44.2,
+          "percentile": 25.1,
+          "observed_percentile": 44.3,
           "opportunities": 21,
           "opportunities_p96": 10.23,
           "reliability": 0.004
@@ -134,7 +134,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 29.7,
+            "percentile": 29.6,
             "band": "weak",
             "opportunities": 43,
             "text": "Passing contribution below the MLS median."
@@ -321,6 +321,13 @@
           "rank": 37,
           "keeperiq": 39.7,
           "adj_total_p96": 0.0364
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 38,
+          "keeperiq": 36.1,
+          "adj_total_p96": 0.0358
         }
       ],
       "team_stints": [
@@ -352,7 +359,7 @@
     "talent_low": -0.13,
     "talent_high": 0.2,
     "talent_sd": 0.099,
-    "keeperiq": 31.5,
+    "keeperiq": 31.6,
     "keeperiq_low": 0.0,
     "keeperiq_high": 95.6,
     "rank": 46,

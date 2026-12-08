@@ -3,7 +3,7 @@
   "player_id": "KXMe39a6q6",
   "slug": "andrew-rick",
   "name": "Andrew Rick",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -70,7 +70,7 @@
           "observed_p96": 0.003,
           "adjusted_p96": -0.003,
           "baseline_p96": -0.004,
-          "total": 0.045,
+          "total": 0.046,
           "raw_total": 0.033,
           "percentile": 54.6,
           "observed_percentile": 59.8,
@@ -878,6 +878,13 @@
           "rank": 41,
           "keeperiq": 39.0,
           "adj_total_p96": 0.029
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2025-12-06",
+          "rank": 41,
+          "keeperiq": 39.0,
+          "adj_total_p96": 0.0291
         }
       ],
       "team_stints": [
@@ -908,7 +915,7 @@
       "appearances": 5,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 36.1,
+      "keeperiq": 36.0,
       "adjusted_total_p96": 0.03,
       "observed_total_p96": -0.39,
       "baseline_total_p96": 0.05,
@@ -917,13 +924,13 @@
       "interval_low": -0.13,
       "interval_high": 0.19,
       "interval_se": 0.097,
-      "observed_interval_low": -0.9,
-      "observed_interval_high": 0.21,
+      "observed_interval_low": -0.92,
+      "observed_interval_high": 0.2,
       "keeperiq_low": 0.0,
       "keeperiq_high": 96.2,
       "rank": 39,
       "rank_observed": 52,
-      "rank_goals_conceded": 29,
+      "rank_goals_conceded": 28,
       "rank_pool": null,
       "rank_goals_conceded_pool": null,
       "rank_disagreement": null,
@@ -938,12 +945,12 @@
       "goals_prevented_p96": -0.41,
       "previous_rank": 39,
       "rank_change": 0,
-      "keeperiq_change": -0.0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.38,
           "adjusted_p96": 0.036,
-          "baseline_p96": 0.066,
+          "baseline_p96": 0.067,
           "total": -1.833,
           "raw_total": -1.96,
           "percentile": 28.4,
@@ -970,20 +977,20 @@
           "baseline_p96": -0.0,
           "total": 0.006,
           "raw_total": 0.004,
-          "percentile": 35.4,
+          "percentile": 35.3,
           "observed_percentile": 53.1,
           "opportunities": 5,
           "opportunities_p96": 1.04,
           "reliability": 0.029
         },
         "sweeping": {
-          "observed_p96": 0.003,
+          "observed_p96": 0.002,
           "adjusted_p96": 0.003,
           "baseline_p96": 0.003,
           "total": 0.012,
           "raw_total": 0.007,
-          "percentile": 38.2,
-          "observed_percentile": 48.0,
+          "percentile": 38.1,
+          "observed_percentile": 47.9,
           "opportunities": 4,
           "opportunities_p96": 0.83,
           "reliability": 0.004
@@ -994,8 +1001,8 @@
           "baseline_p96": -0.007,
           "total": 0.028,
           "raw_total": 0.316,
-          "percentile": 75.6,
-          "observed_percentile": 86.9,
+          "percentile": 75.5,
+          "observed_percentile": 86.8,
           "opportunities": 117,
           "opportunities_p96": 24.26,
           "reliability": 0.469
@@ -1006,7 +1013,7 @@
           "baseline_p96": 0.001,
           "total": -0.235,
           "raw_total": -0.26,
-          "percentile": 15.5,
+          "percentile": 15.4,
           "observed_percentile": 0.0,
           "opportunities": 56,
           "opportunities_p96": 11.61,
@@ -1019,7 +1026,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 75.6,
+            "percentile": 75.5,
             "band": "strong",
             "opportunities": 117,
             "text": "Strong passing contribution."
@@ -1029,7 +1036,7 @@
           {
             "component": "fielding",
             "label": "Fielding",
-            "percentile": 15.5,
+            "percentile": 15.4,
             "band": "weak",
             "opportunities": 56,
             "text": "Fielding contribution below the MLS median."
@@ -1510,6 +1517,13 @@
           "rank": 39,
           "keeperiq": 36.1,
           "adj_total_p96": 0.0299
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 39,
+          "keeperiq": 36.1,
+          "adj_total_p96": 0.0293
         }
       ],
       "team_stints": [

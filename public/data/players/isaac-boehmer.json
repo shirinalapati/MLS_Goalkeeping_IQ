@@ -3,7 +3,7 @@
   "player_id": "kRQaoRPO5K",
   "slug": "isaac-boehmer",
   "name": "Isaac Boehmer",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -22,7 +22,7 @@
       "appearances": 2,
       "sample_status": "limited",
       "sample_status_label": "Limited Sample",
-      "keeperiq": 36.1,
+      "keeperiq": 36.0,
       "adjusted_total_p96": 0.04,
       "observed_total_p96": -0.46,
       "baseline_total_p96": 0.05,
@@ -37,7 +37,7 @@
       "keeperiq_high": 96.2,
       "rank": 37,
       "rank_observed": 54,
-      "rank_goals_conceded": 25,
+      "rank_goals_conceded": 24,
       "rank_pool": null,
       "rank_goals_conceded_pool": null,
       "rank_disagreement": null,
@@ -50,9 +50,9 @@
       "xgoals_faced": 0.81,
       "goals_prevented": -1.19,
       "goals_prevented_p96": -0.85,
-      "previous_rank": 36,
-      "rank_change": -1,
-      "keeperiq_change": -3.6,
+      "previous_rank": 37,
+      "rank_change": 0,
+      "keeperiq_change": -0.1,
       "components": {
         "shot_stopping": {
           "observed_p96": -0.819,
@@ -84,7 +84,7 @@
           "baseline_p96": -0.0,
           "total": 0.001,
           "raw_total": 0.0,
-          "percentile": 31.9,
+          "percentile": 31.8,
           "observed_percentile": 41.2,
           "opportunities": 1,
           "opportunities_p96": 0.71,
@@ -96,7 +96,7 @@
           "baseline_p96": 0.004,
           "total": 0.51,
           "raw_total": 0.508,
-          "percentile": 90.1,
+          "percentile": 90.0,
           "observed_percentile": 100.0,
           "opportunities": 5,
           "opportunities_p96": 3.56,
@@ -108,8 +108,8 @@
           "baseline_p96": -0.008,
           "total": -0.013,
           "raw_total": 0.071,
-          "percentile": 45.1,
-          "observed_percentile": 38.4,
+          "percentile": 45.0,
+          "observed_percentile": 38.3,
           "opportunities": 52,
           "opportunities_p96": 36.98,
           "reliability": 0.282
@@ -120,7 +120,7 @@
           "baseline_p96": 0.002,
           "total": -0.003,
           "raw_total": -0.01,
-          "percentile": 51.2,
+          "percentile": 51.1,
           "observed_percentile": 23.9,
           "opportunities": 36,
           "opportunities_p96": 25.6,
@@ -523,6 +523,13 @@
           "rank": 36,
           "keeperiq": 39.7,
           "adj_total_p96": 0.0368
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 37,
+          "keeperiq": 36.1,
+          "adj_total_p96": 0.0362
         }
       ],
       "team_stints": [

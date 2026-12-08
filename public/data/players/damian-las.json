@@ -3,7 +3,7 @@
   "player_id": "jYQJaDwkqG",
   "slug": "damian-las",
   "name": "Damian Las",
-  "generated_at": "2026-12-06T21:53:42Z",
+  "generated_at": "2026-12-08T03:32:19Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2026": {
@@ -31,7 +31,7 @@
       "interval_low": -0.11,
       "interval_high": 0.21,
       "interval_se": 0.099,
-      "observed_interval_low": -0.79,
+      "observed_interval_low": -0.66,
       "observed_interval_high": 0.88,
       "keeperiq_low": 0.0,
       "keeperiq_high": 96.2,
@@ -52,16 +52,16 @@
       "goals_prevented_p96": 0.03,
       "previous_rank": 27,
       "rank_change": 0,
-      "keeperiq_change": -0.1,
+      "keeperiq_change": -0.0,
       "components": {
         "shot_stopping": {
           "observed_p96": 0.06,
-          "adjusted_p96": 0.071,
+          "adjusted_p96": 0.072,
           "baseline_p96": 0.074,
           "total": 0.316,
           "raw_total": 0.177,
-          "percentile": 44.4,
-          "observed_percentile": 44.4,
+          "percentile": 44.3,
+          "observed_percentile": 44.3,
           "opportunities": 30,
           "opportunities_p96": 5.67,
           "reliability": 0.098
@@ -84,8 +84,8 @@
           "baseline_p96": -0.0,
           "total": -0.028,
           "raw_total": -0.03,
-          "percentile": 30.5,
-          "observed_percentile": 21.4,
+          "percentile": 30.4,
+          "observed_percentile": 21.3,
           "opportunities": 2,
           "opportunities_p96": 0.38,
           "reliability": 0.012
@@ -96,7 +96,7 @@
           "baseline_p96": 0.004,
           "total": 0.135,
           "raw_total": 0.129,
-          "percentile": 61.0,
+          "percentile": 60.9,
           "observed_percentile": 93.9,
           "opportunities": 10,
           "opportunities_p96": 1.89,
@@ -108,8 +108,8 @@
           "baseline_p96": -0.008,
           "total": -0.054,
           "raw_total": 0.261,
-          "percentile": 38.4,
-          "observed_percentile": 37.1,
+          "percentile": 38.3,
+          "observed_percentile": 36.9,
           "opportunities": 158,
           "opportunities_p96": 29.86,
           "reliability": 0.544
@@ -121,7 +121,7 @@
           "total": 0.028,
           "raw_total": 0.0,
           "percentile": 32.7,
-          "observed_percentile": 45.3,
+          "observed_percentile": 45.4,
           "opportunities": 97,
           "opportunities_p96": 18.33,
           "reliability": 0.019
@@ -157,7 +157,7 @@
           "goals_prevented": 0.26,
           "components": {
             "shot_stopping": 0.291,
-            "handling": -0.116,
+            "handling": -0.115,
             "claiming": 0.0,
             "sweeping": 0.001,
             "passing": -0.014,
@@ -558,6 +558,13 @@
           "rank": 27,
           "keeperiq": 50.9,
           "adj_total_p96": 0.0519
+        },
+        {
+          "captured_at": "2026-12-06T21:54:31Z",
+          "max_match_date": "2026-12-06",
+          "rank": 27,
+          "keeperiq": 50.8,
+          "adj_total_p96": 0.0513
         }
       ],
       "team_stints": [
