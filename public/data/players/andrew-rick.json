@@ -3,7 +3,7 @@
   "player_id": "KXMe39a6q6",
   "slug": "andrew-rick",
   "name": "Andrew Rick",
-  "generated_at": "2026-12-12T07:04:55Z",
+  "generated_at": "2026-12-13T05:38:12Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -57,8 +57,8 @@
         "shot_stopping": {
           "observed_p96": 0.046,
           "adjusted_p96": 0.043,
-          "baseline_p96": 0.04,
-          "total": 0.691,
+          "baseline_p96": 0.041,
+          "total": 0.693,
           "raw_total": 0.296,
           "percentile": 45.1,
           "observed_percentile": 48.5,
@@ -70,7 +70,7 @@
           "observed_p96": 0.003,
           "adjusted_p96": -0.003,
           "baseline_p96": -0.004,
-          "total": 0.046,
+          "total": 0.045,
           "raw_total": 0.033,
           "percentile": 54.6,
           "observed_percentile": 59.8,
@@ -215,7 +215,7 @@
           "components": {
             "shot_stopping": -0.734,
             "handling": 0.001,
-            "claiming": 0.001,
+            "claiming": 0.0,
             "sweeping": -0.002,
             "passing": -0.002,
             "fielding": 0.001
@@ -279,7 +279,7 @@
           "xgoals_faced": 0.06,
           "goals_prevented": 0.06,
           "components": {
-            "shot_stopping": 0.09,
+            "shot_stopping": 0.091,
             "handling": -0.005,
             "claiming": 0.0,
             "sweeping": -0.003,
@@ -301,7 +301,7 @@
           "xgoals_faced": 1.0,
           "goals_prevented": -0.0,
           "components": {
-            "shot_stopping": 0.026,
+            "shot_stopping": 0.027,
             "handling": -0.081,
             "claiming": 0.0,
             "sweeping": 0.204,
@@ -392,7 +392,7 @@
             "shot_stopping": 0.413,
             "handling": 0.004,
             "claiming": 0.0,
-            "sweeping": -0.015,
+            "sweeping": -0.016,
             "passing": -0.032,
             "fielding": 0.005
           }
@@ -424,7 +424,7 @@
           "date": "2025-09-14",
           "matchday": 32,
           "minutes": 103.0,
-          "total_ga": 0.511,
+          "total_ga": 0.512,
           "total_ga_p96": 0.48,
           "rolling_total_ga_p96": 0.04,
           "goals_conceded": 7,
@@ -941,7 +941,7 @@
       "observed_interval_low": -0.92,
       "observed_interval_high": 0.2,
       "keeperiq_low": 0.0,
-      "keeperiq_high": 96.2,
+      "keeperiq_high": 96.1,
       "rank": 39,
       "rank_observed": 52,
       "rank_goals_conceded": 28,
@@ -963,8 +963,8 @@
       "components": {
         "shot_stopping": {
           "observed_p96": -0.38,
-          "adjusted_p96": 0.036,
-          "baseline_p96": 0.067,
+          "adjusted_p96": 0.035,
+          "baseline_p96": 0.065,
           "total": -1.833,
           "raw_total": -1.96,
           "percentile": 28.4,
@@ -976,10 +976,10 @@
         "handling": {
           "observed_p96": 0.033,
           "adjusted_p96": -0.01,
-          "baseline_p96": -0.012,
+          "baseline_p96": -0.011,
           "total": 0.16,
           "raw_total": 0.155,
-          "percentile": 73.6,
+          "percentile": 73.5,
           "observed_percentile": 100.0,
           "opportunities": 8,
           "opportunities_p96": 1.66,
@@ -992,7 +992,7 @@
           "total": 0.006,
           "raw_total": 0.004,
           "percentile": 35.3,
-          "observed_percentile": 53.1,
+          "observed_percentile": 53.2,
           "opportunities": 5,
           "opportunities_p96": 1.04,
           "reliability": 0.029
@@ -1003,7 +1003,7 @@
           "baseline_p96": 0.003,
           "total": 0.012,
           "raw_total": 0.007,
-          "percentile": 38.1,
+          "percentile": 38.2,
           "observed_percentile": 47.9,
           "opportunities": 4,
           "opportunities_p96": 0.83,
@@ -1015,8 +1015,8 @@
           "baseline_p96": -0.007,
           "total": 0.028,
           "raw_total": 0.316,
-          "percentile": 75.5,
-          "observed_percentile": 86.8,
+          "percentile": 75.3,
+          "observed_percentile": 86.7,
           "opportunities": 117,
           "opportunities_p96": 24.26,
           "reliability": 0.469
@@ -1040,7 +1040,7 @@
           {
             "component": "passing",
             "label": "Passing",
-            "percentile": 75.5,
+            "percentile": 75.3,
             "band": "strong",
             "opportunities": 117,
             "text": "Strong passing contribution."
@@ -1159,7 +1159,7 @@
           "date": "2026-11-28",
           "matchday": 38,
           "minutes": 103.0,
-          "total_ga": 0.54,
+          "total_ga": 0.541,
           "total_ga_p96": 0.5,
           "rolling_total_ga_p96": -0.39,
           "goals_conceded": 0,
