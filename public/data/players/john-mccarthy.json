@@ -3,7 +3,7 @@
   "player_id": "2vQ1L20Oqr",
   "slug": "john-mccarthy",
   "name": "John McCarthy",
-  "generated_at": "2026-12-18T18:55:17Z",
+  "generated_at": "2026-12-19T18:26:27Z",
   "methodology_version": "1.0.0",
   "seasons": {
     "2025": {
@@ -57,8 +57,8 @@
         "shot_stopping": {
           "observed_p96": -0.34,
           "adjusted_p96": -0.017,
-          "baseline_p96": 0.05,
-          "total": -4.296,
+          "baseline_p96": 0.049,
+          "total": -4.299,
           "raw_total": -4.63,
           "percentile": 9.2,
           "observed_percentile": 1.9,
@@ -172,7 +172,7 @@
           "xgoals_faced": 0.79,
           "goals_prevented": -0.21,
           "components": {
-            "shot_stopping": -0.178,
+            "shot_stopping": -0.179,
             "handling": -0.105,
             "claiming": 0.0,
             "sweeping": 0.009,
@@ -185,7 +185,7 @@
           "date": "2025-03-22",
           "matchday": 5,
           "minutes": 102.0,
-          "total_ga": 0.939,
+          "total_ga": 0.938,
           "total_ga_p96": 0.88,
           "rolling_total_ga_p96": 0.31,
           "goals_conceded": 2,
@@ -894,10 +894,10 @@
     "talent_low": -0.17,
     "talent_high": 0.13,
     "talent_sd": 0.093,
-    "keeperiq": 13.3,
+    "keeperiq": 10.2,
     "keeperiq_low": 0.0,
     "keeperiq_high": 93.3,
-    "rank": 73,
+    "rank": 74,
     "weights": {
       "league_prior": 0.84,
       "prior_season": 0.16,

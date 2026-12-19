@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-18T18:55:17Z",
+  "generated_at": "2026-12-19T18:26:27Z",
   "methodology_version": "1.0.0",
   "default_season": 2025,
   "seasons": {
@@ -665,7 +665,7 @@
           "cluster_id": 2,
           "label": "Low-Involvement Keeper",
           "keeperiq": 54.7,
-          "adjusted_total_p96": 0.05,
+          "adjusted_total_p96": 0.04,
           "minutes": 3597.0,
           "involvement": {
             "shot_stopping": 4.0,
@@ -883,22 +883,22 @@
             "sweeping_actions_p96"
           ],
           "centroid": {
-            "claiming_actions_p96": -0.289,
-            "sweeping_actions_p96": 0.571,
-            "passing_actions_p96": 0.738,
-            "fielding_actions_p96": 0.75,
-            "handling_actions_p96": -0.66,
-            "shot_stopping_actions_p96": -0.702
+            "claiming_actions_p96": -0.293,
+            "sweeping_actions_p96": 0.57,
+            "passing_actions_p96": 0.736,
+            "fielding_actions_p96": 0.749,
+            "handling_actions_p96": -0.659,
+            "shot_stopping_actions_p96": -0.704
           },
           "centroid_raw": {
             "claiming_actions_p96": 1.04,
             "sweeping_actions_p96": 2.2,
-            "passing_actions_p96": 34.67,
-            "fielding_actions_p96": 26.34,
+            "passing_actions_p96": 34.66,
+            "fielding_actions_p96": 26.32,
             "handling_actions_p96": 2.63,
             "shot_stopping_actions_p96": 3.98
           },
-          "median_keeperiq": 37.8
+          "median_keeperiq": 37.7
         },
         {
           "cluster_id": 1,
@@ -911,22 +911,22 @@
             "claiming_actions_p96"
           ],
           "centroid": {
-            "claiming_actions_p96": 0.797,
-            "sweeping_actions_p96": -0.162,
-            "passing_actions_p96": -0.065,
-            "fielding_actions_p96": -0.298,
-            "handling_actions_p96": 1.017,
-            "shot_stopping_actions_p96": 1.013
+            "claiming_actions_p96": 0.804,
+            "sweeping_actions_p96": -0.16,
+            "passing_actions_p96": -0.062,
+            "fielding_actions_p96": -0.296,
+            "handling_actions_p96": 1.018,
+            "shot_stopping_actions_p96": 1.016
           },
           "centroid_raw": {
             "claiming_actions_p96": 1.35,
             "sweeping_actions_p96": 1.75,
-            "passing_actions_p96": 31.47,
-            "fielding_actions_p96": 20.11,
-            "handling_actions_p96": 3.56,
-            "shot_stopping_actions_p96": 5.26
+            "passing_actions_p96": 31.49,
+            "fielding_actions_p96": 20.12,
+            "handling_actions_p96": 3.57,
+            "shot_stopping_actions_p96": 5.27
           },
-          "median_keeperiq": 64.8
+          "median_keeperiq": 64.7
         },
         {
           "cluster_id": 2,
@@ -935,37 +935,37 @@
           "size": 8,
           "distinctive_variables": [],
           "centroid": {
-            "claiming_actions_p96": -0.754,
-            "sweeping_actions_p96": -0.807,
-            "passing_actions_p96": -1.278,
-            "fielding_actions_p96": -0.922,
-            "handling_actions_p96": -0.416,
-            "shot_stopping_actions_p96": -0.33
+            "claiming_actions_p96": -0.758,
+            "sweeping_actions_p96": -0.808,
+            "passing_actions_p96": -1.279,
+            "fielding_actions_p96": -0.924,
+            "handling_actions_p96": -0.419,
+            "shot_stopping_actions_p96": -0.332
           },
           "centroid_raw": {
             "claiming_actions_p96": 0.9,
             "sweeping_actions_p96": 1.36,
-            "passing_actions_p96": 26.65,
+            "passing_actions_p96": 26.66,
             "fielding_actions_p96": 16.4,
             "handling_actions_p96": 2.76,
             "shot_stopping_actions_p96": 4.26
           },
-          "median_keeperiq": 36.2
+          "median_keeperiq": 36.1
         }
       ],
       "diagnostics": {
         "chosen_k": 3,
         "silhouette_scores": {
-          "3": 0.2722,
-          "4": 0.229,
-          "5": 0.2325,
-          "6": 0.2648
+          "3": 0.2742,
+          "4": 0.2309,
+          "5": 0.2285,
+          "6": 0.252
         },
         "inertia": {
-          "3": 110.8553,
-          "4": 92.2432,
-          "5": 77.9354,
-          "6": 66.6797
+          "3": 110.5191,
+          "4": 91.7858,
+          "5": 78.5874,
+          "6": 66.9359
         },
         "variables": [
           "claiming_actions_p96",
@@ -988,7 +988,7 @@
           "team": "Nashville SC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 94.4,
+          "keeperiq": 94.3,
           "adjusted_total_p96": 0.17,
           "minutes": 3545.0,
           "involvement": {
@@ -1007,16 +1007,16 @@
           "team": "Vancouver Whitecaps FC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 84.5,
-          "adjusted_total_p96": 0.14,
-          "minutes": 3713.0,
+          "keeperiq": 87.2,
+          "adjusted_total_p96": 0.15,
+          "minutes": 3815.0,
           "involvement": {
-            "shot_stopping": 3.21,
-            "handling": 2.33,
-            "claiming": 0.85,
-            "sweeping": 2.4,
-            "passing": 36.38,
-            "fielding": 34.13
+            "shot_stopping": 3.2,
+            "handling": 2.34,
+            "claiming": 0.86,
+            "sweeping": 2.39,
+            "passing": 36.21,
+            "fielding": 33.8
           }
         },
         {
@@ -1026,8 +1026,8 @@
           "team": "FC Dallas",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 81.3,
-          "adjusted_total_p96": 0.11,
+          "keeperiq": 81.1,
+          "adjusted_total_p96": 0.12,
           "minutes": 2764.0,
           "involvement": {
             "shot_stopping": 3.82,
@@ -1045,7 +1045,7 @@
           "team": "Columbus Crew",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 56.8,
+          "keeperiq": 56.7,
           "adjusted_total_p96": 0.06,
           "minutes": 3791.0,
           "involvement": {
@@ -1064,7 +1064,7 @@
           "team": "CF Montréal",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 54.4,
+          "keeperiq": 54.3,
           "adjusted_total_p96": 0.06,
           "minutes": 1108.0,
           "involvement": {
@@ -1083,8 +1083,8 @@
           "team": "Chicago Fire FC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 45.9,
-          "adjusted_total_p96": 0.04,
+          "keeperiq": 45.8,
+          "adjusted_total_p96": 0.05,
           "minutes": 3445.0,
           "involvement": {
             "shot_stopping": 4.18,
@@ -1102,7 +1102,7 @@
           "team": "FC Dallas",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 40.2,
+          "keeperiq": 40.1,
           "adjusted_total_p96": 0.04,
           "minutes": 1332.0,
           "involvement": {
@@ -1121,7 +1121,7 @@
           "team": "Houston Dynamo FC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 37.8,
+          "keeperiq": 37.7,
           "adjusted_total_p96": 0.04,
           "minutes": 3617.0,
           "involvement": {
@@ -1140,7 +1140,7 @@
           "team": "Real Salt Lake",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 34.2,
+          "keeperiq": 34.1,
           "adjusted_total_p96": 0.03,
           "minutes": 3647.0,
           "involvement": {
@@ -1178,7 +1178,7 @@
           "team": "San Diego FC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 27.0,
+          "keeperiq": 26.9,
           "adjusted_total_p96": 0.01,
           "minutes": 1453.0,
           "involvement": {
@@ -1216,8 +1216,8 @@
           "team": "San Jose Earthquakes",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 19.9,
-          "adjusted_total_p96": -0.0,
+          "keeperiq": 19.8,
+          "adjusted_total_p96": 0.0,
           "minutes": 1612.0,
           "involvement": {
             "shot_stopping": 4.88,
@@ -1235,7 +1235,7 @@
           "team": "Atlanta United FC",
           "cluster_id": 0,
           "label": "Sweeper-Keeper Receiver",
-          "keeperiq": 14.2,
+          "keeperiq": 14.1,
           "adjusted_total_p96": -0.01,
           "minutes": 3363.0,
           "involvement": {
@@ -1273,16 +1273,16 @@
           "team": "New England Revolution",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 98.1,
-          "adjusted_total_p96": 0.24,
-          "minutes": 3950.0,
+          "keeperiq": 98.0,
+          "adjusted_total_p96": 0.25,
+          "minutes": 4052.0,
           "involvement": {
-            "shot_stopping": 5.01,
-            "handling": 3.84,
-            "claiming": 1.17,
-            "sweeping": 1.26,
-            "passing": 32.45,
-            "fielding": 21.8
+            "shot_stopping": 5.12,
+            "handling": 3.96,
+            "claiming": 1.21,
+            "sweeping": 1.28,
+            "passing": 32.67,
+            "fielding": 21.94
           }
         },
         {
@@ -1292,7 +1292,7 @@
           "team": "Seattle Sounders FC",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 90.9,
+          "keeperiq": 90.8,
           "adjusted_total_p96": 0.16,
           "minutes": 3532.0,
           "involvement": {
@@ -1311,7 +1311,7 @@
           "team": "Austin FC",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 87.7,
+          "keeperiq": 83.9,
           "adjusted_total_p96": 0.14,
           "minutes": 2949.0,
           "involvement": {
@@ -1330,7 +1330,7 @@
           "team": "LA Galaxy",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 78.5,
+          "keeperiq": 78.4,
           "adjusted_total_p96": 0.09,
           "minutes": 2820.0,
           "involvement": {
@@ -1349,7 +1349,7 @@
           "team": "Charlotte FC",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 75.3,
+          "keeperiq": 75.1,
           "adjusted_total_p96": 0.09,
           "minutes": 3872.0,
           "involvement": {
@@ -1368,7 +1368,7 @@
           "team": "Portland Timbers FC",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 68.3,
+          "keeperiq": 68.2,
           "adjusted_total_p96": 0.08,
           "minutes": 3691.0,
           "involvement": {
@@ -1387,7 +1387,7 @@
           "team": "New York Red Bulls",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 64.8,
+          "keeperiq": 64.7,
           "adjusted_total_p96": 0.07,
           "minutes": 3442.0,
           "involvement": {
@@ -1406,7 +1406,7 @@
           "team": "FC Dallas",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 62.6,
+          "keeperiq": 62.4,
           "adjusted_total_p96": 0.07,
           "minutes": 1210.0,
           "involvement": {
@@ -1425,7 +1425,7 @@
           "team": "Orlando City SC",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 42.5,
+          "keeperiq": 42.4,
           "adjusted_total_p96": 0.04,
           "minutes": 3405.0,
           "involvement": {
@@ -1444,7 +1444,7 @@
           "team": "Sporting Kansas City",
           "cluster_id": 1,
           "label": "Busy Handler",
-          "keeperiq": 31.2,
+          "keeperiq": 31.1,
           "adjusted_total_p96": 0.02,
           "minutes": 2522.0,
           "involvement": {
@@ -1520,8 +1520,8 @@
           "team": "New York City FC",
           "cluster_id": 2,
           "label": "Low-Involvement Keeper",
-          "keeperiq": 71.8,
-          "adjusted_total_p96": 0.08,
+          "keeperiq": 71.6,
+          "adjusted_total_p96": 0.09,
           "minutes": 3267.0,
           "involvement": {
             "shot_stopping": 4.41,
@@ -1539,7 +1539,7 @@
           "team": "Minnesota United FC",
           "cluster_id": 2,
           "label": "Low-Involvement Keeper",
-          "keeperiq": 60.3,
+          "keeperiq": 60.2,
           "adjusted_total_p96": 0.06,
           "minutes": 3389.0,
           "involvement": {
@@ -1558,8 +1558,8 @@
           "team": "Los Angeles FC",
           "cluster_id": 2,
           "label": "Low-Involvement Keeper",
-          "keeperiq": 52.2,
-          "adjusted_total_p96": 0.05,
+          "keeperiq": 52.1,
+          "adjusted_total_p96": 0.06,
           "minutes": 3223.0,
           "involvement": {
             "shot_stopping": 3.75,
@@ -1577,7 +1577,7 @@
           "team": "D.C. United",
           "cluster_id": 2,
           "label": "Low-Involvement Keeper",
-          "keeperiq": 49.1,
+          "keeperiq": 49.0,
           "adjusted_total_p96": 0.05,
           "minutes": 3143.0,
           "involvement": {
@@ -1623,8 +1623,8 @@
             "handling": 2.47,
             "claiming": 0.78,
             "sweeping": 1.24,
-            "passing": 30.33,
-            "fielding": 23.99
+            "passing": 30.36,
+            "fielding": 24.01
           }
         },
         {
